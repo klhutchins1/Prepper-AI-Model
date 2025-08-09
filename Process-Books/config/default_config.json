@@ -29,17 +29,39 @@
   },
   "ocr": {
     "enabled": true,
+    "use_multi_ocr": true,
+    "use_content_detection": true,
     "language": "eng",
     "confidence_threshold": 30,
     "use_tesseract": true,
     "use_easyocr": true,
+    "use_paddleocr": false,
     "preprocess_image": true,
     "min_text_length": 3,
     "timeout_seconds": 30,
     "max_retries": 2,
     "suppress_warnings": false,
     "min_image_size": 50,
-    "max_image_size": 5000
+    "max_image_size": 5000,
+    "consensus_threshold": 0.7,
+    "min_agreement": 2,
+    "enable_spell_check": true,
+    "enable_context_validation": true,
+    "engine_weights": {
+      "tesseract": 1.0,
+      "easyocr": 1.0,
+      "paddleocr": 1.2
+    },
+    "content_detection": {
+      "text_ratio_threshold": 0.1,
+      "edge_density_threshold": 0.05,
+      "contour_density_threshold": 0.02,
+      "color_variance_threshold": 1000,
+      "min_text_confidence": 0.5,
+      "min_text_length": 10,
+      "text_weight": 0.6,
+      "drawing_weight": 0.4
+    }
   },
   "page_combination": {
     "enabled": true,

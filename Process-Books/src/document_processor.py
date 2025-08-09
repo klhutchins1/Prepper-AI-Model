@@ -18,6 +18,7 @@ from extractors.pdf_extractor import PDFExtractor
 from extractors.epub_extractor import EPUBExtractor
 from text_processor.text_cleaner import TextCleaner
 from ocr.ocr_processor import OCRProcessor
+from ocr.multi_ocr_processor import MultiOCRProcessor
 from ocr.page_combiner import PageCombiner
 
 logger = logging.getLogger(__name__)
@@ -46,7 +47,16 @@ class DocumentProcessor:
         
         self.extractors = self._initialize_extractors()
         self.text_cleaner = TextCleaner(self.config.get('text_processing', {}))
-        self.ocr_processor = OCRProcessor(self.config.get('ocr', {}))
+        
+        # Initialize OCR processor (multi-OCR or single)
+        ocr_config = self.config.get('ocr', {})
+        if ocr_config.get('use_multi_ocr', False):
+            self.ocr_processor = MultiOCRProcessor(ocr_config)
+            logger.info("Multi-OCR processor initialized")
+        else:
+            self.ocr_processor = OCRProcessor(ocr_config)
+            logger.info("Single OCR processor initialized")
+        
         self.page_combiner = PageCombiner(self.config.get('page_combination', {'vertical_margin': 0}))
         
         # Register cleanup handler
@@ -439,16 +449,43 @@ class DocumentProcessor:
                             
                             # Use timeout for OCR processing
                             ocr_timeout = self.config.get('ocr', {}).get('timeout_seconds', 30)
-                            ocr_text = self._extract_text_with_timeout(img_path, ocr_timeout)
+                            ocr_result = self._extract_text_with_timeout(img_path, ocr_timeout)
                             
-                            if ocr_text:
-                                ocr_results.append({
-                                    'image_path': str(img_path),
-                                    'ocr_text': ocr_text
-                                })
-                                pbar.set_postfix({'Success': f"{len(ocr_results)}/{i+1}", 'Chars': len(ocr_text)})
+                            # Handle both single OCR (string) and multi-OCR (dict) results
+                            if isinstance(ocr_result, dict):
+                                # Multi-OCR result
+                                ocr_text = ocr_result.get('final_text', '')
+                                confidence = ocr_result.get('confidence', 0.0)
+                                engine_results = ocr_result.get('engine_results', {})
+                                consensus_method = ocr_result.get('consensus_method', 'unknown')
+                                
+                                if ocr_text:
+                                    ocr_results.append({
+                                        'image_path': str(img_path),
+                                        'ocr_text': ocr_text,
+                                        'confidence': confidence,
+                                        'consensus_method': consensus_method,
+                                        'engine_results': engine_results
+                                    })
+                                    pbar.set_postfix({
+                                        'Success': f"{len(ocr_results)}/{i+1}", 
+                                        'Chars': len(ocr_text),
+                                        'Conf': f"{confidence:.2f}",
+                                        'Method': consensus_method
+                                    })
+                                else:
+                                    pbar.set_postfix({'Success': f"{len(ocr_results)}/{i+1}", 'No Text': True})
                             else:
-                                pbar.set_postfix({'Success': f"{len(ocr_results)}/{i+1}", 'No Text': True})
+                                # Single OCR result (string)
+                                ocr_text = ocr_result
+                                if ocr_text:
+                                    ocr_results.append({
+                                        'image_path': str(img_path),
+                                        'ocr_text': ocr_text
+                                    })
+                                    pbar.set_postfix({'Success': f"{len(ocr_results)}/{i+1}", 'Chars': len(ocr_text)})
+                                else:
+                                    pbar.set_postfix({'Success': f"{len(ocr_results)}/{i+1}", 'No Text': True})
                         except TimeoutError:
                             logger.warning(f"OCR timeout for {img_path.name}")
                             pbar.set_postfix({'Timeout': True})
