@@ -1,0 +1,43 @@
+{
+  "input_dir": "PATH_TO_YOUR_DOCUMENTS",
+  "output_dir": "data/processed",
+  "metadata_dir": "data/metadata",
+  "max_workers": 4,
+  "batch_size": 10,
+  "extractors": {
+    "pdf": {
+      "use_pymupdf": true,
+      "use_pdfplumber": true,
+      "extract_images": true,
+      "image_quality": 95,
+      "min_image_size": 100
+    },
+    "epub": {
+      "extract_images": true,
+      "clean_html": true,
+      "remove_navigation": true
+    }
+  },
+  "text_processing": {
+    "remove_headers_footers": true,
+    "remove_page_numbers": true,
+    "normalize_whitespace": true,
+    "remove_special_chars": false,
+    "min_chunk_size": 100,
+    "max_line_length": 1000
+  },
+  "ocr": {
+    "enabled": true,
+    "language": "eng",
+    "confidence_threshold": 60,
+    "use_tesseract": true,
+    "use_easyocr": true,
+    "preprocess_image": true,
+    "min_text_length": 10
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "processing.log",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "total_documents": 5,
+  "processed": 5,
+  "failed": 0,
+  "total_time": 1.4507901668548584,
+  "average_time_per_document": 0.2901580333709717,
+  "success_rate": 1.0,
+  "failed_files": [],
+  "total_text_length": 2972065,
+  "total_images": 82
+}

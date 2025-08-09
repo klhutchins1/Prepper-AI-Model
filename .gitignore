@@ -1,0 +1,5 @@
+/venv/*
+Process-Books/data/*
+*__pycache__*
+Process-Books/processing.log
+Prepper-AI-Model.code-workspace

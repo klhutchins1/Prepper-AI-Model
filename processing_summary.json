@@ -1,0 +1,13 @@
+{
+  "total_documents": 5,
+  "processed": 4,
+  "failed": 1,
+  "total_time": 592.580146074295,
+  "average_time_per_document": 118.516029214859,
+  "success_rate": 0.8,
+  "failed_files": [
+    "\\\\unraid\\upload\\Prep Documents\\test\\7 mistakes of Food Storage...By Vicki Tate.pdf"
+  ],
+  "total_text_length": 2844081,
+  "total_images": 544
+}

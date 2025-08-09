@@ -1,0 +1,773 @@
+2025-08-09 10:27:12,926 - __main__ - INFO - Loaded configuration from: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\config\default_config.json
+2025-08-09 10:27:12,926 - ocr.ocr_processor - INFO - Set Tesseract path to: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-08-09 10:27:12,940 - ocr.ocr_processor - INFO - Tesseract OCR engine initialized
+2025-08-09 10:27:12,940 - ocr.ocr_processor - INFO - Initializing EasyOCR with language: en
+2025-08-09 10:27:14,613 - ocr.ocr_processor - INFO - EasyOCR engine initialized successfully
+2025-08-09 10:27:14,614 - __main__ - INFO - OCR processor initialized successfully
+2025-08-09 10:27:14,614 - __main__ - INFO - Page combiner initialized successfully
+2025-08-09 10:27:14,614 - __main__ - INFO - Text cleaner initialized successfully
+2025-08-09 10:27:14,614 - __main__ - INFO - Extractors initialized: ['.pdf', '.epub']
+2025-08-09 10:27:14,615 - __main__ - INFO - Starting document processing from: \\unraid\upload\Prep Documents\test
+2025-08-09 10:27:14,675 - __main__ - INFO - Searching for documents with extensions: ['.pdf', '.epub']
+2025-08-09 10:27:14,676 - __main__ - INFO - Found 0 already processed documents
+2025-08-09 10:27:14,714 - __main__ - INFO - Found 10 .pdf files total
+2025-08-09 10:27:14,714 - __main__ - INFO -   - Already processed: 5
+2025-08-09 10:27:14,714 - __main__ - INFO -   - Remaining to process: 5
+2025-08-09 10:27:14,749 - __main__ - INFO - Found 5 documents to process
+2025-08-09 10:27:14,749 - __main__ - INFO - Processing batch 1/1
+2025-08-09 10:27:14,749 - __main__ - INFO - Processing batch of 5 documents with 1 workers
+2025-08-09 10:27:14,750 - __main__ - INFO - Processing document: (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:27:14,753 - __main__ - INFO - Processing status for (Ebook) - Survival - Wound Closure Manual.pdf: {'extraction_done': False, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:27:14,753 - __main__ - INFO - Starting extraction for: (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:27:23,895 - extractors.pdf_extractor - WARNING - Failed to extract image 0 from page 0: unsupported colorspace for 'png'
+2025-08-09 10:27:24,319 - __main__ - INFO - Extraction completed for (Ebook) - Survival - Wound Closure Manual.pdf in 9.57s
+2025-08-09 10:27:24,389 - __main__ - INFO - Combining page fragments for (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:27:24,389 - ocr.page_combiner - INFO - Analyzing page fragments in: data\processed\(Ebook) - Survival - Wound Closure Manual
+2025-08-09 10:27:24,390 - ocr.page_combiner - INFO - Found 38 page groups
+2025-08-09 10:27:24,508 - ocr.page_combiner - INFO - Page 12 has 3 text-containing fragments - combining for better OCR
+2025-08-09 10:27:24,519 - ocr.page_combiner - INFO - Combined page 12: 3 fragments -> page_12_combined.png
+2025-08-09 10:27:24,816 - ocr.page_combiner - INFO - Page 27 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:27:24,823 - ocr.page_combiner - INFO - Combined page 27: 2 fragments -> page_27_combined.png
+2025-08-09 10:27:26,028 - ocr.page_combiner - INFO - Page 41 has 3 text-containing fragments - combining for better OCR
+2025-08-09 10:27:26,038 - ocr.page_combiner - INFO - Combined page 41: 3 fragments -> page_41_combined.png
+2025-08-09 10:27:27,050 - ocr.page_combiner - INFO - Page 53 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:27:27,058 - ocr.page_combiner - INFO - Combined page 53: 2 fragments -> page_53_combined.png
+2025-08-09 10:27:27,656 - ocr.page_combiner - INFO - Combined 4 pages that needed combination
+2025-08-09 10:27:27,656 - __main__ - INFO - Successfully combined 4 pages for (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:27:27,675 - __main__ - INFO - Cleaned up 59 individual fragments for (Ebook) - Survival - Wound Closure Manual
+2025-08-09 10:27:27,675 - __main__ - INFO - Processing images with OCR for (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:27:27,675 - __main__ - INFO - Using 4 combined pages for OCR
+2025-08-09 10:27:30,711 - __main__ - INFO - OCR completed for (Ebook) - Survival - Wound Closure Manual.pdf: 2/4 images processed in 3.04s
+2025-08-09 10:27:30,712 - __main__ - INFO - OCR processing completed: 2 results saved
+2025-08-09 10:27:30,714 - __main__ - INFO - Saved combined text to data\processed\(Ebook) - Survival - Wound Closure Manual\(Ebook) - Survival - Wound Closure Manual_text.txt (756629 chars)
+2025-08-09 10:27:30,715 - __main__ - INFO - Successfully processed (Ebook) - Survival - Wound Closure Manual.pdf in 15.97s
+2025-08-09 10:27:30,715 - __main__ - INFO - Processing document: (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:27:30,717 - __main__ - INFO - Processing status for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf: {'extraction_done': False, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:27:30,717 - __main__ - INFO - Starting extraction for: (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:28:26,595 - __main__ - INFO - Extraction completed for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf in 55.88s
+2025-08-09 10:28:26,595 - __main__ - INFO - Combining page fragments for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:28:26,595 - ocr.page_combiner - INFO - Analyzing page fragments in: data\processed\(Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)
+2025-08-09 10:28:26,598 - ocr.page_combiner - INFO - Found 68 page groups
+2025-08-09 10:28:27,028 - ocr.page_combiner - INFO - Page 10 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:27,187 - ocr.page_combiner - INFO - Combined page 10: 6 fragments -> page_10_combined.png
+2025-08-09 10:28:27,566 - ocr.page_combiner - INFO - Page 11 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:27,716 - ocr.page_combiner - INFO - Combined page 11: 6 fragments -> page_11_combined.png
+2025-08-09 10:28:28,061 - ocr.page_combiner - INFO - Page 12 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:28,336 - ocr.page_combiner - INFO - Combined page 12: 6 fragments -> page_12_combined.png
+2025-08-09 10:28:28,548 - ocr.page_combiner - INFO - Page 13 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:28,690 - ocr.page_combiner - INFO - Combined page 13: 6 fragments -> page_13_combined.png
+2025-08-09 10:28:29,112 - ocr.page_combiner - INFO - Page 14 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:29,369 - ocr.page_combiner - INFO - Combined page 14: 6 fragments -> page_14_combined.png
+2025-08-09 10:28:29,531 - ocr.page_combiner - INFO - Page 15 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:29,712 - ocr.page_combiner - INFO - Combined page 15: 6 fragments -> page_15_combined.png
+2025-08-09 10:28:30,021 - ocr.page_combiner - INFO - Page 16 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:30,207 - ocr.page_combiner - INFO - Combined page 16: 6 fragments -> page_16_combined.png
+2025-08-09 10:28:30,564 - ocr.page_combiner - INFO - Page 17 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:30,721 - ocr.page_combiner - INFO - Combined page 17: 6 fragments -> page_17_combined.png
+2025-08-09 10:28:31,110 - ocr.page_combiner - INFO - Page 18 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:31,282 - ocr.page_combiner - INFO - Combined page 18: 6 fragments -> page_18_combined.png
+2025-08-09 10:28:31,484 - ocr.page_combiner - INFO - Page 19 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:31,607 - ocr.page_combiner - INFO - Combined page 19: 6 fragments -> page_19_combined.png
+2025-08-09 10:28:32,025 - ocr.page_combiner - INFO - Page 1 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:32,316 - ocr.page_combiner - INFO - Combined page 1: 6 fragments -> page_1_combined.png
+2025-08-09 10:28:32,752 - ocr.page_combiner - INFO - Page 20 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:32,914 - ocr.page_combiner - INFO - Combined page 20: 6 fragments -> page_20_combined.png
+2025-08-09 10:28:33,303 - ocr.page_combiner - INFO - Page 21 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:33,504 - ocr.page_combiner - INFO - Combined page 21: 6 fragments -> page_21_combined.png
+2025-08-09 10:28:33,979 - ocr.page_combiner - INFO - Page 22 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:34,275 - ocr.page_combiner - INFO - Combined page 22: 6 fragments -> page_22_combined.png
+2025-08-09 10:28:34,653 - ocr.page_combiner - INFO - Page 23 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:34,992 - ocr.page_combiner - INFO - Combined page 23: 6 fragments -> page_23_combined.png
+2025-08-09 10:28:35,441 - ocr.page_combiner - INFO - Page 24 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:35,639 - ocr.page_combiner - INFO - Combined page 24: 6 fragments -> page_24_combined.png
+2025-08-09 10:28:35,993 - ocr.page_combiner - INFO - Page 25 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:36,135 - ocr.page_combiner - INFO - Combined page 25: 6 fragments -> page_25_combined.png
+2025-08-09 10:28:36,575 - ocr.page_combiner - INFO - Page 26 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:36,750 - ocr.page_combiner - INFO - Combined page 26: 6 fragments -> page_26_combined.png
+2025-08-09 10:28:37,149 - ocr.page_combiner - INFO - Page 27 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:37,330 - ocr.page_combiner - INFO - Combined page 27: 6 fragments -> page_27_combined.png
+2025-08-09 10:28:37,748 - ocr.page_combiner - INFO - Page 28 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:37,908 - ocr.page_combiner - INFO - Combined page 28: 6 fragments -> page_28_combined.png
+2025-08-09 10:28:38,269 - ocr.page_combiner - INFO - Page 29 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:38,486 - ocr.page_combiner - INFO - Combined page 29: 6 fragments -> page_29_combined.png
+2025-08-09 10:28:38,726 - ocr.page_combiner - INFO - Page 2 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:38,882 - ocr.page_combiner - INFO - Combined page 2: 6 fragments -> page_2_combined.png
+2025-08-09 10:28:39,260 - ocr.page_combiner - INFO - Page 30 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:39,425 - ocr.page_combiner - INFO - Combined page 30: 6 fragments -> page_30_combined.png
+2025-08-09 10:28:39,797 - ocr.page_combiner - INFO - Page 31 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:39,974 - ocr.page_combiner - INFO - Combined page 31: 6 fragments -> page_31_combined.png
+2025-08-09 10:28:40,397 - ocr.page_combiner - INFO - Page 32 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:40,563 - ocr.page_combiner - INFO - Combined page 32: 6 fragments -> page_32_combined.png
+2025-08-09 10:28:41,002 - ocr.page_combiner - INFO - Page 33 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:41,163 - ocr.page_combiner - INFO - Combined page 33: 6 fragments -> page_33_combined.png
+2025-08-09 10:28:41,592 - ocr.page_combiner - INFO - Page 34 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:41,738 - ocr.page_combiner - INFO - Combined page 34: 6 fragments -> page_34_combined.png
+2025-08-09 10:28:42,096 - ocr.page_combiner - INFO - Page 35 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:42,242 - ocr.page_combiner - INFO - Combined page 35: 6 fragments -> page_35_combined.png
+2025-08-09 10:28:42,584 - ocr.page_combiner - INFO - Page 36 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:42,745 - ocr.page_combiner - INFO - Combined page 36: 6 fragments -> page_36_combined.png
+2025-08-09 10:28:43,179 - ocr.page_combiner - INFO - Page 37 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:43,330 - ocr.page_combiner - INFO - Combined page 37: 6 fragments -> page_37_combined.png
+2025-08-09 10:28:43,845 - ocr.page_combiner - INFO - Page 38 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:44,189 - ocr.page_combiner - INFO - Combined page 38: 6 fragments -> page_38_combined.png
+2025-08-09 10:28:44,558 - ocr.page_combiner - INFO - Page 39 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:44,919 - ocr.page_combiner - INFO - Combined page 39: 6 fragments -> page_39_combined.png
+2025-08-09 10:28:45,113 - ocr.page_combiner - INFO - Page 3 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:45,208 - ocr.page_combiner - INFO - Combined page 3: 6 fragments -> page_3_combined.png
+2025-08-09 10:28:45,481 - ocr.page_combiner - INFO - Page 40 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:45,655 - ocr.page_combiner - INFO - Combined page 40: 6 fragments -> page_40_combined.png
+2025-08-09 10:28:46,008 - ocr.page_combiner - INFO - Page 41 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:46,167 - ocr.page_combiner - INFO - Combined page 41: 6 fragments -> page_41_combined.png
+2025-08-09 10:28:46,440 - ocr.page_combiner - INFO - Page 42 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:46,746 - ocr.page_combiner - INFO - Combined page 42: 6 fragments -> page_42_combined.png
+2025-08-09 10:28:47,854 - ocr.page_combiner - INFO - Page 43 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:48,153 - ocr.page_combiner - INFO - Combined page 43: 6 fragments -> page_43_combined.png
+2025-08-09 10:28:48,630 - ocr.page_combiner - INFO - Page 44 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:48,770 - ocr.page_combiner - INFO - Combined page 44: 6 fragments -> page_44_combined.png
+2025-08-09 10:28:49,173 - ocr.page_combiner - INFO - Page 45 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:49,358 - ocr.page_combiner - INFO - Combined page 45: 6 fragments -> page_45_combined.png
+2025-08-09 10:28:49,573 - ocr.page_combiner - INFO - Page 46 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:49,697 - ocr.page_combiner - INFO - Combined page 46: 6 fragments -> page_46_combined.png
+2025-08-09 10:28:50,020 - ocr.page_combiner - INFO - Page 47 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:50,321 - ocr.page_combiner - INFO - Combined page 47: 6 fragments -> page_47_combined.png
+2025-08-09 10:28:50,756 - ocr.page_combiner - INFO - Page 48 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:50,953 - ocr.page_combiner - INFO - Combined page 48: 6 fragments -> page_48_combined.png
+2025-08-09 10:28:51,276 - ocr.page_combiner - INFO - Page 49 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:51,396 - ocr.page_combiner - INFO - Combined page 49: 6 fragments -> page_49_combined.png
+2025-08-09 10:28:51,692 - ocr.page_combiner - INFO - Page 4 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:51,780 - ocr.page_combiner - INFO - Combined page 4: 6 fragments -> page_4_combined.png
+2025-08-09 10:28:52,240 - ocr.page_combiner - INFO - Page 50 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:52,490 - ocr.page_combiner - INFO - Combined page 50: 6 fragments -> page_50_combined.png
+2025-08-09 10:28:52,874 - ocr.page_combiner - INFO - Page 51 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:53,046 - ocr.page_combiner - INFO - Combined page 51: 6 fragments -> page_51_combined.png
+2025-08-09 10:28:53,509 - ocr.page_combiner - INFO - Page 52 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:53,679 - ocr.page_combiner - INFO - Combined page 52: 6 fragments -> page_52_combined.png
+2025-08-09 10:28:54,049 - ocr.page_combiner - INFO - Page 53 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:54,219 - ocr.page_combiner - INFO - Combined page 53: 6 fragments -> page_53_combined.png
+2025-08-09 10:28:54,565 - ocr.page_combiner - INFO - Page 54 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:54,895 - ocr.page_combiner - INFO - Combined page 54: 6 fragments -> page_54_combined.png
+2025-08-09 10:28:55,278 - ocr.page_combiner - INFO - Page 55 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:55,622 - ocr.page_combiner - INFO - Combined page 55: 6 fragments -> page_55_combined.png
+2025-08-09 10:28:55,988 - ocr.page_combiner - INFO - Page 56 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:56,275 - ocr.page_combiner - INFO - Combined page 56: 6 fragments -> page_56_combined.png
+2025-08-09 10:28:56,659 - ocr.page_combiner - INFO - Page 57 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:56,944 - ocr.page_combiner - INFO - Combined page 57: 6 fragments -> page_57_combined.png
+2025-08-09 10:28:57,283 - ocr.page_combiner - INFO - Page 58 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:57,571 - ocr.page_combiner - INFO - Combined page 58: 6 fragments -> page_58_combined.png
+2025-08-09 10:28:57,993 - ocr.page_combiner - INFO - Page 59 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:58,305 - ocr.page_combiner - INFO - Combined page 59: 6 fragments -> page_59_combined.png
+2025-08-09 10:28:58,833 - ocr.page_combiner - INFO - Page 5 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:58,884 - ocr.page_combiner - INFO - Combined page 5: 6 fragments -> page_5_combined.png
+2025-08-09 10:28:59,264 - ocr.page_combiner - INFO - Page 60 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:28:59,433 - ocr.page_combiner - INFO - Combined page 60: 6 fragments -> page_60_combined.png
+2025-08-09 10:28:59,865 - ocr.page_combiner - INFO - Page 61 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:29:00,063 - ocr.page_combiner - INFO - Combined page 61: 6 fragments -> page_61_combined.png
+2025-08-09 10:32:07,636 - __main__ - INFO - Loaded configuration from: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\config\default_config.json
+2025-08-09 10:32:07,637 - ocr.ocr_processor - INFO - Set Tesseract path to: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-08-09 10:32:07,650 - ocr.ocr_processor - INFO - Tesseract OCR engine initialized
+2025-08-09 10:32:07,650 - ocr.ocr_processor - INFO - Initializing EasyOCR with language: en
+2025-08-09 10:32:09,320 - ocr.ocr_processor - INFO - EasyOCR engine initialized successfully
+2025-08-09 10:32:09,320 - __main__ - INFO - OCR processor initialized successfully
+2025-08-09 10:32:09,321 - __main__ - INFO - Page combiner initialized successfully
+2025-08-09 10:32:09,321 - __main__ - INFO - Text cleaner initialized successfully
+2025-08-09 10:32:09,321 - __main__ - INFO - Extractors initialized: ['.pdf', '.epub']
+2025-08-09 10:32:09,321 - __main__ - INFO - Starting document processing from: \\unraid\upload\Prep Documents\test
+2025-08-09 10:32:09,386 - __main__ - INFO - Searching for documents with extensions: ['.pdf', '.epub']
+2025-08-09 10:32:09,387 - __main__ - INFO - Found 0 already processed documents
+2025-08-09 10:32:09,401 - __main__ - INFO - Found 10 .pdf files total
+2025-08-09 10:32:09,401 - __main__ - INFO -   - Already processed: 5
+2025-08-09 10:32:09,401 - __main__ - INFO -   - Remaining to process: 5
+2025-08-09 10:32:09,414 - __main__ - INFO - Found 5 documents to process
+2025-08-09 10:32:09,414 - __main__ - INFO - Processing batch 1/1
+2025-08-09 10:32:09,415 - __main__ - INFO - Processing batch of 5 documents with 1 workers
+2025-08-09 10:32:09,415 - __main__ - INFO - Processing document: (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:32:09,418 - __main__ - INFO - Processing status for (Ebook) - Survival - Wound Closure Manual.pdf: {'extraction_done': False, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:32:09,418 - __main__ - INFO - Starting extraction for: (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:32:18,612 - extractors.pdf_extractor - WARNING - Failed to extract image 0 from page 0: unsupported colorspace for 'png'
+2025-08-09 10:32:19,071 - __main__ - INFO - Extraction completed for (Ebook) - Survival - Wound Closure Manual.pdf in 9.65s
+2025-08-09 10:32:19,141 - __main__ - INFO - Combining page fragments for (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:32:19,141 - ocr.page_combiner - INFO - Analyzing page fragments in: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\(Ebook) - Survival - Wound Closure Manual
+2025-08-09 10:32:19,142 - ocr.page_combiner - INFO - Found 38 page groups
+2025-08-09 10:32:19,261 - ocr.page_combiner - INFO - Page 12 has 3 text-containing fragments - combining for better OCR
+2025-08-09 10:32:19,273 - ocr.page_combiner - INFO - Combined page 12: 3 fragments -> page_12_combined.png
+2025-08-09 10:32:19,575 - ocr.page_combiner - INFO - Page 27 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:32:19,729 - ocr.page_combiner - INFO - Combined page 27: 2 fragments -> page_27_combined.png
+2025-08-09 10:32:20,840 - ocr.page_combiner - INFO - Page 41 has 3 text-containing fragments - combining for better OCR
+2025-08-09 10:32:20,849 - ocr.page_combiner - INFO - Combined page 41: 3 fragments -> page_41_combined.png
+2025-08-09 10:32:21,851 - ocr.page_combiner - INFO - Page 53 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:32:21,859 - ocr.page_combiner - INFO - Combined page 53: 2 fragments -> page_53_combined.png
+2025-08-09 10:32:22,446 - ocr.page_combiner - INFO - Combined 4 pages that needed combination
+2025-08-09 10:32:22,446 - __main__ - INFO - Successfully combined 4 pages for (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:32:22,460 - __main__ - INFO - Cleaned up 59 individual fragments for (Ebook) - Survival - Wound Closure Manual
+2025-08-09 10:32:22,461 - __main__ - INFO - Processing images with OCR for (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:32:22,461 - __main__ - INFO - Using 4 combined pages for OCR
+2025-08-09 10:32:25,402 - __main__ - INFO - OCR completed for (Ebook) - Survival - Wound Closure Manual.pdf: 2/4 images processed in 2.94s
+2025-08-09 10:32:25,403 - __main__ - INFO - OCR processing completed: 2 results saved
+2025-08-09 10:32:25,406 - __main__ - INFO - Saved combined text to E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\(Ebook) - Survival - Wound Closure Manual\(Ebook) - Survival - Wound Closure Manual_text.txt (756629 chars)
+2025-08-09 10:32:25,407 - __main__ - INFO - Successfully processed (Ebook) - Survival - Wound Closure Manual.pdf in 15.99s
+2025-08-09 10:32:25,407 - __main__ - INFO - Processing document: (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:32:25,409 - __main__ - INFO - Processing status for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf: {'extraction_done': False, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:32:25,409 - __main__ - INFO - Starting extraction for: (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:33:07,610 - __main__ - INFO - Extraction completed for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf in 42.20s
+2025-08-09 10:33:07,611 - __main__ - INFO - Combining page fragments for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:33:07,611 - ocr.page_combiner - INFO - Analyzing page fragments in: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\(Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)
+2025-08-09 10:33:07,614 - ocr.page_combiner - INFO - Found 68 page groups
+2025-08-09 10:33:08,076 - ocr.page_combiner - INFO - Page 10 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:08,225 - ocr.page_combiner - INFO - Combined page 10: 6 fragments -> page_10_combined.png
+2025-08-09 10:33:08,611 - ocr.page_combiner - INFO - Page 11 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:08,752 - ocr.page_combiner - INFO - Combined page 11: 6 fragments -> page_11_combined.png
+2025-08-09 10:33:09,110 - ocr.page_combiner - INFO - Page 12 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:09,305 - ocr.page_combiner - INFO - Combined page 12: 6 fragments -> page_12_combined.png
+2025-08-09 10:33:09,535 - ocr.page_combiner - INFO - Page 13 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:09,700 - ocr.page_combiner - INFO - Combined page 13: 6 fragments -> page_13_combined.png
+2025-08-09 10:33:10,127 - ocr.page_combiner - INFO - Page 14 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:10,310 - ocr.page_combiner - INFO - Combined page 14: 6 fragments -> page_14_combined.png
+2025-08-09 10:33:10,475 - ocr.page_combiner - INFO - Page 15 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:10,667 - ocr.page_combiner - INFO - Combined page 15: 6 fragments -> page_15_combined.png
+2025-08-09 10:33:10,978 - ocr.page_combiner - INFO - Page 16 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:11,159 - ocr.page_combiner - INFO - Combined page 16: 6 fragments -> page_16_combined.png
+2025-08-09 10:33:11,518 - ocr.page_combiner - INFO - Page 17 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:11,678 - ocr.page_combiner - INFO - Combined page 17: 6 fragments -> page_17_combined.png
+2025-08-09 10:33:12,079 - ocr.page_combiner - INFO - Page 18 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:12,264 - ocr.page_combiner - INFO - Combined page 18: 6 fragments -> page_18_combined.png
+2025-08-09 10:33:12,474 - ocr.page_combiner - INFO - Page 19 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:12,596 - ocr.page_combiner - INFO - Combined page 19: 6 fragments -> page_19_combined.png
+2025-08-09 10:33:13,026 - ocr.page_combiner - INFO - Page 1 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:13,357 - ocr.page_combiner - INFO - Combined page 1: 6 fragments -> page_1_combined.png
+2025-08-09 10:33:13,810 - ocr.page_combiner - INFO - Page 20 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:13,977 - ocr.page_combiner - INFO - Combined page 20: 6 fragments -> page_20_combined.png
+2025-08-09 10:33:14,364 - ocr.page_combiner - INFO - Page 21 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:14,484 - ocr.page_combiner - INFO - Combined page 21: 6 fragments -> page_21_combined.png
+2025-08-09 10:33:14,973 - ocr.page_combiner - INFO - Page 22 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:15,213 - ocr.page_combiner - INFO - Combined page 22: 6 fragments -> page_22_combined.png
+2025-08-09 10:33:15,578 - ocr.page_combiner - INFO - Page 23 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:15,749 - ocr.page_combiner - INFO - Combined page 23: 6 fragments -> page_23_combined.png
+2025-08-09 10:33:16,189 - ocr.page_combiner - INFO - Page 24 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:16,361 - ocr.page_combiner - INFO - Combined page 24: 6 fragments -> page_24_combined.png
+2025-08-09 10:33:16,716 - ocr.page_combiner - INFO - Page 25 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:16,944 - ocr.page_combiner - INFO - Combined page 25: 6 fragments -> page_25_combined.png
+2025-08-09 10:33:17,388 - ocr.page_combiner - INFO - Page 26 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:17,560 - ocr.page_combiner - INFO - Combined page 26: 6 fragments -> page_26_combined.png
+2025-08-09 10:33:17,949 - ocr.page_combiner - INFO - Page 27 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:18,115 - ocr.page_combiner - INFO - Combined page 27: 6 fragments -> page_27_combined.png
+2025-08-09 10:33:18,548 - ocr.page_combiner - INFO - Page 28 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:18,722 - ocr.page_combiner - INFO - Combined page 28: 6 fragments -> page_28_combined.png
+2025-08-09 10:33:19,087 - ocr.page_combiner - INFO - Page 29 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:19,219 - ocr.page_combiner - INFO - Combined page 29: 6 fragments -> page_29_combined.png
+2025-08-09 10:33:19,466 - ocr.page_combiner - INFO - Page 2 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:19,641 - ocr.page_combiner - INFO - Combined page 2: 6 fragments -> page_2_combined.png
+2025-08-09 10:33:20,024 - ocr.page_combiner - INFO - Page 30 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:20,185 - ocr.page_combiner - INFO - Combined page 30: 6 fragments -> page_30_combined.png
+2025-08-09 10:33:20,559 - ocr.page_combiner - INFO - Page 31 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:20,739 - ocr.page_combiner - INFO - Combined page 31: 6 fragments -> page_31_combined.png
+2025-08-09 10:33:21,162 - ocr.page_combiner - INFO - Page 32 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:21,302 - ocr.page_combiner - INFO - Combined page 32: 6 fragments -> page_32_combined.png
+2025-08-09 10:33:21,700 - ocr.page_combiner - INFO - Page 33 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:21,857 - ocr.page_combiner - INFO - Combined page 33: 6 fragments -> page_33_combined.png
+2025-08-09 10:33:22,271 - ocr.page_combiner - INFO - Page 34 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:22,443 - ocr.page_combiner - INFO - Combined page 34: 6 fragments -> page_34_combined.png
+2025-08-09 10:33:22,805 - ocr.page_combiner - INFO - Page 35 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:22,950 - ocr.page_combiner - INFO - Combined page 35: 6 fragments -> page_35_combined.png
+2025-08-09 10:33:23,295 - ocr.page_combiner - INFO - Page 36 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:23,559 - ocr.page_combiner - INFO - Combined page 36: 6 fragments -> page_36_combined.png
+2025-08-09 10:33:24,007 - ocr.page_combiner - INFO - Page 37 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:24,222 - ocr.page_combiner - INFO - Combined page 37: 6 fragments -> page_37_combined.png
+2025-08-09 10:33:24,740 - ocr.page_combiner - INFO - Page 38 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:25,107 - ocr.page_combiner - INFO - Combined page 38: 6 fragments -> page_38_combined.png
+2025-08-09 10:33:25,475 - ocr.page_combiner - INFO - Page 39 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:25,858 - ocr.page_combiner - INFO - Combined page 39: 6 fragments -> page_39_combined.png
+2025-08-09 10:33:26,057 - ocr.page_combiner - INFO - Page 3 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:26,168 - ocr.page_combiner - INFO - Combined page 3: 6 fragments -> page_3_combined.png
+2025-08-09 10:33:26,451 - ocr.page_combiner - INFO - Page 40 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:26,668 - ocr.page_combiner - INFO - Combined page 40: 6 fragments -> page_40_combined.png
+2025-08-09 10:33:27,047 - ocr.page_combiner - INFO - Page 41 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:27,239 - ocr.page_combiner - INFO - Combined page 41: 6 fragments -> page_41_combined.png
+2025-08-09 10:33:27,518 - ocr.page_combiner - INFO - Page 42 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:27,878 - ocr.page_combiner - INFO - Combined page 42: 6 fragments -> page_42_combined.png
+2025-08-09 10:33:29,018 - ocr.page_combiner - INFO - Page 43 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:29,317 - ocr.page_combiner - INFO - Combined page 43: 6 fragments -> page_43_combined.png
+2025-08-09 10:33:29,803 - ocr.page_combiner - INFO - Page 44 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:29,961 - ocr.page_combiner - INFO - Combined page 44: 6 fragments -> page_44_combined.png
+2025-08-09 10:33:30,362 - ocr.page_combiner - INFO - Page 45 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:30,545 - ocr.page_combiner - INFO - Combined page 45: 6 fragments -> page_45_combined.png
+2025-08-09 10:33:30,760 - ocr.page_combiner - INFO - Page 46 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:30,881 - ocr.page_combiner - INFO - Combined page 46: 6 fragments -> page_46_combined.png
+2025-08-09 10:33:31,186 - ocr.page_combiner - INFO - Page 47 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:31,543 - ocr.page_combiner - INFO - Combined page 47: 6 fragments -> page_47_combined.png
+2025-08-09 10:33:31,980 - ocr.page_combiner - INFO - Page 48 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:32,192 - ocr.page_combiner - INFO - Combined page 48: 6 fragments -> page_48_combined.png
+2025-08-09 10:33:32,526 - ocr.page_combiner - INFO - Page 49 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:32,653 - ocr.page_combiner - INFO - Combined page 49: 6 fragments -> page_49_combined.png
+2025-08-09 10:33:32,955 - ocr.page_combiner - INFO - Page 4 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:33,051 - ocr.page_combiner - INFO - Combined page 4: 6 fragments -> page_4_combined.png
+2025-08-09 10:33:33,323 - ocr.page_combiner - INFO - Page 50 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:33,636 - ocr.page_combiner - INFO - Combined page 50: 6 fragments -> page_50_combined.png
+2025-08-09 10:33:34,024 - ocr.page_combiner - INFO - Page 51 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:34,186 - ocr.page_combiner - INFO - Combined page 51: 6 fragments -> page_51_combined.png
+2025-08-09 10:33:34,652 - ocr.page_combiner - INFO - Page 52 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:34,840 - ocr.page_combiner - INFO - Combined page 52: 6 fragments -> page_52_combined.png
+2025-08-09 10:33:35,227 - ocr.page_combiner - INFO - Page 53 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:35,405 - ocr.page_combiner - INFO - Combined page 53: 6 fragments -> page_53_combined.png
+2025-08-09 10:33:35,760 - ocr.page_combiner - INFO - Page 54 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:36,115 - ocr.page_combiner - INFO - Combined page 54: 6 fragments -> page_54_combined.png
+2025-08-09 10:33:36,503 - ocr.page_combiner - INFO - Page 55 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:36,855 - ocr.page_combiner - INFO - Combined page 55: 6 fragments -> page_55_combined.png
+2025-08-09 10:33:37,212 - ocr.page_combiner - INFO - Page 56 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:37,399 - ocr.page_combiner - INFO - Combined page 56: 6 fragments -> page_56_combined.png
+2025-08-09 10:33:37,790 - ocr.page_combiner - INFO - Page 57 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:38,032 - ocr.page_combiner - INFO - Combined page 57: 6 fragments -> page_57_combined.png
+2025-08-09 10:33:38,390 - ocr.page_combiner - INFO - Page 58 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:38,740 - ocr.page_combiner - INFO - Combined page 58: 6 fragments -> page_58_combined.png
+2025-08-09 10:33:39,169 - ocr.page_combiner - INFO - Page 59 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:39,479 - ocr.page_combiner - INFO - Combined page 59: 6 fragments -> page_59_combined.png
+2025-08-09 10:33:40,011 - ocr.page_combiner - INFO - Page 5 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:40,067 - ocr.page_combiner - INFO - Combined page 5: 6 fragments -> page_5_combined.png
+2025-08-09 10:33:40,447 - ocr.page_combiner - INFO - Page 60 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:40,623 - ocr.page_combiner - INFO - Combined page 60: 6 fragments -> page_60_combined.png
+2025-08-09 10:33:41,071 - ocr.page_combiner - INFO - Page 61 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:41,294 - ocr.page_combiner - INFO - Combined page 61: 6 fragments -> page_61_combined.png
+2025-08-09 10:33:42,123 - ocr.page_combiner - INFO - Page 62 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:42,490 - ocr.page_combiner - INFO - Combined page 62: 6 fragments -> page_62_combined.png
+2025-08-09 10:33:42,882 - ocr.page_combiner - INFO - Page 63 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:43,292 - ocr.page_combiner - INFO - Combined page 63: 6 fragments -> page_63_combined.png
+2025-08-09 10:33:43,711 - ocr.page_combiner - INFO - Page 64 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:43,887 - ocr.page_combiner - INFO - Combined page 64: 6 fragments -> page_64_combined.png
+2025-08-09 10:33:44,204 - ocr.page_combiner - INFO - Page 65 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:44,481 - ocr.page_combiner - INFO - Combined page 65: 6 fragments -> page_65_combined.png
+2025-08-09 10:33:44,801 - ocr.page_combiner - INFO - Page 66 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:44,943 - ocr.page_combiner - INFO - Combined page 66: 6 fragments -> page_66_combined.png
+2025-08-09 10:33:45,374 - ocr.page_combiner - INFO - Page 67 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:45,497 - ocr.page_combiner - INFO - Combined page 67: 6 fragments -> page_67_combined.png
+2025-08-09 10:33:46,364 - ocr.page_combiner - INFO - Page 68 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:46,664 - ocr.page_combiner - INFO - Combined page 68: 6 fragments -> page_68_combined.png
+2025-08-09 10:33:46,999 - ocr.page_combiner - INFO - Page 6 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:47,114 - ocr.page_combiner - INFO - Combined page 6: 6 fragments -> page_6_combined.png
+2025-08-09 10:33:47,504 - ocr.page_combiner - INFO - Page 7 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:47,581 - ocr.page_combiner - INFO - Combined page 7: 6 fragments -> page_7_combined.png
+2025-08-09 10:33:47,904 - ocr.page_combiner - INFO - Page 8 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:48,034 - ocr.page_combiner - INFO - Combined page 8: 6 fragments -> page_8_combined.png
+2025-08-09 10:33:48,301 - ocr.page_combiner - INFO - Page 9 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:33:48,439 - ocr.page_combiner - INFO - Combined page 9: 6 fragments -> page_9_combined.png
+2025-08-09 10:33:48,439 - ocr.page_combiner - INFO - Combined 68 pages that needed combination
+2025-08-09 10:33:48,439 - __main__ - INFO - Successfully combined 68 pages for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:33:48,576 - __main__ - INFO - Cleaned up 408 individual fragments for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)
+2025-08-09 10:33:48,576 - __main__ - INFO - Processing images with OCR for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:33:48,576 - __main__ - INFO - Using 68 combined pages for OCR
+2025-08-09 10:41:19,714 - __main__ - INFO - OCR completed for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf: 68/68 images processed in 451.14s
+2025-08-09 10:41:19,716 - __main__ - INFO - OCR processing completed: 68 results saved
+2025-08-09 10:41:19,717 - __main__ - INFO - Saved combined text to E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\(Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)\(Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_text.txt (161958 chars)
+2025-08-09 10:41:19,718 - __main__ - INFO - Successfully processed (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf in 534.31s
+2025-08-09 10:41:19,718 - __main__ - INFO - Processing document: 4-h Beekeeping.pdf
+2025-08-09 10:41:19,721 - __main__ - INFO - Processing status for 4-h Beekeeping.pdf: {'extraction_done': False, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:41:19,721 - __main__ - INFO - Starting extraction for: 4-h Beekeeping.pdf
+2025-08-09 10:41:19,921 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:19,923 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:19,925 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:19,926 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:19,998 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:19,999 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,000 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,000 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,028 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,029 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,030 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,030 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,119 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,119 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,120 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,121 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,173 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,174 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,175 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,175 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,238 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,239 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,240 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,241 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,302 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,303 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,305 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,305 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,372 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,372 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,373 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,374 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,417 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,417 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,418 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,419 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,457 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,458 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,459 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,459 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,527 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,527 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,529 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,529 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,584 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,584 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,585 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,586 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,654 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,655 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,656 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,657 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,717 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,718 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,719 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,719 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,761 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,762 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,763 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,764 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,839 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,840 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,841 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,841 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,888 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,888 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,890 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,890 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,933 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,934 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,935 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,936 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,999 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:20,999 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,001 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,001 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,041 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,041 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,042 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,043 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,086 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,087 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,087 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,088 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,143 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,144 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,145 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,146 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,216 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,217 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,218 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,218 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,268 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,268 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,269 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,270 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,312 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,313 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,314 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,314 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,381 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,381 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,383 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,383 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,447 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,448 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,450 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,450 - pdfminer.pdfinterp - WARNING - Cannot set gray stroke color because /'P0' is an invalid float value
+2025-08-09 10:41:21,916 - __main__ - INFO - Extraction completed for 4-h Beekeeping.pdf in 2.20s
+2025-08-09 10:41:21,925 - __main__ - INFO - Combining page fragments for 4-h Beekeeping.pdf
+2025-08-09 10:41:21,926 - ocr.page_combiner - INFO - Analyzing page fragments in: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\4-h Beekeeping
+2025-08-09 10:41:21,926 - ocr.page_combiner - INFO - Found 8 page groups
+2025-08-09 10:41:22,065 - ocr.page_combiner - INFO - Page 16 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:41:22,072 - ocr.page_combiner - INFO - Combined page 16: 2 fragments -> page_16_combined.png
+2025-08-09 10:41:22,173 - ocr.page_combiner - INFO - Page 1 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:41:22,209 - ocr.page_combiner - INFO - Combined page 1: 2 fragments -> page_1_combined.png
+2025-08-09 10:41:22,322 - ocr.page_combiner - INFO - Page 9 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:41:22,333 - ocr.page_combiner - INFO - Combined page 9: 2 fragments -> page_9_combined.png
+2025-08-09 10:41:22,333 - ocr.page_combiner - INFO - Combined 3 pages that needed combination
+2025-08-09 10:41:22,334 - __main__ - INFO - Successfully combined 3 pages for 4-h Beekeeping.pdf
+2025-08-09 10:41:22,337 - __main__ - INFO - Cleaned up 11 individual fragments for 4-h Beekeeping
+2025-08-09 10:41:22,337 - __main__ - INFO - Processing images with OCR for 4-h Beekeeping.pdf
+2025-08-09 10:41:22,337 - __main__ - INFO - Using 3 combined pages for OCR
+2025-08-09 10:41:25,200 - __main__ - INFO - OCR completed for 4-h Beekeeping.pdf: 3/3 images processed in 2.86s
+2025-08-09 10:41:25,200 - __main__ - INFO - OCR processing completed: 3 results saved
+2025-08-09 10:41:25,201 - __main__ - INFO - Saved combined text to E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\4-h Beekeeping\4-h Beekeeping_text.txt (108117 chars)
+2025-08-09 10:41:25,202 - __main__ - INFO - Successfully processed 4-h Beekeeping.pdf in 5.48s
+2025-08-09 10:41:25,202 - __main__ - INFO - Processing document: 7 mistakes of Food Storage...By Vicki Tate.pdf
+2025-08-09 10:41:25,204 - __main__ - INFO - Processing status for 7 mistakes of Food Storage...By Vicki Tate.pdf: {'extraction_done': False, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:41:25,204 - __main__ - INFO - Starting extraction for: 7 mistakes of Food Storage...By Vicki Tate.pdf
+2025-08-09 10:41:25,442 - __main__ - INFO - Extraction completed for 7 mistakes of Food Storage...By Vicki Tate.pdf in 0.24s
+2025-08-09 10:41:25,443 - __main__ - INFO - Combining page fragments for 7 mistakes of Food Storage...By Vicki Tate.pdf
+2025-08-09 10:41:25,444 - ocr.page_combiner - INFO - Analyzing page fragments in: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\7 mistakes of Food Storage...By Vicki Tate
+2025-08-09 10:41:25,444 - ocr.page_combiner - INFO - Found 1 page groups
+2025-08-09 10:41:25,444 - ocr.page_combiner - INFO - No pages need combination
+2025-08-09 10:41:25,444 - __main__ - INFO - No page fragments to combine for 7 mistakes of Food Storage...By Vicki Tate.pdf
+2025-08-09 10:41:25,445 - __main__ - INFO - Processing images with OCR for 7 mistakes of Food Storage...By Vicki Tate.pdf
+2025-08-09 10:41:25,445 - __main__ - ERROR - Error processing 7 mistakes of Food Storage...By Vicki Tate.pdf after 0.24s: 'combined_pages'
+2025-08-09 10:41:25,445 - __main__ - INFO - Processing document: Zero_Carbon_Britain_2030.pdf
+2025-08-09 10:41:25,447 - __main__ - INFO - Processing status for Zero_Carbon_Britain_2030.pdf: {'extraction_done': False, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:41:25,447 - __main__ - INFO - Starting extraction for: Zero_Carbon_Britain_2030.pdf
+2025-08-09 10:41:53,328 - __main__ - INFO - Extraction completed for Zero_Carbon_Britain_2030.pdf in 27.88s
+2025-08-09 10:41:53,523 - __main__ - INFO - Combining page fragments for Zero_Carbon_Britain_2030.pdf
+2025-08-09 10:41:53,523 - ocr.page_combiner - INFO - Analyzing page fragments in: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\Zero_Carbon_Britain_2030
+2025-08-09 10:41:53,524 - ocr.page_combiner - INFO - Found 60 page groups
+2025-08-09 10:41:53,653 - ocr.page_combiner - INFO - Page 123 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:41:53,662 - ocr.page_combiner - INFO - Combined page 123: 2 fragments -> page_123_combined.png
+2025-08-09 10:41:53,833 - ocr.page_combiner - INFO - Page 206 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:41:53,844 - ocr.page_combiner - INFO - Combined page 206: 2 fragments -> page_206_combined.png
+2025-08-09 10:41:54,142 - ocr.page_combiner - INFO - Page 217 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:41:54,154 - ocr.page_combiner - INFO - Combined page 217: 2 fragments -> page_217_combined.png
+2025-08-09 10:41:54,285 - ocr.page_combiner - INFO - Page 275 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:41:54,295 - ocr.page_combiner - INFO - Combined page 275: 2 fragments -> page_275_combined.png
+2025-08-09 10:41:54,590 - ocr.page_combiner - INFO - Page 281 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:41:54,597 - ocr.page_combiner - INFO - Combined page 281: 2 fragments -> page_281_combined.png
+2025-08-09 10:41:54,804 - ocr.page_combiner - INFO - Page 76 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:41:54,816 - ocr.page_combiner - INFO - Combined page 76: 2 fragments -> page_76_combined.png
+2025-08-09 10:41:54,817 - ocr.page_combiner - INFO - Combined 6 pages that needed combination
+2025-08-09 10:41:54,817 - __main__ - INFO - Successfully combined 6 pages for Zero_Carbon_Britain_2030.pdf
+2025-08-09 10:41:55,120 - __main__ - INFO - Cleaned up 66 individual fragments for Zero_Carbon_Britain_2030
+2025-08-09 10:41:55,120 - __main__ - INFO - Processing images with OCR for Zero_Carbon_Britain_2030.pdf
+2025-08-09 10:41:55,120 - __main__ - INFO - Using 6 combined pages for OCR
+2025-08-09 10:42:01,985 - __main__ - INFO - OCR completed for Zero_Carbon_Britain_2030.pdf: 6/6 images processed in 6.87s
+2025-08-09 10:42:01,986 - __main__ - INFO - OCR processing completed: 6 results saved
+2025-08-09 10:42:01,992 - __main__ - INFO - Saved combined text to E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\Zero_Carbon_Britain_2030\Zero_Carbon_Britain_2030_text.txt (1980215 chars)
+2025-08-09 10:42:01,993 - __main__ - INFO - Successfully processed Zero_Carbon_Britain_2030.pdf in 36.55s
+2025-08-09 10:42:01,994 - __main__ - INFO - Processing complete. Summary: {'total_documents': 5, 'processed': 4, 'failed': 1, 'total_time': 592.580146074295, 'average_time_per_document': 118.516029214859, 'success_rate': 0.8, 'failed_files': ['\\\\unraid\\upload\\Prep Documents\\test\\7 mistakes of Food Storage...By Vicki Tate.pdf'], 'total_text_length': 2844081, 'total_images': 544}
+2025-08-09 10:42:01,994 - __main__ - INFO - Processing summary saved to: processing_summary.json
+2025-08-09 10:55:33,421 - __main__ - INFO - Loaded configuration from: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\config\default_config.json
+2025-08-09 10:55:33,422 - ocr.ocr_processor - INFO - Set Tesseract path to: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-08-09 10:55:33,435 - ocr.ocr_processor - INFO - Tesseract OCR engine initialized
+2025-08-09 10:55:33,435 - ocr.ocr_processor - INFO - Initializing EasyOCR with language: en
+2025-08-09 10:55:35,080 - ocr.ocr_processor - INFO - EasyOCR engine initialized successfully
+2025-08-09 10:55:35,080 - __main__ - INFO - OCR processor initialized successfully
+2025-08-09 10:55:35,080 - __main__ - INFO - Page combiner initialized successfully
+2025-08-09 10:55:35,080 - __main__ - INFO - Text cleaner initialized successfully
+2025-08-09 10:55:35,080 - __main__ - INFO - Extractors initialized: ['.pdf', '.epub']
+2025-08-09 10:55:35,081 - __main__ - INFO - Starting document processing from: \\unraid\upload\Prep Documents\test
+2025-08-09 10:55:35,137 - __main__ - INFO - Searching for documents with extensions: ['.pdf', '.epub']
+2025-08-09 10:55:35,139 - __main__ - INFO - Found 0 already processed documents
+2025-08-09 10:55:35,166 - __main__ - INFO - Found 10 .pdf files total
+2025-08-09 10:55:35,166 - __main__ - INFO -   - Already processed: 5
+2025-08-09 10:55:35,166 - __main__ - INFO -   - Remaining to process: 5
+2025-08-09 10:55:35,183 - __main__ - INFO - Found 5 documents to process
+2025-08-09 10:55:35,183 - __main__ - INFO - Processing batch 1/1
+2025-08-09 10:55:35,183 - __main__ - INFO - Processing batch of 5 documents with 4 workers
+2025-08-09 10:55:35,184 - __main__ - INFO - Processing document: (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:55:35,185 - __main__ - INFO - Processing document: (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:55:35,185 - __main__ - INFO - Processing document: 4-h Beekeeping.pdf
+2025-08-09 10:55:35,185 - __main__ - INFO - Processing document: 7 mistakes of Food Storage...By Vicki Tate.pdf
+2025-08-09 10:55:35,188 - __main__ - INFO - Processing status for (Ebook) - Survival - Wound Closure Manual.pdf: {'extraction_done': False, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:55:35,188 - __main__ - INFO - Starting extraction for: (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:55:35,189 - __main__ - INFO - Processing status for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf: {'extraction_done': False, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:55:35,189 - __main__ - INFO - Starting extraction for: (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:55:35,189 - __main__ - INFO - Processing status for 4-h Beekeeping.pdf: {'extraction_done': True, 'combination_done': True, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:55:35,189 - __main__ - INFO - Extraction already completed for 4-h Beekeeping.pdf - skipping
+2025-08-09 10:55:35,189 - __main__ - INFO - Processing status for 7 mistakes of Food Storage...By Vicki Tate.pdf: {'extraction_done': True, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:55:35,189 - __main__ - INFO - Extraction already completed for 7 mistakes of Food Storage...By Vicki Tate.pdf - skipping
+2025-08-09 10:55:35,190 - __main__ - INFO - Page combination already completed for 4-h Beekeeping.pdf - skipping
+2025-08-09 10:55:35,190 - __main__ - INFO - Combining page fragments for 7 mistakes of Food Storage...By Vicki Tate.pdf
+2025-08-09 10:55:35,190 - ocr.page_combiner - INFO - Analyzing page fragments in: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\7 mistakes of Food Storage...By Vicki Tate
+2025-08-09 10:55:35,190 - __main__ - INFO - Processing images with OCR for 4-h Beekeeping.pdf
+2025-08-09 10:55:35,190 - __main__ - INFO - Using 2 combined pages for OCR
+2025-08-09 10:55:35,191 - ocr.page_combiner - INFO - Found 1 page groups
+2025-08-09 10:55:35,191 - ocr.page_combiner - INFO - No pages need combination
+2025-08-09 10:55:35,191 - __main__ - INFO - No page fragments to combine for 7 mistakes of Food Storage...By Vicki Tate.pdf
+2025-08-09 10:55:35,191 - __main__ - INFO - Processing images with OCR for 7 mistakes of Food Storage...By Vicki Tate.pdf
+2025-08-09 10:55:35,191 - __main__ - INFO - Using 1 individual images for OCR (no combination needed)
+2025-08-09 10:55:42,350 - __main__ - INFO - OCR completed for 7 mistakes of Food Storage...By Vicki Tate.pdf: 0/1 images processed in 7.16s
+2025-08-09 10:55:42,540 - __main__ - INFO - OCR processing completed: 0 results saved
+2025-08-09 10:55:42,572 - __main__ - WARNING - No text content to save for 7 mistakes of Food Storage...By Vicki Tate.pdf
+2025-08-09 10:55:42,877 - __main__ - INFO - Successfully processed 7 mistakes of Food Storage...By Vicki Tate.pdf in 7.69s
+2025-08-09 10:55:42,894 - __main__ - INFO - Processing document: Zero_Carbon_Britain_2030.pdf
+2025-08-09 10:55:43,294 - __main__ - INFO - Processing status for Zero_Carbon_Britain_2030.pdf: {'extraction_done': False, 'combination_done': False, 'ocr_done': False, 'text_saved': False}
+2025-08-09 10:55:43,309 - __main__ - INFO - Starting extraction for: Zero_Carbon_Britain_2030.pdf
+2025-08-09 10:55:45,355 - extractors.pdf_extractor - WARNING - Failed to extract image 0 from page 0: unsupported colorspace for 'png'
+2025-08-09 10:55:51,196 - __main__ - INFO - Extraction completed for (Ebook) - Survival - Wound Closure Manual.pdf in 16.01s
+2025-08-09 10:55:51,357 - __main__ - INFO - Combining page fragments for (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:55:51,396 - ocr.page_combiner - INFO - Analyzing page fragments in: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\(Ebook) - Survival - Wound Closure Manual
+2025-08-09 10:55:51,628 - ocr.page_combiner - INFO - Found 38 page groups
+2025-08-09 10:55:52,861 - ocr.page_combiner - INFO - Page 12 has 3 text-containing fragments - combining for better OCR
+2025-08-09 10:55:53,494 - ocr.page_combiner - INFO - Combined page 12: 3 fragments -> page_12_combined.png
+2025-08-09 10:55:55,806 - __main__ - INFO - OCR completed for 4-h Beekeeping.pdf: 2/2 images processed in 20.62s
+2025-08-09 10:55:55,961 - __main__ - INFO - OCR processing completed: 2 results saved
+2025-08-09 10:55:56,053 - __main__ - INFO - Saved combined text to E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\4-h Beekeeping\4-h Beekeeping_text.txt (103 chars)
+2025-08-09 10:55:56,131 - __main__ - INFO - Successfully processed 4-h Beekeeping.pdf in 20.95s
+2025-08-09 10:55:57,013 - ocr.page_combiner - INFO - Page 27 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:55:57,226 - ocr.page_combiner - INFO - Combined page 27: 2 fragments -> page_27_combined.png
+2025-08-09 10:56:08,520 - ocr.page_combiner - INFO - Page 41 has 3 text-containing fragments - combining for better OCR
+2025-08-09 10:56:09,168 - ocr.page_combiner - INFO - Combined page 41: 3 fragments -> page_41_combined.png
+2025-08-09 10:56:12,593 - ocr.page_combiner - INFO - Page 53 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:56:12,612 - ocr.page_combiner - INFO - Combined page 53: 2 fragments -> page_53_combined.png
+2025-08-09 10:56:13,573 - ocr.page_combiner - INFO - Combined 4 pages that needed combination
+2025-08-09 10:56:13,574 - __main__ - INFO - Successfully combined 4 pages for (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:56:13,601 - __main__ - INFO - Cleaned up 59 individual fragments for (Ebook) - Survival - Wound Closure Manual
+2025-08-09 10:56:13,601 - __main__ - INFO - Processing images with OCR for (Ebook) - Survival - Wound Closure Manual.pdf
+2025-08-09 10:56:13,602 - __main__ - INFO - Using 4 combined pages for OCR
+2025-08-09 10:56:14,940 - __main__ - INFO - Extraction completed for Zero_Carbon_Britain_2030.pdf in 31.63s
+2025-08-09 10:56:15,140 - __main__ - INFO - Combining page fragments for Zero_Carbon_Britain_2030.pdf
+2025-08-09 10:56:15,141 - ocr.page_combiner - INFO - Analyzing page fragments in: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\Zero_Carbon_Britain_2030
+2025-08-09 10:56:15,142 - ocr.page_combiner - INFO - Found 60 page groups
+2025-08-09 10:56:15,340 - ocr.page_combiner - INFO - Page 123 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:56:15,351 - ocr.page_combiner - INFO - Combined page 123: 2 fragments -> page_123_combined.png
+2025-08-09 10:56:15,528 - ocr.page_combiner - INFO - Page 206 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:56:15,542 - ocr.page_combiner - INFO - Combined page 206: 2 fragments -> page_206_combined.png
+2025-08-09 10:56:15,850 - ocr.page_combiner - INFO - Page 217 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:56:15,938 - ocr.page_combiner - INFO - Combined page 217: 2 fragments -> page_217_combined.png
+2025-08-09 10:56:16,146 - ocr.page_combiner - INFO - Page 275 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:56:16,158 - ocr.page_combiner - INFO - Combined page 275: 2 fragments -> page_275_combined.png
+2025-08-09 10:56:16,513 - ocr.page_combiner - INFO - Page 281 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:56:16,522 - ocr.page_combiner - INFO - Combined page 281: 2 fragments -> page_281_combined.png
+2025-08-09 10:56:16,734 - ocr.page_combiner - INFO - Page 76 has 2 text-containing fragments - combining for better OCR
+2025-08-09 10:56:16,750 - ocr.page_combiner - INFO - Combined page 76: 2 fragments -> page_76_combined.png
+2025-08-09 10:56:16,750 - ocr.page_combiner - INFO - Combined 6 pages that needed combination
+2025-08-09 10:56:16,751 - __main__ - INFO - Successfully combined 6 pages for Zero_Carbon_Britain_2030.pdf
+2025-08-09 10:56:16,768 - __main__ - INFO - Cleaned up 66 individual fragments for Zero_Carbon_Britain_2030
+2025-08-09 10:56:16,768 - __main__ - INFO - Processing images with OCR for Zero_Carbon_Britain_2030.pdf
+2025-08-09 10:56:16,769 - __main__ - INFO - Using 6 combined pages for OCR
+2025-08-09 10:56:17,381 - __main__ - INFO - OCR completed for (Ebook) - Survival - Wound Closure Manual.pdf: 2/4 images processed in 3.78s
+2025-08-09 10:56:17,381 - __main__ - INFO - OCR processing completed: 2 results saved
+2025-08-09 10:56:17,385 - __main__ - INFO - Saved combined text to E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\(Ebook) - Survival - Wound Closure Manual\(Ebook) - Survival - Wound Closure Manual_text.txt (756629 chars)
+2025-08-09 10:56:17,386 - __main__ - INFO - Successfully processed (Ebook) - Survival - Wound Closure Manual.pdf in 42.20s
+2025-08-09 10:56:26,168 - __main__ - INFO - OCR completed for Zero_Carbon_Britain_2030.pdf: 6/6 images processed in 9.40s
+2025-08-09 10:56:26,169 - __main__ - INFO - OCR processing completed: 6 results saved
+2025-08-09 10:56:26,199 - __main__ - INFO - Saved combined text to E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\Zero_Carbon_Britain_2030\Zero_Carbon_Britain_2030_text.txt (1980215 chars)
+2025-08-09 10:56:26,199 - __main__ - INFO - Successfully processed Zero_Carbon_Britain_2030.pdf in 43.31s
+2025-08-09 10:56:50,339 - __main__ - INFO - Extraction completed for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf in 75.15s
+2025-08-09 10:56:50,339 - __main__ - INFO - Combining page fragments for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:56:50,339 - ocr.page_combiner - INFO - Analyzing page fragments in: E:\Projects\programming_2\Prepper-AI-Model\Process-Books\data\processed\(Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)
+2025-08-09 10:56:50,341 - ocr.page_combiner - INFO - Found 68 page groups
+2025-08-09 10:56:50,799 - ocr.page_combiner - INFO - Page 10 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:50,950 - ocr.page_combiner - INFO - Combined page 10: 6 fragments -> page_10_combined.png
+2025-08-09 10:56:51,330 - ocr.page_combiner - INFO - Page 11 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:51,481 - ocr.page_combiner - INFO - Combined page 11: 6 fragments -> page_11_combined.png
+2025-08-09 10:56:51,833 - ocr.page_combiner - INFO - Page 12 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:51,987 - ocr.page_combiner - INFO - Combined page 12: 6 fragments -> page_12_combined.png
+2025-08-09 10:56:52,201 - ocr.page_combiner - INFO - Page 13 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:52,340 - ocr.page_combiner - INFO - Combined page 13: 6 fragments -> page_13_combined.png
+2025-08-09 10:56:52,759 - ocr.page_combiner - INFO - Page 14 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:52,938 - ocr.page_combiner - INFO - Combined page 14: 6 fragments -> page_14_combined.png
+2025-08-09 10:56:53,099 - ocr.page_combiner - INFO - Page 15 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:53,267 - ocr.page_combiner - INFO - Combined page 15: 6 fragments -> page_15_combined.png
+2025-08-09 10:56:53,574 - ocr.page_combiner - INFO - Page 16 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:53,751 - ocr.page_combiner - INFO - Combined page 16: 6 fragments -> page_16_combined.png
+2025-08-09 10:56:54,098 - ocr.page_combiner - INFO - Page 17 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:54,373 - ocr.page_combiner - INFO - Combined page 17: 6 fragments -> page_17_combined.png
+2025-08-09 10:56:54,758 - ocr.page_combiner - INFO - Page 18 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:54,909 - ocr.page_combiner - INFO - Combined page 18: 6 fragments -> page_18_combined.png
+2025-08-09 10:56:55,109 - ocr.page_combiner - INFO - Page 19 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:55,229 - ocr.page_combiner - INFO - Combined page 19: 6 fragments -> page_19_combined.png
+2025-08-09 10:56:55,651 - ocr.page_combiner - INFO - Page 1 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:55,919 - ocr.page_combiner - INFO - Combined page 1: 6 fragments -> page_1_combined.png
+2025-08-09 10:56:56,358 - ocr.page_combiner - INFO - Page 20 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:56,513 - ocr.page_combiner - INFO - Combined page 20: 6 fragments -> page_20_combined.png
+2025-08-09 10:56:56,895 - ocr.page_combiner - INFO - Page 21 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:57,011 - ocr.page_combiner - INFO - Combined page 21: 6 fragments -> page_21_combined.png
+2025-08-09 10:56:57,482 - ocr.page_combiner - INFO - Page 22 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:57,684 - ocr.page_combiner - INFO - Combined page 22: 6 fragments -> page_22_combined.png
+2025-08-09 10:56:58,043 - ocr.page_combiner - INFO - Page 23 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:58,197 - ocr.page_combiner - INFO - Combined page 23: 6 fragments -> page_23_combined.png
+2025-08-09 10:56:58,639 - ocr.page_combiner - INFO - Page 24 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:58,798 - ocr.page_combiner - INFO - Combined page 24: 6 fragments -> page_24_combined.png
+2025-08-09 10:56:59,149 - ocr.page_combiner - INFO - Page 25 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:59,280 - ocr.page_combiner - INFO - Combined page 25: 6 fragments -> page_25_combined.png
+2025-08-09 10:56:59,716 - ocr.page_combiner - INFO - Page 26 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:56:59,871 - ocr.page_combiner - INFO - Combined page 26: 6 fragments -> page_26_combined.png
+2025-08-09 10:57:00,252 - ocr.page_combiner - INFO - Page 27 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:00,410 - ocr.page_combiner - INFO - Combined page 27: 6 fragments -> page_27_combined.png
+2025-08-09 10:57:00,833 - ocr.page_combiner - INFO - Page 28 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:00,990 - ocr.page_combiner - INFO - Combined page 28: 6 fragments -> page_28_combined.png
+2025-08-09 10:57:01,345 - ocr.page_combiner - INFO - Page 29 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:01,603 - ocr.page_combiner - INFO - Combined page 29: 6 fragments -> page_29_combined.png
+2025-08-09 10:57:01,840 - ocr.page_combiner - INFO - Page 2 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:01,989 - ocr.page_combiner - INFO - Combined page 2: 6 fragments -> page_2_combined.png
+2025-08-09 10:57:02,357 - ocr.page_combiner - INFO - Page 30 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:02,507 - ocr.page_combiner - INFO - Combined page 30: 6 fragments -> page_30_combined.png
+2025-08-09 10:57:02,868 - ocr.page_combiner - INFO - Page 31 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:03,014 - ocr.page_combiner - INFO - Combined page 31: 6 fragments -> page_31_combined.png
+2025-08-09 10:57:03,414 - ocr.page_combiner - INFO - Page 32 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:03,562 - ocr.page_combiner - INFO - Combined page 32: 6 fragments -> page_32_combined.png
+2025-08-09 10:57:03,944 - ocr.page_combiner - INFO - Page 33 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:04,090 - ocr.page_combiner - INFO - Combined page 33: 6 fragments -> page_33_combined.png
+2025-08-09 10:57:04,493 - ocr.page_combiner - INFO - Page 34 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:04,631 - ocr.page_combiner - INFO - Combined page 34: 6 fragments -> page_34_combined.png
+2025-08-09 10:57:04,979 - ocr.page_combiner - INFO - Page 35 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:05,112 - ocr.page_combiner - INFO - Combined page 35: 6 fragments -> page_35_combined.png
+2025-08-09 10:57:05,460 - ocr.page_combiner - INFO - Page 36 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:05,639 - ocr.page_combiner - INFO - Combined page 36: 6 fragments -> page_36_combined.png
+2025-08-09 10:57:06,081 - ocr.page_combiner - INFO - Page 37 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:06,231 - ocr.page_combiner - INFO - Combined page 37: 6 fragments -> page_37_combined.png
+2025-08-09 10:57:06,733 - ocr.page_combiner - INFO - Page 38 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:06,994 - ocr.page_combiner - INFO - Combined page 38: 6 fragments -> page_38_combined.png
+2025-08-09 10:57:07,351 - ocr.page_combiner - INFO - Page 39 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:07,629 - ocr.page_combiner - INFO - Combined page 39: 6 fragments -> page_39_combined.png
+2025-08-09 10:57:07,813 - ocr.page_combiner - INFO - Page 3 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:07,896 - ocr.page_combiner - INFO - Combined page 3: 6 fragments -> page_3_combined.png
+2025-08-09 10:57:08,155 - ocr.page_combiner - INFO - Page 40 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:08,318 - ocr.page_combiner - INFO - Combined page 40: 6 fragments -> page_40_combined.png
+2025-08-09 10:57:08,668 - ocr.page_combiner - INFO - Page 41 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:08,826 - ocr.page_combiner - INFO - Combined page 41: 6 fragments -> page_41_combined.png
+2025-08-09 10:57:09,100 - ocr.page_combiner - INFO - Page 42 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:09,381 - ocr.page_combiner - INFO - Combined page 42: 6 fragments -> page_42_combined.png
+2025-08-09 10:57:10,530 - ocr.page_combiner - INFO - Page 43 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:10,813 - ocr.page_combiner - INFO - Combined page 43: 6 fragments -> page_43_combined.png
+2025-08-09 10:57:11,284 - ocr.page_combiner - INFO - Page 44 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:11,429 - ocr.page_combiner - INFO - Combined page 44: 6 fragments -> page_44_combined.png
+2025-08-09 10:57:11,828 - ocr.page_combiner - INFO - Page 45 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:11,995 - ocr.page_combiner - INFO - Combined page 45: 6 fragments -> page_45_combined.png
+2025-08-09 10:57:12,212 - ocr.page_combiner - INFO - Page 46 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:12,333 - ocr.page_combiner - INFO - Combined page 46: 6 fragments -> page_46_combined.png
+2025-08-09 10:57:12,631 - ocr.page_combiner - INFO - Page 47 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:12,919 - ocr.page_combiner - INFO - Combined page 47: 6 fragments -> page_47_combined.png
+2025-08-09 10:57:13,351 - ocr.page_combiner - INFO - Page 48 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:13,531 - ocr.page_combiner - INFO - Combined page 48: 6 fragments -> page_48_combined.png
+2025-08-09 10:57:13,858 - ocr.page_combiner - INFO - Page 49 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:13,981 - ocr.page_combiner - INFO - Combined page 49: 6 fragments -> page_49_combined.png
+2025-08-09 10:57:14,272 - ocr.page_combiner - INFO - Page 4 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:14,365 - ocr.page_combiner - INFO - Combined page 4: 6 fragments -> page_4_combined.png
+2025-08-09 10:57:14,633 - ocr.page_combiner - INFO - Page 50 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:14,892 - ocr.page_combiner - INFO - Combined page 50: 6 fragments -> page_50_combined.png
+2025-08-09 10:57:15,277 - ocr.page_combiner - INFO - Page 51 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:15,436 - ocr.page_combiner - INFO - Combined page 51: 6 fragments -> page_51_combined.png
+2025-08-09 10:57:15,895 - ocr.page_combiner - INFO - Page 52 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:16,090 - ocr.page_combiner - INFO - Combined page 52: 6 fragments -> page_52_combined.png
+2025-08-09 10:57:16,460 - ocr.page_combiner - INFO - Page 53 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:16,626 - ocr.page_combiner - INFO - Combined page 53: 6 fragments -> page_53_combined.png
+2025-08-09 10:57:16,965 - ocr.page_combiner - INFO - Page 54 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:17,437 - ocr.page_combiner - INFO - Combined page 54: 6 fragments -> page_54_combined.png
+2025-08-09 10:57:17,817 - ocr.page_combiner - INFO - Page 55 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:18,099 - ocr.page_combiner - INFO - Combined page 55: 6 fragments -> page_55_combined.png
+2025-08-09 10:57:18,445 - ocr.page_combiner - INFO - Page 56 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:18,620 - ocr.page_combiner - INFO - Combined page 56: 6 fragments -> page_56_combined.png
+2025-08-09 10:57:19,002 - ocr.page_combiner - INFO - Page 57 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:19,187 - ocr.page_combiner - INFO - Combined page 57: 6 fragments -> page_57_combined.png
+2025-08-09 10:57:19,551 - ocr.page_combiner - INFO - Page 58 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:19,857 - ocr.page_combiner - INFO - Combined page 58: 6 fragments -> page_58_combined.png
+2025-08-09 10:57:20,286 - ocr.page_combiner - INFO - Page 59 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:20,576 - ocr.page_combiner - INFO - Combined page 59: 6 fragments -> page_59_combined.png
+2025-08-09 10:57:21,107 - ocr.page_combiner - INFO - Page 5 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:21,162 - ocr.page_combiner - INFO - Combined page 5: 6 fragments -> page_5_combined.png
+2025-08-09 10:57:21,540 - ocr.page_combiner - INFO - Page 60 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:21,739 - ocr.page_combiner - INFO - Combined page 60: 6 fragments -> page_60_combined.png
+2025-08-09 10:57:22,175 - ocr.page_combiner - INFO - Page 61 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:22,352 - ocr.page_combiner - INFO - Combined page 61: 6 fragments -> page_61_combined.png
+2025-08-09 10:57:23,161 - ocr.page_combiner - INFO - Page 62 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:23,461 - ocr.page_combiner - INFO - Combined page 62: 6 fragments -> page_62_combined.png
+2025-08-09 10:57:23,831 - ocr.page_combiner - INFO - Page 63 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:24,124 - ocr.page_combiner - INFO - Combined page 63: 6 fragments -> page_63_combined.png
+2025-08-09 10:57:24,525 - ocr.page_combiner - INFO - Page 64 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:24,678 - ocr.page_combiner - INFO - Combined page 64: 6 fragments -> page_64_combined.png
+2025-08-09 10:57:24,990 - ocr.page_combiner - INFO - Page 65 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:25,128 - ocr.page_combiner - INFO - Combined page 65: 6 fragments -> page_65_combined.png
+2025-08-09 10:57:25,441 - ocr.page_combiner - INFO - Page 66 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:25,574 - ocr.page_combiner - INFO - Combined page 66: 6 fragments -> page_66_combined.png
+2025-08-09 10:57:25,989 - ocr.page_combiner - INFO - Page 67 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:26,104 - ocr.page_combiner - INFO - Combined page 67: 6 fragments -> page_67_combined.png
+2025-08-09 10:57:26,913 - ocr.page_combiner - INFO - Page 68 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:27,161 - ocr.page_combiner - INFO - Combined page 68: 6 fragments -> page_68_combined.png
+2025-08-09 10:57:27,480 - ocr.page_combiner - INFO - Page 6 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:27,582 - ocr.page_combiner - INFO - Combined page 6: 6 fragments -> page_6_combined.png
+2025-08-09 10:57:27,949 - ocr.page_combiner - INFO - Page 7 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:28,025 - ocr.page_combiner - INFO - Combined page 7: 6 fragments -> page_7_combined.png
+2025-08-09 10:57:28,322 - ocr.page_combiner - INFO - Page 8 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:28,452 - ocr.page_combiner - INFO - Combined page 8: 6 fragments -> page_8_combined.png
+2025-08-09 10:57:28,709 - ocr.page_combiner - INFO - Page 9 has 6 text-containing fragments - combining for better OCR
+2025-08-09 10:57:28,837 - ocr.page_combiner - INFO - Combined page 9: 6 fragments -> page_9_combined.png
+2025-08-09 10:57:28,838 - ocr.page_combiner - INFO - Combined 68 pages that needed combination
+2025-08-09 10:57:28,838 - __main__ - INFO - Successfully combined 68 pages for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:57:28,937 - __main__ - INFO - Cleaned up 408 individual fragments for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)
+2025-08-09 10:57:28,938 - __main__ - INFO - Processing images with OCR for (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977).pdf
+2025-08-09 10:57:28,938 - __main__ - INFO - Using 68 combined pages for OCR
