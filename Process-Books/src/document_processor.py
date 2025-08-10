@@ -16,10 +16,11 @@ from config_manager import ConfigManager
 
 from extractors.pdf_extractor import PDFExtractor
 from extractors.epub_extractor import EPUBExtractor
-from text_processor.text_cleaner import TextCleaner
+from text_processor.text_cleaner import EnhancedTextCleaner
 from ocr.ocr_processor import OCRProcessor
 from ocr.multi_ocr_processor import MultiOCRProcessor
 from ocr.page_combiner import PageCombiner
+from image_processor.image_processor import ImageProcessor
 
 logger = logging.getLogger(__name__)
 
@@ -46,7 +47,7 @@ class DocumentProcessor:
             warnings.filterwarnings("ignore", message="RNN module weights are not part of single contiguous chunk of memory")
         
         self.extractors = self._initialize_extractors()
-        self.text_cleaner = TextCleaner(self.config.get('text_processing', {}))
+        self.text_cleaner = EnhancedTextCleaner(self.config.get('text_processing', {}))
         
         # Initialize OCR processor (multi-OCR or single)
         ocr_config = self.config.get('ocr', {})
@@ -58,6 +59,9 @@ class DocumentProcessor:
             logger.info("Single OCR processor initialized")
         
         self.page_combiner = PageCombiner(self.config.get('page_combination', {'vertical_margin': 0}))
+        
+        # Initialize image processor
+        self.image_processor = ImageProcessor(self.config.get('image_processing', {}))
         
         # Register cleanup handler
         exit_manager.register_cleanup_handler(self._cleanup_processor)
@@ -217,7 +221,9 @@ class DocumentProcessor:
             'extraction_done': False,
             'combination_done': False,
             'ocr_done': False,
-            'text_saved': False
+            'text_saved': False,
+            'enhanced_text_processing_done': False,
+            'image_processing_done': False
         }
         
         if not output_dir.exists():
@@ -231,13 +237,29 @@ class DocumentProcessor:
         combined_files = list(output_dir.glob("*_combined.png"))
         status['combination_done'] = len(combined_files) > 0
         
-        # Check if OCR is done (OCR results exist)
+        # Check if OCR is done (OCR results exist and are not empty)
         ocr_files = list(output_dir.glob("*_ocr.txt")) + list(output_dir.glob("*_ocr_results.json"))
-        status['ocr_done'] = len(ocr_files) > 0
+        status['ocr_done'] = False
+        for ocr_file in ocr_files:
+            try:
+                if ocr_file.stat().st_size > 0:  # Check if file is not empty
+                    status['ocr_done'] = True
+                    break
+            except Exception:
+                continue
         
         # Check if text is saved
         text_files = list(output_dir.glob("*_text.txt"))
         status['text_saved'] = len(text_files) > 0
+        
+        # Check if enhanced text processing is done
+        processed_files = list(output_dir.glob("*_processed.txt")) + list(output_dir.glob("*_processed.json"))
+        status['enhanced_text_processing_done'] = len(processed_files) > 0
+        
+        # Check if image processing is done
+        optimized_images = list(output_dir.glob("*_optimized.*"))
+        image_metadata = list(output_dir.glob("*_metadata.json"))
+        status['image_processing_done'] = len(optimized_images) > 0 and len(image_metadata) > 0
         
         return status
     
@@ -368,16 +390,80 @@ class DocumentProcessor:
                 if 'processing_steps' not in extraction_result:
                     extraction_result['processing_steps'] = []
             
-            # Step 2: Clean text (if we have text)
-            if extraction_result['text']:
+            # Step 2: Process text through enhanced pipeline (if we have text and not already done)
+            if extraction_result['text'] and not status['enhanced_text_processing_done']:
                 try:
-                    extraction_result['text'] = self.text_cleaner.clean_text(
-                        extraction_result['text']
+                    logger.info(f"Processing text through enhanced pipeline for {file_path.name}")
+                    processed_data = self.text_cleaner.process_text(
+                        extraction_result['text'], str(file_path.name)
                     )
-                    extraction_result['processing_steps'].append('text_cleaning')
+                    
+                    # Save processed text and metadata
+                    output_path = output_dir / f"{file_path.stem}_processed"
+                    text_path, metadata_path = self.text_cleaner.save_processed_text(processed_data, output_path)
+                    
+                    # Update extraction result with processed text
+                    extraction_result['text'] = processed_data['cleaned_text']
+                    extraction_result['metadata'] = processed_data['metadata']
+                    extraction_result['structure'] = processed_data['structure']
+                    extraction_result['categories'] = processed_data['categories']
+                    extraction_result['statistics'] = processed_data['statistics']
+                    extraction_result['processing_steps'].append('enhanced_text_processing')
+                    
+                    # Log processing results
+                    stats = processed_data['statistics']
+                    logger.info(f"Enhanced text processing completed for {file_path.name}")
+                    logger.info(f"  - Words: {stats['word_count']}")
+                    logger.info(f"  - Chapters: {stats['chapter_count']}")
+                    logger.info(f"  - Sections: {stats['section_count']}")
+                    logger.info(f"  - Categories: {stats['category_count']}")
+                    
+                    if processed_data['metadata']:
+                        metadata = processed_data['metadata']
+                        if metadata.title:
+                            logger.info(f"  - Title: {metadata.title}")
+                        if metadata.author:
+                            logger.info(f"  - Author: {metadata.author}")
+                        if metadata.isbn:
+                            logger.info(f"  - ISBN: {metadata.isbn}")
+                    
+                    if processed_data['categories']:
+                        categories = list(processed_data['categories'].keys())
+                        logger.info(f"  - Categories: {', '.join(categories)}")
+                        
                 except Exception as e:
-                    logger.warning(f"Text cleaning failed for {file_path.name}: {e}")
-                    # Continue with uncleaned text
+                    logger.warning(f"Enhanced text processing failed for {file_path.name}: {e}")
+                    # Fall back to basic text cleaning
+                    try:
+                        extraction_result['text'] = self.text_cleaner._clean_text(extraction_result['text'])
+                        extraction_result['processing_steps'].append('basic_text_cleaning')
+                    except Exception as e2:
+                        logger.warning(f"Basic text cleaning also failed for {file_path.name}: {e2}")
+                        # Continue with uncleaned text
+            elif status['enhanced_text_processing_done']:
+                logger.info(f"Enhanced text processing already completed for {file_path.name} - skipping")
+                # Load existing processed data
+                processed_text_files = list(output_dir.glob("*_processed.txt"))
+                processed_metadata_files = list(output_dir.glob("*_processed.json"))
+                
+                if processed_text_files:
+                    try:
+                        with open(processed_text_files[0], 'r', encoding='utf-8') as f:
+                            extraction_result['text'] = f.read()
+                    except Exception as e:
+                        logger.warning(f"Failed to load existing processed text for {file_path.name}: {e}")
+                
+                if processed_metadata_files:
+                    try:
+                        import json
+                        with open(processed_metadata_files[0], 'r', encoding='utf-8') as f:
+                            metadata_data = json.load(f)
+                            extraction_result['metadata'] = metadata_data.get('metadata')
+                            extraction_result['structure'] = metadata_data.get('structure')
+                            extraction_result['categories'] = metadata_data.get('categories')
+                            extraction_result['statistics'] = metadata_data.get('statistics')
+                    except Exception as e:
+                        logger.warning(f"Failed to load existing processed metadata for {file_path.name}: {e}")
             
             # Step 3: Combine page fragments (if not already done and we have images)
             if extraction_result['images'] and not status['combination_done']:
@@ -505,6 +591,7 @@ class DocumentProcessor:
                 # Save OCR results
                 ocr_results_path = output_dir / f"{file_path.stem}_ocr_results.json"
                 try:
+                    import json
                     with open(ocr_results_path, 'w', encoding='utf-8') as f:
                         json.dump(ocr_results, f, indent=2, ensure_ascii=False)
                     logger.info(f"OCR processing completed: {len(ocr_results)} results saved")
@@ -516,18 +603,64 @@ class DocumentProcessor:
                 ocr_files = list(output_dir.glob("*_ocr_results.json"))
                 if ocr_files:
                     try:
+                        import json
                         with open(ocr_files[0], 'r', encoding='utf-8') as f:
-                            extraction_result['ocr_results'] = json.load(f)
+                            loaded_results = json.load(f)
+                            extraction_result['ocr_results'] = loaded_results
+                            logger.info(f"Loaded {len(loaded_results)} existing OCR results for {file_path.name}")
                     except Exception as e:
                         logger.warning(f"Failed to load existing OCR results for {file_path.name}: {e}")
                         extraction_result['ocr_results'] = []
                 else:
                     extraction_result['ocr_results'] = []
+                    logger.warning(f"No OCR results file found for {file_path.name} despite OCR being marked as done")
+                
                 # Ensure processing_steps is initialized
                 if 'processing_steps' not in extraction_result:
                     extraction_result['processing_steps'] = []
+                
+                # Ensure OCR results are saved (in case file was empty or missing)
+                if extraction_result.get('ocr_results'):
+                    ocr_results_path = output_dir / f"{file_path.stem}_ocr_results.json"
+                    try:
+                        with open(ocr_results_path, 'w', encoding='utf-8') as f:
+                            json.dump(extraction_result['ocr_results'], f, indent=2, ensure_ascii=False)
+                        logger.info(f"Ensured OCR results are saved: {len(extraction_result['ocr_results'])} results")
+                    except Exception as e:
+                        logger.warning(f"Failed to save OCR results for {file_path.name}: {e}")
             
-            # Step 5: Save final text (if not already done)
+            # Step 5: Process images (if we have images and image processing is enabled)
+            if (extraction_result.get('images') and 
+                self.config.get('image_processing', {}).get('extract_images', True)):
+                try:
+                    logger.info(f"Processing images for {file_path.name}")
+                    image_start = time.time()
+                    
+                    # Process images through the image processor
+                    processed_images = self.image_processor.process_images(
+                        extraction_result['images'], output_dir
+                    )
+                    
+                    # Add processed images to extraction result
+                    extraction_result['processed_images'] = processed_images
+                    extraction_result['processing_steps'].append('image_processing')
+                    
+                    # Log image processing results
+                    if processed_images:
+                        summary = self.image_processor.get_processing_summary(processed_images)
+                        logger.info(f"Image processing completed for {file_path.name}")
+                        logger.info(f"  - Processed: {summary.get('total_images', 0)} images")
+                        logger.info(f"  - Compression: {summary.get('compression_ratio', 0):.1%}")
+                        logger.info(f"  - Categories: {list(summary.get('categories', {}).keys())}")
+                        logger.info(f"  - Average quality: {summary.get('average_quality_score', 0):.2f}")
+                    
+                    image_time = time.time() - image_start
+                    logger.info(f"Image processing completed in {image_time:.2f}s")
+                    
+                except Exception as e:
+                    logger.warning(f"Image processing failed for {file_path.name}: {e}")
+            
+            # Step 6: Save final text (if not already done)
             if not status['text_saved']:
                 # Combine extracted text and OCR results
                 final_text = extraction_result['text'] or ""
@@ -564,6 +697,7 @@ class DocumentProcessor:
                 'processing_steps': extraction_result.get('processing_steps', [])
             }
             try:
+                import json
                 with open(metadata_path, 'w') as f:
                     json.dump(metadata, f, indent=2)
             except Exception as e:
