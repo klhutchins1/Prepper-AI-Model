@@ -17,6 +17,7 @@ from config_manager import ConfigManager
 from extractors.pdf_extractor import PDFExtractor
 from extractors.epub_extractor import EPUBExtractor
 from text_processor.text_cleaner import EnhancedTextCleaner
+from text_processor.simple_text_quality_processor import SimpleTextQualityProcessor
 from ocr.ocr_processor import OCRProcessor
 from ocr.multi_ocr_processor import MultiOCRProcessor
 from ocr.page_combiner import PageCombiner
@@ -48,6 +49,11 @@ class DocumentProcessor:
         
         self.extractors = self._initialize_extractors()
         self.text_cleaner = EnhancedTextCleaner(self.config.get('text_processing', {}))
+        
+        # Initialize text quality processor
+        text_quality_config = self.config.get('text_quality', {})
+        self.text_quality_processor = SimpleTextQualityProcessor(text_quality_config)
+        logger.info("Text quality processor initialized")
         
         # Initialize OCR processor (multi-OCR or single)
         ocr_config = self.config.get('ocr', {})
@@ -660,7 +666,7 @@ class DocumentProcessor:
                 except Exception as e:
                     logger.warning(f"Image processing failed for {file_path.name}: {e}")
             
-            # Step 6: Save final text (if not already done)
+            # Step 6: Save final text with quality processing (if not already done)
             if not status['text_saved']:
                 # Combine extracted text and OCR results
                 final_text = extraction_result['text'] or ""
@@ -673,15 +679,76 @@ class DocumentProcessor:
                         final_text = ocr_text
                 
                 if final_text:
-                    # Save combined text
-                    text_path = output_dir / f"{file_path.stem}_text.txt"
+                    # Apply text quality processing
+                    logger.info(f"Applying text quality processing to {file_path.name}")
                     try:
-                        with open(text_path, 'w', encoding='utf-8') as f:
-                            f.write(final_text)
-                        logger.info(f"Saved combined text to {text_path} ({len(final_text)} chars)")
+                        improved_text, quality_score = self.text_quality_processor.process_text_quality(final_text, "combined")
+                        
+                        # Log quality assessment results
+                        logger.info(f"Text quality assessment for {file_path.name}:")
+                        logger.info(f"  - Overall score: {quality_score.overall_score:.3f}")
+                        logger.info(f"  - Readability: {quality_score.readability_score:.3f}")
+                        logger.info(f"  - Spelling: {quality_score.spelling_score:.3f}")
+                        logger.info(f"  - Grammar: {quality_score.grammar_score:.3f}")
+                        logger.info(f"  - Coherence: {quality_score.coherence_score:.3f}")
+                        logger.info(f"  - Word quality: {quality_score.word_quality_score:.3f}")
+                        logger.info(f"  - Corrections applied: {len(quality_score.corrections_applied)}")
+                        
+                        # Save original text
+                        text_path = output_dir / f"{file_path.stem}_text.txt"
+                        try:
+                            with open(text_path, 'w', encoding='utf-8') as f:
+                                f.write(final_text)
+                            logger.info(f"Saved original text to {text_path} ({len(final_text)} chars)")
+                        except Exception as e:
+                            logger.error(f"Failed to save original text: {e}")
+                        
+                        # Save improved text
+                        improved_text_path = output_dir / f"{file_path.stem}_processed.txt"
+                        try:
+                            with open(improved_text_path, 'w', encoding='utf-8') as f:
+                                f.write(improved_text)
+                            logger.info(f"Saved improved text to {improved_text_path} ({len(improved_text)} chars)")
+                        except Exception as e:
+                            logger.error(f"Failed to save improved text: {e}")
+                        
+                        # Save quality assessment results
+                        quality_path = output_dir / f"{file_path.stem}_quality_assessment.json"
+                        try:
+                            quality_data = {
+                                'overall_score': quality_score.overall_score,
+                                'readability_score': quality_score.readability_score,
+                                'spelling_score': quality_score.spelling_score,
+                                'grammar_score': quality_score.grammar_score,
+                                'coherence_score': quality_score.coherence_score,
+                                'word_quality_score': quality_score.word_quality_score,
+                                'confidence': quality_score.confidence,
+                                'issues': quality_score.issues,
+                                'corrections_applied': quality_score.corrections_applied,
+                                'should_use_text': self.text_quality_processor.should_use_text(quality_score)
+                            }
+                            with open(quality_path, 'w', encoding='utf-8') as f:
+                                json.dump(quality_data, f, indent=2, ensure_ascii=False)
+                            logger.info(f"Saved quality assessment to {quality_path}")
+                        except Exception as e:
+                            logger.error(f"Failed to save quality assessment: {e}")
+                        
+                        # Update extraction result with quality information
+                        extraction_result['quality_assessment'] = quality_data
+                        extraction_result['processing_steps'].append('text_quality_processing')
                         extraction_result['processing_steps'].append('text_saving')
+                        
                     except Exception as e:
-                        logger.error(f"Failed to save text: {e}")
+                        logger.warning(f"Text quality processing failed for {file_path.name}: {e}")
+                        # Fallback to saving original text without quality processing
+                        text_path = output_dir / f"{file_path.stem}_text.txt"
+                        try:
+                            with open(text_path, 'w', encoding='utf-8') as f:
+                                f.write(final_text)
+                            logger.info(f"Saved text without quality processing to {text_path} ({len(final_text)} chars)")
+                            extraction_result['processing_steps'].append('text_saving')
+                        except Exception as save_error:
+                            logger.error(f"Failed to save text: {save_error}")
                 else:
                     logger.warning(f"No text content to save for {file_path.name}")
             
@@ -694,7 +761,8 @@ class DocumentProcessor:
                 'images_count': len(extraction_result.get('images', [])),
                 'combined_pages_count': len(extraction_result.get('combined_pages', {})),
                 'ocr_results_count': len(extraction_result.get('ocr_results', [])),
-                'processing_steps': extraction_result.get('processing_steps', [])
+                'processing_steps': extraction_result.get('processing_steps', []),
+                'quality_assessment': extraction_result.get('quality_assessment', {})
             }
             try:
                 import json
@@ -718,7 +786,8 @@ class DocumentProcessor:
                 'combined_pages_count': len(extraction_result.get('combined_pages', {})),
                 'ocr_results_count': len(extraction_result.get('ocr_results', [])),
                 'output_dir': str(output_dir),
-                'metadata_path': str(metadata_path)
+                'metadata_path': str(metadata_path),
+                'quality_assessment': extraction_result.get('quality_assessment', {})
             }
             
             logger.info(f"Successfully processed {file_path.name} in {processing_time:.2f}s")

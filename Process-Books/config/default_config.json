@@ -35,6 +35,22 @@
     "categorize_content": true,
     "confidence_threshold": 0.7
   },
+  "text_quality": {
+    "min_quality_score": 0.6,
+    "enable_spell_check": true,
+    "enable_grammar_check": true,
+    "enable_language_validation": true,
+    "enable_ocr_correction": true,
+    "use_quality_threshold": true,
+    "enable_text_version_selection": true,
+    "quality_weights": {
+      "readability": 0.2,
+      "spelling": 0.3,
+      "grammar": 0.2,
+      "coherence": 0.15,
+      "word_quality": 0.15
+    }
+  },
   "ocr": {
     "enabled": true,
     "use_multi_ocr": true,

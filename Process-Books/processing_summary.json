@@ -2,10 +2,10 @@
   "total_documents": 5,
   "processed": 5,
   "failed": 0,
-  "total_time": 356.1031813621521,
-  "average_time_per_document": 71.22063627243043,
+  "total_time": 175.87859630584717,
+  "average_time_per_document": 35.175719261169434,
   "success_rate": 1.0,
   "failed_files": [],
   "total_text_length": 2853062,
-  "total_images": 247
+  "total_images": 83
 }
