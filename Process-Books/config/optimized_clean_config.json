@@ -1,0 +1,40 @@
+{
+  "input_dir": "data/raw",
+  "output_dir": "data/processed",
+  "metadata_dir": "data/metadata",
+  "max_workers": 1,
+  "batch_size": 1,
+  "suppress_pytorch_warnings": true,
+  "use_quorum_for_pdfs": true,
+  "save_batch_summary": false,
+  "save_duplicate_files": false,
+  "extractors": {
+    "marker": {
+      "marker_path": "auto",
+      "use_llm": false,
+      "force_ocr": false,
+      "debug": false,
+      "workers": 1,
+      "max_pages": null,
+      "output_format": "markdown",
+      "timeout_seconds": 1800,
+      "enable_process_monitoring": true,
+      "max_memory_mb": 4096,
+      "kill_on_timeout": true,
+      "enable_quorum_validation": true,
+      "quorum_threshold": 0.7,
+      "fallback_to_other_extractors": true,
+      "performance_optimizations": {
+        "use_gpu": true,
+        "page_range": null,
+        "paginate_output": false,
+        "strip_existing_ocr": false,
+        "disable_image_extraction": true,
+        "converter_cls": "marker.converters.pdf.PdfConverter",
+        "processors": null,
+        "config_json": null,
+        "llm_service": "marker.services.gemini.GoogleGeminiService"
+      }
+    }
+  }
+}

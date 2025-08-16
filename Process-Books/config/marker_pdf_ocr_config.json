@@ -1,0 +1,82 @@
+{
+  "input_directory": "data/raw",
+  "output_directory": "data/processed",
+  "log_level": "INFO",
+  "max_workers": 2,
+  "batch_size": 3,
+  "enable_quorum_validation": false,
+  "use_quorum_for_pdfs": false,
+  
+  "quorum_processing": {
+    "enabled": false,
+    "quorum_threshold": 0.7,
+    "min_methods_for_quorum": 2,
+    "method_weights": {
+      "marker": 1.0,
+      "pdf_extractor": 0.8
+    },
+    "enable_quality_filtering": true,
+    "min_quality_threshold": 0.4
+  },
+  
+  "marker": {
+    "enabled": true,
+    "enable_quorum_validation": false,
+    "timeout_seconds": 1800,
+    "enable_process_monitoring": true,
+    "max_memory_mb": 4096,
+    "kill_on_timeout": true,
+    "performance_optimizations": {
+      "use_gpu": true,
+      "page_range": null,
+      "paginate_output": false,
+      "strip_existing_ocr": false,
+      "disable_image_extraction": true,
+      "converter_cls": "marker.converters.pdf.PdfConverter",
+      "processors": null,
+      "config_json": null,
+      "llm_service": null
+    }
+  },
+  
+  "pdf_extractor": {
+    "enabled": true,
+    "enable_quorum_validation": false,
+    "extract_images": true,
+    "extract_metadata": true,
+    "max_pages": 100,
+    "timeout_seconds": 300,
+    "image_quality": 95,
+    "min_image_size": 100
+  },
+  
+  "text_processing": {
+    "enable_quality_assessment": true,
+    "enable_spell_check": true,
+    "enable_readability_analysis": true,
+    "min_text_length": 100,
+    "max_text_length": 1000000
+  },
+  
+  "ocr": {
+    "enabled": true,
+    "ocr_extracted_images": true,
+    "ocr_timeout": 60,
+    "use_tesseract": true,
+    "use_easyocr": true,
+    "use_paddleocr": false,
+    "min_confidence": 0.3,
+    "consensus_threshold": 0.7,
+    "min_agreement": 2,
+    "enable_spell_check": true,
+    "enable_context_validation": true
+  },
+  
+  "output": {
+    "save_individual_extractor_results": true,
+    "save_quorum_metadata": true,
+    "save_processing_results": true,
+    "save_batch_summary": false,
+    "output_format": "txt"
+  }
+}

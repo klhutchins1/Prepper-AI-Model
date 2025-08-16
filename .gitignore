@@ -17,3 +17,8 @@ Inference-Engine/data/cache/search_cache.pkl
 Inference-Engine/data/vectorstore/metadata.pkl
 Inference-Engine/data/vectorstore/faiss.index
 Inference-Engine/data/vectorstore/bm25_index.json
+Inference-Engine/search_results.jsonl
+Inference-Engine/data/cache/cache_metadata.json
+Inference-Engine/models/embeddings/all-MiniLM-L6-v2/vocab.txt
+Inference-Engine/data/cache/cache_metadata.json
+
