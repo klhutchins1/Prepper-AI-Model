@@ -133,6 +133,9 @@ class PDFExtractor(BaseExtractor):
                             # Generate filename
                             img_hash = hashlib.md5(img_data).hexdigest()[:8]
                             filename = f"page_{page_num+1}_img_{img_index+1}_{img_hash}.png"
+                            
+                            # Ensure output directory exists
+                            output_dir.mkdir(parents=True, exist_ok=True)
                             output_path = output_dir / filename
                             
                             # Save image
@@ -239,4 +242,51 @@ class PDFExtractor(BaseExtractor):
             filtered_lines.append(line)
         
         return '\n'.join(filtered_lines)
+    
+    def get_extraction_quality_metrics(self, file_path: Path) -> Dict[str, float]:
+        """
+        Get quality metrics for the extraction process.
+        
+        Args:
+            file_path: Path to the PDF file
+            
+        Returns:
+            Dictionary containing quality metrics
+        """
+        try:
+            # Extract text and assess quality
+            extracted_text = self.extract_text(file_path)
+            
+            if not extracted_text:
+                return {
+                    'text_length': 0,
+                    'word_count': 0,
+                    'quality_score': 0.0,
+                    'confidence': 0.0
+                }
+            
+            # Import quality processor
+            from ..text_processor.text_quality_processor import TextQualityProcessor
+            quality_processor = TextQualityProcessor(self.config)
+            
+            # Assess quality
+            quality_report = quality_processor._assess_text_quality(extracted_text)
+            
+            return {
+                'text_length': len(extracted_text),
+                'word_count': len(extracted_text.split()),
+                'quality_score': quality_report.overall_score,
+                'confidence': quality_report.confidence,
+                'readability_score': quality_report.readability_score,
+                'spelling_score': quality_report.spelling_score
+            }
+            
+        except Exception as e:
+            logger.error(f"Error getting quality metrics: {e}")
+            return {
+                'text_length': 0,
+                'word_count': 0,
+                'quality_score': 0.0,
+                'confidence': 0.0
+            }
 

@@ -17,12 +17,8 @@ except ImportError:
     SPELLCHECKER_AVAILABLE = False
     logging.warning("spellchecker not available - install with: pip install pyspellchecker")
 
-try:
-    import language_tool_python
-    LANGUAGETOOL_AVAILABLE = True
-except ImportError:
-    LANGUAGETOOL_AVAILABLE = False
-    logging.warning("language_tool_python not available - install with: pip install language-tool-python")
+# LanguageTool disabled to avoid Java dependency
+LANGUAGETOOL_AVAILABLE = False
 
 # Alternative grammar checking without Java dependency
 try:
@@ -82,7 +78,6 @@ class TextQualityProcessor:
         
         # Initialize tools
         self.spell_checker = None
-        self.language_tool = None
         self.nltk_available = NLTK_AVAILABLE
         self._initialize_tools()
         
@@ -239,12 +234,12 @@ class TextQualityProcessor:
             except Exception as e:
                 logger.warning(f"Failed to initialize spell checker: {e}")
         
-        if self.enable_grammar_check and LANGUAGETOOL_AVAILABLE:
-            try:
-                self.language_tool = language_tool_python.LanguageTool('en-US')
-                logger.info("Language tool initialized")
-            except Exception as e:
-                logger.warning(f"Failed to initialize language tool: {e}")
+        # Disable LanguageTool to avoid Java dependency issues
+        # Use NLTK and spellchecker instead
+        if self.enable_grammar_check and self.nltk_available:
+            logger.info("Grammar checking enabled using NLTK")
+        elif self.enable_grammar_check:
+            logger.warning("Grammar checking disabled - NLTK not available")
     
     def process_text_quality(self, text: str, source_type: str = "extracted") -> Tuple[str, TextQualityScore]:
         """
@@ -360,23 +355,12 @@ class TextQualityProcessor:
         """Apply grammar checking corrections using NLTK and pattern matching."""
         corrections = []
         
-        if self.language_tool:
-            # Use language tool if available
-            try:
-                matches = self.language_tool.check(text)
-                for match in matches:
-                    if match.replacements:
-                        replacement = match.replacements[0]
-                        text = text[:match.offset] + replacement + text[match.offset + match.errorLength:]
-                        corrections.append(f"Grammar: '{match.message}' -> '{replacement}'")
-                return text, corrections
-            except Exception as e:
-                logger.warning(f"Language tool grammar checking failed: {e}")
-        
-        # Fallback to NLTK-based grammar checking
+        # Use NLTK-based grammar checking (no Java dependency)
         if self.nltk_available:
             text, nltk_corrections = self._apply_nltk_grammar_checking(text)
             corrections.extend(nltk_corrections)
+        else:
+            logger.warning("Grammar checking disabled - NLTK not available")
         
         return text, corrections
     

@@ -1,6 +1,30 @@
 # Prepper-AI-Model Document Processing
 
-A comprehensive document processing pipeline that extracts text and images from PDF and EPUB files using OCR and intelligent text processing.
+Note: This README focuses on the processing component only. For the full end-to-end workflow (setup, processing, indexing, GGUF export), see the top-level `README.md` in the repository root.
+
+A comprehensive document processing pipeline that extracts text and images from PDF and EPUB files using OCR and intelligent text processing, with **Marker PDF extractor integration** for high-quality text extraction and **quorum-based accuracy validation**.
+
+## 🆕 New: Marker PDF Extractor Integration
+
+This project now includes integration with the [Marker PDF extractor](https://github.com/datalab-to/marker), providing:
+
+- **95.67% accuracy** (vs 84.24% for LLaMAParse)
+- **2.84 seconds** average processing time per page
+- **Quorum-based validation** for improved accuracy
+- **Automatic fallback** to other extractors
+- **Quality assessment** and comparison
+
+### Quick Marker Setup
+```bash
+# Install Marker
+python install_marker.py
+
+# Test integration
+python test_marker_quorum_integration.py
+
+# See full documentation
+cat MARKER_INTEGRATION_GUIDE.md
+```
 
 ## 🚀 Quick Start
 

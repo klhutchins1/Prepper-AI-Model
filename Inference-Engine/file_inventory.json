@@ -1,0 +1,177 @@
+{
+  "scan_timestamp": "2025-08-12T16:46:04.874885",
+  "base_directory": "E:\\Projects\\programming_2\\Prepper-AI-Model\\Inference-Engine",
+  "categories": {
+    "core_modules": {
+      "description": "Essential modules for the enhanced RAG pipeline",
+      "expected_files": [
+        "advanced_preprocessing.py",
+        "enhanced_rag_pipeline.py",
+        "query_optimization.py",
+        "master_pipeline.py"
+      ],
+      "found_files": [
+        "advanced_preprocessing.py",
+        "enhanced_rag_pipeline.py",
+        "query_optimization.py",
+        "master_pipeline.py"
+      ],
+      "missing_files": []
+    },
+    "testing": {
+      "description": "Test scripts for validation and debugging",
+      "expected_files": [
+        "test_query_optimization.py"
+      ],
+      "found_files": [
+        "test_query_optimization.py"
+      ],
+      "missing_files": []
+    },
+    "temporary": {
+      "description": "Temporary test files that can be cleaned up",
+      "expected_files": [
+        "test_rag_build.py",
+        "quick_test.py",
+        "test_specific.py",
+        "test_enhanced_retrieval.py",
+        "test_advanced_retrieval.py",
+        "simple_query_test.py",
+        "test_ensemble_fix.py",
+        "fix_processed_text.py",
+        "apply_advanced_preprocessing.py",
+        "disable_cache_fix.py"
+      ],
+      "found_files": [
+        "test_rag_build.py",
+        "quick_test.py",
+        "test_specific.py",
+        "test_enhanced_retrieval.py",
+        "test_advanced_retrieval.py",
+        "simple_query_test.py",
+        "test_ensemble_fix.py",
+        "fix_processed_text.py",
+        "apply_advanced_preprocessing.py",
+        "disable_cache_fix.py"
+      ],
+      "missing_files": []
+    },
+    "utilities": {
+      "description": "Utility scripts and configuration files",
+      "expected_files": [
+        "run_pipeline.bat",
+        "file_inventory.py"
+      ],
+      "found_files": [
+        "run_pipeline.bat",
+        "file_inventory.py"
+      ],
+      "missing_files": []
+    },
+    "documentation": {
+      "description": "Generated documentation",
+      "expected_files": [
+        "docs/README.md",
+        "docs/PIPELINE.md",
+        "docs/USAGE.md"
+      ],
+      "found_files": [],
+      "missing_files": [
+        "docs/README.md",
+        "docs/PIPELINE.md",
+        "docs/USAGE.md"
+      ]
+    },
+    "logs": {
+      "description": "Log files from pipeline execution",
+      "expected_files": [
+        "master_pipeline.log"
+      ],
+      "found_files": [
+        "master_pipeline.log"
+      ],
+      "missing_files": []
+    }
+  },
+  "unclassified_files": [
+    "apply_enhanced_preprocessing.py",
+    "demo_complete_system.py",
+    "demo_rag_quality_analysis.py",
+    "demo_rag_retrieval_only.py",
+    "demo_real_books_rag.py",
+    "demo_real_books_rag_improved.py",
+    "demo_real_rag_local.py",
+    "demo_real_rag_system.py",
+    "demo_simplified_working.py",
+    "enhanced_preprocessing.py",
+    "fix_cache_issue.py",
+    "INFERENCE_ENGINE_SUMMARY.md",
+    "README.md",
+    "requirements.txt",
+    "test_advanced_retrieval_no_cache.py",
+    "test_inference_engine.py",
+    "test_integration.py",
+    "test_retrieval.py",
+    "config\\inference_config.json",
+    "logs\\inference_engine.log",
+    "logs\\rag_pipeline.log",
+    "__pycache__\\advanced_preprocessing.cpython-312.pyc",
+    "__pycache__\\demo_rag_retrieval_only.cpython-312.pyc",
+    "__pycache__\\enhanced_preprocessing.cpython-312.pyc",
+    "__pycache__\\enhanced_rag_pipeline.cpython-312.pyc",
+    "__pycache__\\query_optimization.cpython-312.pyc",
+    "data\\cache\\cache_metadata.json",
+    "data\\cache\\embeddings_cache.pkl",
+    "data\\cache\\search_cache.pkl",
+    "data\\vectorstore\\bm25_index.json",
+    "data\\vectorstore\\faiss.index",
+    "data\\vectorstore\\metadata.pkl",
+    "models\\embeddings\\all-MiniLM-L6-v2\\config.json",
+    "models\\embeddings\\all-MiniLM-L6-v2\\config_sentence_transformers.json",
+    "models\\embeddings\\all-MiniLM-L6-v2\\model.safetensors",
+    "models\\embeddings\\all-MiniLM-L6-v2\\modules.json",
+    "models\\embeddings\\all-MiniLM-L6-v2\\README.md",
+    "models\\embeddings\\all-MiniLM-L6-v2\\sentence_bert_config.json",
+    "models\\embeddings\\all-MiniLM-L6-v2\\special_tokens_map.json",
+    "models\\embeddings\\all-MiniLM-L6-v2\\tokenizer.json",
+    "models\\embeddings\\all-MiniLM-L6-v2\\tokenizer_config.json",
+    "models\\embeddings\\all-MiniLM-L6-v2\\vocab.txt",
+    "models\\embeddings\\all-MiniLM-L6-v2\\1_Pooling\\config.json",
+    "src\\inference\\inference_pipeline.py",
+    "src\\inference\\response_cache.py",
+    "src\\inference\\text_generator.py",
+    "src\\inference\\__init__.py",
+    "src\\integration\\context_manager.py",
+    "src\\integration\\fallback_manager.py",
+    "src\\integration\\quality_assurance.py",
+    "src\\integration\\rag_integration.py",
+    "src\\integration\\__init__.py",
+    "src\\models\\model_loader.py",
+    "src\\models\\model_manager.py",
+    "src\\models\\model_optimizer.py",
+    "src\\models\\__init__.py",
+    "src\\optimization\\performance_profiler.py",
+    "src\\optimization\\pruning_manager.py",
+    "src\\optimization\\quantization_manager.py",
+    "src\\optimization\\__init__.py",
+    "src\\inference\\__pycache__\\inference_pipeline.cpython-312.pyc",
+    "src\\inference\\__pycache__\\response_cache.cpython-312.pyc",
+    "src\\inference\\__pycache__\\text_generator.cpython-312.pyc",
+    "src\\inference\\__pycache__\\__init__.cpython-312.pyc",
+    "src\\integration\\__pycache__\\context_manager.cpython-312.pyc",
+    "src\\integration\\__pycache__\\fallback_manager.cpython-312.pyc",
+    "src\\integration\\__pycache__\\quality_assurance.cpython-312.pyc",
+    "src\\integration\\__pycache__\\rag_integration.cpython-312.pyc",
+    "src\\integration\\__pycache__\\__init__.cpython-312.pyc",
+    "src\\models\\__pycache__\\model_loader.cpython-312.pyc",
+    "src\\models\\__pycache__\\model_manager.cpython-312.pyc",
+    "src\\models\\__pycache__\\model_optimizer.cpython-312.pyc",
+    "src\\models\\__pycache__\\__init__.cpython-312.pyc",
+    "src\\optimization\\__pycache__\\performance_profiler.cpython-312.pyc",
+    "src\\optimization\\__pycache__\\pruning_manager.cpython-312.pyc",
+    "src\\optimization\\__pycache__\\quantization_manager.cpython-312.pyc",
+    "src\\optimization\\__pycache__\\__init__.cpython-312.pyc"
+  ],
+  "missing_files": [],
+  "extra_files": []
+}

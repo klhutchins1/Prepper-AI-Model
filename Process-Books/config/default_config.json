@@ -1,10 +1,11 @@
 {
-  "input_dir": "\\\\unraid\\upload\\Prep Documents\\test",
+  "input_dir": "\\\\unraid\\upload\\Prep Documents\\test\\",
   "output_dir": "data/processed",
   "metadata_dir": "data/metadata",
   "max_workers": 6,
   "batch_size": 10,
   "suppress_pytorch_warnings": true,
+  "use_quorum_for_pdfs": true,
   "extractors": {
     "pdf": {
       "use_pymupdf": true,
@@ -17,6 +18,34 @@
       "extract_images": true,
       "clean_html": true,
       "remove_navigation": true
+    },
+    "marker": {
+      "marker_path": "auto",
+      "use_llm": false,
+      "force_ocr": false,
+      "debug": false,
+      "workers": 1,
+      "max_pages": null,
+      "output_format": "markdown",
+      "enable_quorum_validation": true,
+      "quorum_threshold": 0.7,
+      "fallback_to_other_extractors": true
+    }
+  },
+  "quorum_processing": {
+    "enabled": true,
+    "quorum_threshold": 0.7,
+    "min_methods_for_quorum": 2,
+    "min_quality_threshold": 0.5,
+    "enable_quality_filtering": true,
+    "method_weights": {
+      "marker": 1.0,
+      "pdf_extractor": 0.8,
+      "epub_extractor": 0.8
+    },
+    "similarity_weights": {
+      "jaccard_similarity": 0.7,
+      "character_similarity": 0.3
     }
   },
   "text_processing": {

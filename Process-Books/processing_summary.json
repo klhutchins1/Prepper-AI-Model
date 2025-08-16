@@ -1,11 +1,14 @@
 {
-  "total_documents": 5,
-  "processed": 5,
-  "failed": 0,
-  "total_time": 175.87859630584717,
-  "average_time_per_document": 35.175719261169434,
-  "success_rate": 1.0,
-  "failed_files": [],
-  "total_text_length": 2853062,
-  "total_images": 83
+  "total_files": 458,
+  "successful": 0,
+  "failed": 458,
+  "total_processing_time": 0,
+  "total_final_text_length": 0,
+  "total_images": 0,
+  "total_combined_images": 0,
+  "enhanced_processing": true,
+  "method_selections": {
+    "none": 458
+  },
+  "processing_steps_summary": {}
 }

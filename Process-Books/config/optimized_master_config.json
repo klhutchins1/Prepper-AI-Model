@@ -1,0 +1,277 @@
+{
+  "input_dir": "\\\\unraid\\upload\\Prep Documents\\",
+  "output_dir": "data/processed",
+  "metadata_dir": "data/metadata",
+  "max_workers": 4,
+  "batch_size": 8,
+  "suppress_pytorch_warnings": true,
+  "use_quorum_for_pdfs": true,
+  "save_batch_summary": true,
+  "save_duplicate_files": false,
+  "enable_process_monitoring": true,
+  "graceful_shutdown_timeout": 30,
+  "force_kill_after_timeout": true,
+  "save_partial_results": true,
+  "resume_from_checkpoint": true,
+  
+  "extractors": {
+    "pdf": {
+      "use_pymupdf": true,
+      "use_pdfplumber": true,
+      "extract_images": true,
+      "image_quality": 95,
+      "min_image_size": 100,
+      "extract_metadata": true,
+      "max_pages": null,
+      "timeout_seconds": 300
+    },
+    "epub": {
+      "extract_images": true,
+      "clean_html": true,
+      "remove_navigation": true,
+      "extract_metadata": true
+    },
+    "marker": {
+      "marker_path": "auto",
+      "use_llm": false,
+      "force_ocr": false,
+      "debug": false,
+      "workers": 1,
+      "max_pages": null,
+      "output_format": "markdown",
+      "timeout_seconds": 3600,
+      "enable_process_monitoring": true,
+      "max_memory_mb": 8192,
+      "kill_on_timeout": true,
+      "enable_quorum_validation": true,
+      "quorum_threshold": 0.7,
+      "fallback_to_other_extractors": true,
+      "gpu_priority": true,
+      "force_gpu": true,
+      "performance_optimizations": {
+        "use_gpu": true,
+        "force_gpu": true,
+        "gpu_memory_fraction": 0.8,
+        "page_range": null,
+        "paginate_output": false,
+        "strip_existing_ocr": false,
+        "disable_image_extraction": true,
+        "converter_cls": "marker.converters.pdf.PdfConverter",
+        "processors": null,
+        "config_json": null,
+        "llm_service": "marker.services.gemini.GoogleGeminiService",
+        "gpu_optimizations": {
+          "use_cuda": true,
+          "use_tensorrt": false,
+          "mixed_precision": true,
+          "gpu_memory_growth": true,
+          "allow_gpu_memory_growth": true
+        }
+      }
+    }
+  },
+  
+  "quorum_processing": {
+    "enabled": true,
+    "quorum_threshold": 0.7,
+    "min_methods_for_quorum": 2,
+    "min_quality_threshold": 0.5,
+    "enable_quality_filtering": true,
+    "method_weights": {
+      "marker": 1.0,
+      "pdf_extractor": 0.8,
+      "epub_extractor": 0.8
+    },
+    "similarity_weights": {
+      "jaccard_similarity": 0.7,
+      "character_similarity": 0.3
+    },
+    "consensus_threshold": 0.7,
+    "min_agreement": 2
+  },
+  
+  "text_processing": {
+    "remove_headers_footers": true,
+    "remove_page_numbers": true,
+    "normalize_whitespace": true,
+    "remove_special_chars": false,
+    "min_chunk_size": 100,
+    "max_line_length": 1000,
+    "detect_chapters": true,
+    "detect_sections": true,
+    "detect_headings": true,
+    "extract_metadata": true,
+    "extract_isbn": true,
+    "extract_dates": true,
+    "categorize_content": true,
+    "confidence_threshold": 0.7,
+    "enable_quality_assessment": true,
+    "enable_readability_analysis": true,
+    "min_text_length": 100,
+    "max_text_length": 1000000,
+    "remove_duplicates": true,
+    "normalize_unicode": true
+  },
+  
+  "text_quality": {
+    "min_quality_score": 0.6,
+    "min_confidence": 0.5,
+    "enable_spell_check": true,
+    "enable_grammar_check": true,
+    "enable_language_validation": true,
+    "enable_ocr_correction": true,
+    "use_quality_threshold": true,
+    "enable_text_version_selection": true,
+    "quality_weights": {
+      "readability": 0.2,
+      "spelling": 0.3,
+      "grammar": 0.2,
+      "coherence": 0.15,
+      "word_quality": 0.15
+    }
+  },
+  
+  "ocr": {
+    "enabled": true,
+    "use_content_detection": true,
+    "ocr_extracted_images": true,
+    "language": "eng",
+    "confidence_threshold": 30,
+    "min_confidence": 0.3,
+    "use_tesseract": true,
+    "use_easyocr": true,
+    "use_paddleocr": true,
+    "preprocess_image": true,
+    "min_text_length": 3,
+    "timeout_seconds": 60,
+    "ocr_timeout": 60,
+    "max_retries": 2,
+    "suppress_warnings": false,
+    "min_image_size": 50,
+    "max_image_size": 5000,
+    "consensus_threshold": 0.7,
+    "min_agreement": 2,
+    "enable_spell_check": true,
+    "enable_context_validation": true,
+    "gpu_priority": true,
+    "fallback_to_cpu": true,
+    "gpu_optimization": {
+      "batch_size": 8,
+      "max_concurrent": 4,
+      "memory_fraction": 0.9,
+      "mixed_precision": true,
+      "tensor_cores": true,
+      "cuda_graphs": true,
+      "optimization_level": "O3"
+    },
+    "content_detection": {
+      "text_ratio_threshold": 0.1,
+      "edge_density_threshold": 0.05,
+      "contour_density_threshold": 0.02,
+      "color_variance_threshold": 1000,
+      "min_text_confidence": 0.5,
+      "min_text_length": 10,
+      "text_weight": 0.6,
+      "drawing_weight": 0.4
+    }
+  },
+  
+  "page_combination": {
+    "enabled": true,
+    "vertical_margin": 0,
+    "max_page_width": 2000,
+    "max_page_height": 3000,
+    "min_fragments_for_combination": 2,
+    "suppress_warnings": true
+  },
+  
+  "image_processing": {
+    "extract_images": true,
+    "optimize_images": true,
+    "categorize_images": true,
+    "generate_metadata": true,
+    "max_width": 2000,
+    "max_height": 2000,
+    "quality": 75,
+    "format": "JPEG",
+    "confidence_threshold": 0.6,
+    "use_quorum_detection": true,
+    "quorum_threshold": 0.6,
+    "method_weights": {
+      "feature_based": 1.0,
+      "texture_analysis": 0.8,
+      "shape_analysis": 0.9,
+      "color_analysis": 0.7,
+      "edge_analysis": 0.85,
+      "pattern_recognition": 0.95,
+      "frequency_analysis": 0.9,
+      "histogram_analysis": 0.8,
+      "contour_analysis": 0.95,
+      "symmetry_analysis": 0.7,
+      "gradient_analysis": 0.85,
+      "entropy_analysis": 0.9
+    }
+  },
+  
+  "output": {
+    "save_individual_extractor_results": true,
+    "save_quorum_metadata": true,
+    "save_processing_results": true,
+    "save_batch_summary": true,
+    "output_format": "txt"
+  },
+  
+  "logging": {
+    "level": "INFO",
+    "file": "processing.log",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "suppress_warnings": true
+  },
+  
+  "performance": {
+    "enable_gpu_optimization": true,
+    "memory_optimization": true,
+    "parallel_processing": true,
+    "cache_results": true,
+    "compression": true,
+    "max_memory_usage_mb": 8192,
+    "enable_streaming": true,
+    "batch_optimization": true,
+    "gpu_optimization": {
+      "max_concurrent_processes": 4,
+      "gpu_memory_fraction": 0.9,
+      "mixed_precision": true,
+      "tensor_cores": true,
+      "memory_pool": true,
+      "cuda_graphs": true,
+      "optimization_level": "O3"
+    },
+    "faiss": {
+      "use_gpu": false,
+      "gpu_memory_fraction": 0.8,
+      "fallback_to_cpu": true,
+      "index_type": "IVFFlat",
+      "nlist": 100,
+      "nprobe": 10
+    }
+  },
+  
+  "error_handling": {
+    "continue_on_error": true,
+    "retry_failed_extractions": true,
+    "max_retries": 3,
+    "log_errors": true,
+    "save_error_reports": true,
+    "graceful_degradation": true
+  },
+  
+  "validation": {
+    "validate_output_quality": true,
+    "check_file_integrity": true,
+    "verify_metadata": true,
+    "validate_text_content": true,
+    "quality_threshold": 0.6,
+    "enable_auto_correction": true
+  }
+}
+

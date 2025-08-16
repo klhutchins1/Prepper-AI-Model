@@ -336,9 +336,16 @@ class ImageProcessor:
             # Reshape image to 2D array of pixels
             pixels = image.reshape(-1, 3)
             
+            # Determine optimal number of clusters based on unique colors
+            unique_colors = np.unique(pixels, axis=0)
+            n_unique = len(unique_colors)
+            
+            # Use adaptive clustering - don't try to cluster more than unique colors
+            n_clusters = min(8, max(2, n_unique))
+            
             # Use k-means to find dominant colors
             from sklearn.cluster import KMeans
-            kmeans = KMeans(n_clusters=8, random_state=42)
+            kmeans = KMeans(n_clusters=n_clusters, random_state=42, n_init=10)
             kmeans.fit(pixels)
             
             # Get cluster centers (colors)

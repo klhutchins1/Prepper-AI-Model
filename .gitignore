@@ -3,3 +3,17 @@ Process-Books/data/*
 *__pycache__*
 Process-Books/processing.log
 Prepper-AI-Model.code-workspace
+RAG-Pipeline/models/embeddings/all-MiniLM-L6-v2/model.safetensors
+RAG-Pipeline/logs/rag_pipeline.log
+Inference-Engine/logs/inference_engine.log
+Inference-Engine/logs/rag_pipeline.log
+RAG-Pipeline/models/embeddings/all-MiniLM-L6-v2/vocab.txt
+RAG-Pipeline/data/cache/embeddings_cache.pkl
+RAG-Pipeline/data/cache/search_cache.pkl
+RAG-Pipeline/data/knowledge_graph/test_graph.pkl
+Inference-Engine/models/embeddings/all-MiniLM-L6-v2/model.safetensors
+Inference-Engine/data/cache/embeddings_cache.pkl
+Inference-Engine/data/cache/search_cache.pkl
+Inference-Engine/data/vectorstore/metadata.pkl
+Inference-Engine/data/vectorstore/faiss.index
+Inference-Engine/data/vectorstore/bm25_index.json
