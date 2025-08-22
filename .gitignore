@@ -28,4 +28,4 @@ data/*
 *.pkl
 *vocab.txt
 tuning/results/*
-
+data_backup/*

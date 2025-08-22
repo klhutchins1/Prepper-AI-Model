@@ -77,8 +77,8 @@
     "cache_stats": true
   },
   "processing": {
-    "input_directory": "../Process-Books/data/rag_ready/",
-    "output_directory": "data/processed/",
+    "input_directory": "../data/documents/rag_ready",
+    "output_directory": "../data/documents/processed",
     "supported_formats": [
       "_processed.txt",
       "_RAG_READY.txt",

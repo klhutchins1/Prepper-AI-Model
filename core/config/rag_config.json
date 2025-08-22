@@ -88,13 +88,13 @@
     "cache_stats": true
   },
   "processing": {
-    "input_directory": "../data/rag_ready/",
-    "output_directory": "../data/processed/",
+    "input_directory": "data/documents/rag_ready",
+    "output_directory": "data/documents/processed",
     "supported_formats": [
-      ".json",
       "_processed.txt",
       "_RAG_READY.txt",
-      "_text.txt"
+      "_text.txt",
+      ".json"
     ],
     "parallel_processing": true,
     "max_workers": 4

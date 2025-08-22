@@ -1,7 +1,7 @@
 {
-  "input_dir": "\\\\unraid\\upload\\Prep Documents\\test\\",
-  "output_dir": "data/processed",
-  "metadata_dir": "data/metadata",
+  "input_dir": "../data/documents/raw",
+  "output_dir": "../data/documents/processed",
+  "metadata_dir": "../data/metadata",
   "max_workers": 6,
   "batch_size": 10,
   "suppress_pytorch_warnings": true,
@@ -157,31 +157,34 @@
     "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
     "suppress_warnings": true
   },
-      "image_processing": {
-        "extract_images": true,
-        "optimize_images": true,
-        "categorize_images": true,
-        "generate_metadata": true,
-        "max_width": 2000,
-        "max_height": 2000,
-        "quality": 75,
-        "format": "JPEG",
-        "confidence_threshold": 0.6,
-        "use_quorum_detection": true,
-        "quorum_threshold": 0.6,
-        "method_weights": {
-            "feature_based": 1.0,
-            "texture_analysis": 0.8,
-            "shape_analysis": 0.9,
-            "color_analysis": 0.7,
-            "edge_analysis": 0.85,
-            "pattern_recognition": 0.95,
-            "frequency_analysis": 0.9,
-            "histogram_analysis": 0.8,
-            "contour_analysis": 0.95,
-            "symmetry_analysis": 0.7,
-            "gradient_analysis": 0.85,
-            "entropy_analysis": 0.9
-        }
+  "image_processing": {
+    "extract_images": true,
+    "optimize_images": true,
+    "categorize_images": true,
+    "generate_metadata": true,
+    "max_width": 2000,
+    "max_height": 2000,
+    "quality": 75,
+    "format": "JPEG",
+    "confidence_threshold": 0.6,
+    "use_quorum_detection": true,
+    "quorum_threshold": 0.6,
+    "method_weights": {
+      "feature_based": 1.0,
+      "texture_analysis": 0.8,
+      "shape_analysis": 0.9,
+      "color_analysis": 0.7,
+      "edge_analysis": 0.85,
+      "pattern_recognition": 0.95,
+      "frequency_analysis": 0.9,
+      "histogram_analysis": 0.8,
+      "contour_analysis": 0.95,
+      "symmetry_analysis": 0.7,
+      "gradient_analysis": 0.85,
+      "entropy_analysis": 0.9
     }
+  },
+  "enhanced_dir": "../data/documents/enhanced",
+  "rag_ready_dir": "../data/documents/rag_ready",
+  "cleaned_dir": "../data/documents/cleaned"
 }
