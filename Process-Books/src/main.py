@@ -11,6 +11,7 @@ from pathlib import Path
 from exit_manager import exit_manager
 from document_processor import DocumentProcessor
 from quorum_document_processor import QuorumDocumentProcessor
+from rag_data_cleaner import RAGDataCleaner
 from cli import (
     print_banner, print_configuration, print_results, print_interruption_message,
     print_cleanup_message, print_startup_messages, print_initialization_success,
@@ -45,6 +46,7 @@ def main():
     parser.add_argument('--recursive', action='store_true', help='Recursively search input directory for documents')
     parser.add_argument('--skip-quorum', action='store_true', help='Skip quorum decision making (only do document processing)')
     parser.add_argument('--quorum-only', action='store_true', help='Only run quorum processing on existing processed files (skip document processing)')
+    parser.add_argument('--skip-rag-cleaning', action='store_true', help='Skip RAG data cleaning step')
     
     args = parser.parse_args()
     
@@ -84,6 +86,12 @@ def main():
         if not args.skip_quorum or args.quorum_only:
             quorum_processor = QuorumDocumentProcessor(config)
             logger.info("Quorum processor initialized for decision making")
+        
+        # Stage 3: RAG data cleaner for optimizing RAG-ready documents
+        rag_cleaner = None
+        if not args.skip_rag_cleaning:
+            rag_cleaner = RAGDataCleaner(config.get('rag_cleaning', {}))
+            logger.info("RAG data cleaner initialized for document optimization")
         
         print_initialization_success()
     except Exception as e:
@@ -186,6 +194,35 @@ def main():
         
         doc_results = doc_processor.process_batch(input_dir, output_dir)
         
+        # Stage 4: RAG Data Cleaning (if enabled)
+        rag_cleaning_results = {}
+        if rag_cleaner and not args.skip_rag_cleaning:
+            logger.info("=== RAG DATA CLEANING ===")
+            print("Cleaning and optimizing RAG-ready documents...")
+            
+            try:
+                # Clean the enhanced documents
+                enhanced_dir = Path('data/enhanced')
+                cleaned_output_dir = Path('data/cleaned_rag_ready')
+                
+                if enhanced_dir.exists():
+                    rag_cleaning_results = rag_cleaner.process_all_enhanced_documents(
+                        enhanced_dir, cleaned_output_dir
+                    )
+                    
+                    print(f"✅ RAG data cleaning completed!")
+                    print(f"   Documents processed: {rag_cleaning_results.get('total_documents_processed', 0)}")
+                    print(f"   Total chunks: {rag_cleaning_results.get('total_chunks_processed', 0)}")
+                    print(f"   Cleaned chunks: {rag_cleaning_results.get('total_cleaned_chunks', 0)}")
+                    print(f"   Efficiency: {rag_cleaning_results.get('cleaning_efficiency', 0):.2%}")
+                else:
+                    logger.warning("Enhanced directory not found, skipping RAG cleaning")
+                    rag_cleaning_results = {'status': 'skipped', 'reason': 'enhanced_dir_not_found'}
+                    
+            except Exception as e:
+                logger.error(f"RAG data cleaning failed: {e}")
+                rag_cleaning_results = {'status': 'failed', 'error': str(e)}
+        
         # Create summary from integrated processing results
         summary = {
             'total_files': len(documents),
@@ -201,6 +238,10 @@ def main():
                 'total_final_text_length': sum(r.get('quorum_decision', {}).get('selected_text_length', 0) for r in doc_results),
                 'method_selections': {},
                 'average_confidence': 0.0
+            },
+            'rag_cleaning': {
+                'enabled': not args.skip_rag_cleaning,
+                'results': rag_cleaning_results
             }
         }
         

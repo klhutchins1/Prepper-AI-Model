@@ -174,6 +174,31 @@ class QueryCache:
             Dictionary with query cache statistics
         """
         return self.cache_manager.get_cache_stats()
+    
+    def get(self, query: str) -> Optional[Any]:
+        """
+        Get cached query result.
+        
+        Args:
+            query: Query string
+            
+        Returns:
+            Cached result or None if not found
+        """
+        return self.cache_manager.get_cached_search_result(query, 'hybrid')
+    
+    def set(self, query: str, result: Any) -> bool:
+        """
+        Cache query result.
+        
+        Args:
+            query: Query string
+            result: Query result to cache
+            
+        Returns:
+            True if successfully cached
+        """
+        return self.cache_manager.cache_search_result(query, 'hybrid', result)
 
 
 def timed_cache_query(cache_manager, method: str, timeout_seconds: int = 300):

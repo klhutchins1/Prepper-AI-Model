@@ -302,6 +302,31 @@ class FAISSVectorStore(BaseVectorStore):
         self.is_trained = False
         
         logger.info("Cleared vector store")
+    
+    def close(self) -> None:
+        """Close the vector store and free resources."""
+        try:
+            # Save the current state before closing
+            if self.index is not None and len(self.chunk_ids) > 0:
+                self.save(str(self.persist_directory))
+                logger.info("Saved vector store state before closing")
+            
+            # Clear resources
+            self.index = None
+            self.chunk_ids = []
+            self.texts = []
+            self.metadata = []
+            self.dimension = None
+            self.is_trained = False
+            
+            logger.info("Vector store closed successfully")
+            
+        except Exception as e:
+            logger.warning(f"Error during vector store cleanup: {e}")
+    
+    def get_size(self) -> int:
+        """Get the number of documents in the vector store."""
+        return len(self.chunk_ids)
 
 
 

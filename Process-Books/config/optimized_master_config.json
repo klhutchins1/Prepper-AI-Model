@@ -39,9 +39,9 @@
       "workers": 1,
       "max_pages": null,
       "output_format": "markdown",
-      "timeout_seconds": 3600,
+      "timeout_seconds": 7200,
       "enable_process_monitoring": true,
-      "max_memory_mb": 8192,
+      "max_memory_mb": 16384,
       "kill_on_timeout": true,
       "enable_quorum_validation": true,
       "quorum_threshold": 0.7,
@@ -51,21 +51,31 @@
       "performance_optimizations": {
         "use_gpu": true,
         "force_gpu": true,
-        "gpu_memory_fraction": 0.8,
+        "gpu_memory_fraction": 0.9,
         "page_range": null,
         "paginate_output": false,
         "strip_existing_ocr": false,
-        "disable_image_extraction": true,
+        "disable_image_extraction": false,
         "converter_cls": "marker.converters.pdf.PdfConverter",
         "processors": null,
-        "config_json": null,
+        "config_json": "config/marker_gpu_config.json",
         "llm_service": "marker.services.gemini.GoogleGeminiService",
+        "enable_mixed_precision": true,
+        "use_amp": true,
+        "batch_processing": true,
+        "prefetch_factor": 4,
+        "num_workers": 0,
+        "pin_memory": true,
         "gpu_optimizations": {
           "use_cuda": true,
           "use_tensorrt": false,
           "mixed_precision": true,
           "gpu_memory_growth": true,
-          "allow_gpu_memory_growth": true
+          "allow_gpu_memory_growth": true,
+          "cuda_graphs": true,
+          "optimization_level": "O3",
+          "memory_pool": true,
+          "tensor_cores": true
         }
       }
     }
@@ -88,6 +98,34 @@
     },
     "consensus_threshold": 0.7,
     "min_agreement": 2
+  },
+  
+  "rag_cleaning": {
+    "enabled": true,
+    "min_chunk_length": 50,
+    "max_chunk_length": 2000,
+    "min_word_count": 10,
+    "min_quality_score": 0.3,
+    "cleaning_patterns": {
+      "remove_excessive_newlines": true,
+      "fix_spacing": true,
+      "clean_ocr_artifacts": true,
+      "fix_punctuation": true,
+      "clean_bullet_points": true
+    },
+    "quality_filters": {
+      "exclude_copyright_notices": true,
+      "exclude_page_numbers": true,
+      "exclude_table_of_contents": true,
+      "exclude_bibliography": true,
+      "exclude_index": true
+    },
+    "content_optimization": {
+      "sort_by_quality": true,
+      "maintain_metadata": true,
+      "generate_content_hashes": true,
+      "deduplicate_chunks": true
+    }
   },
   
   "text_processing": {
@@ -234,7 +272,7 @@
     "parallel_processing": true,
     "cache_results": true,
     "compression": true,
-    "max_memory_usage_mb": 8192,
+    "max_memory_usage_mb": 16384,
     "enable_streaming": true,
     "batch_optimization": true,
     "gpu_optimization": {

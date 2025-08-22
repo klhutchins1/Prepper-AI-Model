@@ -48,6 +48,33 @@
       "character_similarity": 0.3
     }
   },
+  "rag_cleaning": {
+    "enabled": true,
+    "min_chunk_length": 50,
+    "max_chunk_length": 2000,
+    "min_word_count": 10,
+    "min_quality_score": 0.3,
+    "cleaning_patterns": {
+      "remove_excessive_newlines": true,
+      "fix_spacing": true,
+      "clean_ocr_artifacts": true,
+      "fix_punctuation": true,
+      "clean_bullet_points": true
+    },
+    "quality_filters": {
+      "exclude_copyright_notices": true,
+      "exclude_page_numbers": true,
+      "exclude_table_of_contents": true,
+      "exclude_bibliography": true,
+      "exclude_index": true
+    },
+    "content_optimization": {
+      "sort_by_quality": true,
+      "maintain_metadata": true,
+      "generate_content_hashes": true,
+      "deduplicate_chunks": true
+    }
+  },
   "text_processing": {
     "remove_headers_footers": true,
     "remove_page_numbers": true,

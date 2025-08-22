@@ -21,4 +21,11 @@ Inference-Engine/search_results.jsonl
 Inference-Engine/data/cache/cache_metadata.json
 Inference-Engine/models/embeddings/all-MiniLM-L6-v2/vocab.txt
 Inference-Engine/data/cache/cache_metadata.json
+data/*
+*.log
+*.gguf
+*.safetensors
+*.pkl
+*vocab.txt
+tuning/results/*
 

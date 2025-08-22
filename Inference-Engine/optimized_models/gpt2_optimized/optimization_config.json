@@ -1,0 +1,15 @@
+{
+  "optimization": {
+    "quantization": {
+      "enabled": true,
+      "method": "dynamic",
+      "dtype": "int8"
+    },
+    "pruning": {
+      "enabled": true,
+      "sparsity": 0.2
+    }
+  },
+  "output_dir": "optimized_models",
+  "use_fp16": false
+}

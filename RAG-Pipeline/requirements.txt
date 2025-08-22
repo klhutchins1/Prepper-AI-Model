@@ -17,6 +17,9 @@ spacy>=3.4.0
 # Knowledge Graph dependencies
 networkx>=2.6.0
 
+# GGUF Model Support
+llama-cpp-python>=0.2.0
+
 # Utilities
 tqdm>=4.62.0
 pathlib2>=2.3.0

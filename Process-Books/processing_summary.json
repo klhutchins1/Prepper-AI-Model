@@ -1,14 +1,493 @@
 {
   "total_files": 458,
-  "successful": 0,
-  "failed": 458,
-  "total_processing_time": 0,
-  "total_final_text_length": 0,
-  "total_images": 0,
-  "total_combined_images": 0,
-  "enhanced_processing": true,
-  "method_selections": {
-    "none": 458
+  "document_processing": {
+    "successful": 458,
+    "failed": 0,
+    "total_text_length": 47575577,
+    "total_images": 7554
   },
-  "processing_steps_summary": {}
+  "quorum_processing": {
+    "enabled": true,
+    "rag_ready_documents": 80,
+    "total_final_text_length": 26616423,
+    "method_selections": {
+      "marker": 39,
+      "pdf_extractor": 39,
+      "none": 2
+    },
+    "average_confidence": 0.1541098580207659
+  },
+  "rag_cleaning": {
+    "enabled": true,
+    "results": {
+      "total_documents_processed": 66,
+      "total_chunks_processed": 28563,
+      "total_cleaned_chunks": 28563,
+      "cleaning_efficiency": 1.0,
+      "documents": {
+        "(Ebook) - Survival - Wound Closure Manual_RAG_READY": {
+          "original_chunks": 276,
+          "cleaned_chunks": 276,
+          "avg_quality_score": 0.9528543073199423,
+          "output_file": "data\\cleaned_rag_ready\\(Ebook) - Survival - Wound Closure Manual_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\(Ebook) - Survival - Wound Closure Manual_RAG_READY_chunks"
+        },
+        "(Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY": {
+          "original_chunks": 119,
+          "cleaned_chunks": 119,
+          "avg_quality_score": 0.9253574900948865,
+          "output_file": "data\\cleaned_rag_ready\\(Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\(Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_chunks"
+        },
+        "09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY": {
+          "original_chunks": 121,
+          "cleaned_chunks": 121,
+          "avg_quality_score": 0.9046353004894523,
+          "output_file": "data\\cleaned_rag_ready\\09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_chunks"
+        },
+        "11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY": {
+          "original_chunks": 39,
+          "cleaned_chunks": 39,
+          "avg_quality_score": 0.9261962105450043,
+          "output_file": "data\\cleaned_rag_ready\\11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_chunks"
+        },
+        "150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY": {
+          "original_chunks": 700,
+          "cleaned_chunks": 700,
+          "avg_quality_score": 0.9519926974014127,
+          "output_file": "data\\cleaned_rag_ready\\150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_chunks"
+        },
+        "1881_Household_Cyclopedia_RAG_READY": {
+          "original_chunks": 2064,
+          "cleaned_chunks": 2064,
+          "avg_quality_score": 0.8862261639966598,
+          "output_file": "data\\cleaned_rag_ready\\1881_Household_Cyclopedia_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\1881_Household_Cyclopedia_RAG_READY_chunks"
+        },
+        "4-h Beekeeping_RAG_READY": {
+          "original_chunks": 63,
+          "cleaned_chunks": 63,
+          "avg_quality_score": 0.9651982369678517,
+          "output_file": "data\\cleaned_rag_ready\\4-h Beekeeping_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\4-h Beekeeping_RAG_READY_chunks"
+        },
+        "7 mistakes of Food Storage...By Vicki Tate_RAG_READY": {
+          "original_chunks": 10,
+          "cleaned_chunks": 10,
+          "avg_quality_score": 0.9754100227546079,
+          "output_file": "data\\cleaned_rag_ready\\7 mistakes of Food Storage...By Vicki Tate_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\7 mistakes of Food Storage...By Vicki Tate_RAG_READY_chunks"
+        },
+        "7519781-PracticalLSDManufacture_RAG_READY": {
+          "original_chunks": 191,
+          "cleaned_chunks": 191,
+          "avg_quality_score": 0.9135255949654908,
+          "output_file": "data\\cleaned_rag_ready\\7519781-PracticalLSDManufacture_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\7519781-PracticalLSDManufacture_RAG_READY_chunks"
+        },
+        "A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY": {
+          "original_chunks": 52,
+          "cleaned_chunks": 52,
+          "avg_quality_score": 0.8814766934761045,
+          "output_file": "data\\cleaned_rag_ready\\A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_chunks"
+        },
+        "A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY": {
+          "original_chunks": 57,
+          "cleaned_chunks": 57,
+          "avg_quality_score": 0.8877005274570778,
+          "output_file": "data\\cleaned_rag_ready\\A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_chunks"
+        },
+        "A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY": {
+          "original_chunks": 57,
+          "cleaned_chunks": 57,
+          "avg_quality_score": 0.8876654598968312,
+          "output_file": "data\\cleaned_rag_ready\\A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_chunks"
+        },
+        "A Summary of Lockpicking_RAG_READY": {
+          "original_chunks": 21,
+          "cleaned_chunks": 21,
+          "avg_quality_score": 0.9164764102517702,
+          "output_file": "data\\cleaned_rag_ready\\A Summary of Lockpicking_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\A Summary of Lockpicking_RAG_READY_chunks"
+        },
+        "A-Frame_Level_for_mapping_contours_RAG_READY": {
+          "original_chunks": 2,
+          "cleaned_chunks": 2,
+          "avg_quality_score": 0.9456944444444444,
+          "output_file": "data\\cleaned_rag_ready\\A-Frame_Level_for_mapping_contours_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\A-Frame_Level_for_mapping_contours_RAG_READY_chunks"
+        },
+        "A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY": {
+          "original_chunks": 787,
+          "cleaned_chunks": 787,
+          "avg_quality_score": 0.8986874169795508,
+          "output_file": "data\\cleaned_rag_ready\\A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_chunks"
+        },
+        "ABCs of Human Survival_RAG_READY": {
+          "original_chunks": 737,
+          "cleaned_chunks": 737,
+          "avg_quality_score": 0.8997679249660265,
+          "output_file": "data\\cleaned_rag_ready\\ABCs of Human Survival_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\ABCs of Human Survival_RAG_READY_chunks"
+        },
+        "Abloypart2_RAG_READY": {
+          "original_chunks": 20,
+          "cleaned_chunks": 20,
+          "avg_quality_score": 0.8796430664531443,
+          "output_file": "data\\cleaned_rag_ready\\Abloypart2_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Abloypart2_RAG_READY_chunks"
+        },
+        "Abloypart3_RAG_READY": {
+          "original_chunks": 23,
+          "cleaned_chunks": 23,
+          "avg_quality_score": 0.8979445637275169,
+          "output_file": "data\\cleaned_rag_ready\\Abloypart3_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Abloypart3_RAG_READY_chunks"
+        },
+        "Abloypart4_RAG_READY": {
+          "original_chunks": 36,
+          "cleaned_chunks": 36,
+          "avg_quality_score": 0.8836523097961478,
+          "output_file": "data\\cleaned_rag_ready\\Abloypart4_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Abloypart4_RAG_READY_chunks"
+        },
+        "Abloy_RAG_READY": {
+          "original_chunks": 24,
+          "cleaned_chunks": 24,
+          "avg_quality_score": 0.8809297179474994,
+          "output_file": "data\\cleaned_rag_ready\\Abloy_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Abloy_RAG_READY_chunks"
+        },
+        "Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY": {
+          "original_chunks": 8,
+          "cleaned_chunks": 8,
+          "avg_quality_score": 0.9385918541438253,
+          "output_file": "data\\cleaned_rag_ready\\Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_chunks"
+        },
+        "ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY": {
+          "original_chunks": 17,
+          "cleaned_chunks": 17,
+          "avg_quality_score": 0.9028455127512758,
+          "output_file": "data\\cleaned_rag_ready\\ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_chunks"
+        },
+        "Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY": {
+          "original_chunks": 56,
+          "cleaned_chunks": 56,
+          "avg_quality_score": 0.9108208497399809,
+          "output_file": "data\\cleaned_rag_ready\\Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_chunks"
+        },
+        "Aids_to_Survival_RAG_READY": {
+          "original_chunks": 117,
+          "cleaned_chunks": 117,
+          "avg_quality_score": 0.9118818728317626,
+          "output_file": "data\\cleaned_rag_ready\\Aids_to_Survival_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Aids_to_Survival_RAG_READY_chunks"
+        },
+        "All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY": {
+          "original_chunks": 295,
+          "cleaned_chunks": 295,
+          "avg_quality_score": 0.8870362266463504,
+          "output_file": "data\\cleaned_rag_ready\\All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_chunks"
+        },
+        "AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY": {
+          "original_chunks": 671,
+          "cleaned_chunks": 671,
+          "avg_quality_score": 0.8995507367805091,
+          "output_file": "data\\cleaned_rag_ready\\AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_chunks"
+        },
+        "Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY": {
+          "original_chunks": 528,
+          "cleaned_chunks": 528,
+          "avg_quality_score": 0.8989780370487331,
+          "output_file": "data\\cleaned_rag_ready\\Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_chunks"
+        },
+        "Anti-Forensics - Keys to the Farm_RAG_READY": {
+          "original_chunks": 43,
+          "cleaned_chunks": 43,
+          "avg_quality_score": 0.9479399949995428,
+          "output_file": "data\\cleaned_rag_ready\\Anti-Forensics - Keys to the Farm_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Anti-Forensics - Keys to the Farm_RAG_READY_chunks"
+        },
+        "APPLICATION CHART_RAG_READY": {
+          "original_chunks": 2,
+          "cleaned_chunks": 2,
+          "avg_quality_score": 0.8373908633918334,
+          "output_file": "data\\cleaned_rag_ready\\APPLICATION CHART_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\APPLICATION CHART_RAG_READY_chunks"
+        },
+        "are_you_pandemic_ready_RAG_READY": {
+          "original_chunks": 20,
+          "cleaned_chunks": 20,
+          "avg_quality_score": 0.9228210343573355,
+          "output_file": "data\\cleaned_rag_ready\\are_you_pandemic_ready_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\are_you_pandemic_ready_RAG_READY_chunks"
+        },
+        "ARMED CITIZEN Mack Tanner_RAG_READY": {
+          "original_chunks": 812,
+          "cleaned_chunks": 812,
+          "avg_quality_score": 0.9052956383623142,
+          "output_file": "data\\cleaned_rag_ready\\ARMED CITIZEN Mack Tanner_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\ARMED CITIZEN Mack Tanner_RAG_READY_chunks"
+        },
+        "Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY": {
+          "original_chunks": 15,
+          "cleaned_chunks": 15,
+          "avg_quality_score": 0.8842302464494644,
+          "output_file": "data\\cleaned_rag_ready\\Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_chunks"
+        },
+        "Ask Me No Questions_RAG_READY": {
+          "original_chunks": 504,
+          "cleaned_chunks": 504,
+          "avg_quality_score": 0.8991222942164414,
+          "output_file": "data\\cleaned_rag_ready\\Ask Me No Questions_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Ask Me No Questions_RAG_READY_chunks"
+        },
+        "Assa-twin-part1_RAG_READY": {
+          "original_chunks": 32,
+          "cleaned_chunks": 32,
+          "avg_quality_score": 0.8886515254215162,
+          "output_file": "data\\cleaned_rag_ready\\Assa-twin-part1_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Assa-twin-part1_RAG_READY_chunks"
+        },
+        "Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY": {
+          "original_chunks": 194,
+          "cleaned_chunks": 194,
+          "avg_quality_score": 0.9197304425040851,
+          "output_file": "data\\cleaned_rag_ready\\Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_chunks"
+        },
+        "ATTRA_Aquaponics_Info_RAG_READY": {
+          "original_chunks": 50,
+          "cleaned_chunks": 50,
+          "avg_quality_score": 0.9469434959688116,
+          "output_file": "data\\cleaned_rag_ready\\ATTRA_Aquaponics_Info_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\ATTRA_Aquaponics_Info_RAG_READY_chunks"
+        },
+        "ATTRA_oilseed_Processing_on_small_scale_RAG_READY": {
+          "original_chunks": 69,
+          "cleaned_chunks": 69,
+          "avg_quality_score": 0.9463924001584048,
+          "output_file": "data\\cleaned_rag_ready\\ATTRA_oilseed_Processing_on_small_scale_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\ATTRA_oilseed_Processing_on_small_scale_RAG_READY_chunks"
+        },
+        "A_Brief_History_of_US_Handcuffs_RAG_READY": {
+          "original_chunks": 15,
+          "cleaned_chunks": 15,
+          "avg_quality_score": 0.9103478492117466,
+          "output_file": "data\\cleaned_rag_ready\\A_Brief_History_of_US_Handcuffs_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\A_Brief_History_of_US_Handcuffs_RAG_READY_chunks"
+        },
+        "A_Community_Guide_to_Environmental_Health_RAG_READY": {
+          "original_chunks": 465,
+          "cleaned_chunks": 465,
+          "avg_quality_score": 0.9253253601923787,
+          "output_file": "data\\cleaned_rag_ready\\A_Community_Guide_to_Environmental_Health_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\A_Community_Guide_to_Environmental_Health_RAG_READY_chunks"
+        },
+        "A_Health_Handbook_for_Women_with_Disabilities_RAG_READY": {
+          "original_chunks": 242,
+          "cleaned_chunks": 242,
+          "avg_quality_score": 0.8980263376665786,
+          "output_file": "data\\cleaned_rag_ready\\A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_chunks"
+        },
+        "A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY": {
+          "original_chunks": 34,
+          "cleaned_chunks": 34,
+          "avg_quality_score": 0.9083296856538211,
+          "output_file": "data\\cleaned_rag_ready\\A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_chunks"
+        },
+        "Back Alley Techniques_RAG_READY": {
+          "original_chunks": 225,
+          "cleaned_chunks": 225,
+          "avg_quality_score": 0.9131521335424434,
+          "output_file": "data\\cleaned_rag_ready\\Back Alley Techniques_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Back Alley Techniques_RAG_READY_chunks"
+        },
+        "BacktoBasics51409_RAG_READY": {
+          "original_chunks": 27,
+          "cleaned_chunks": 27,
+          "avg_quality_score": 0.9045562331976487,
+          "output_file": "data\\cleaned_rag_ready\\BacktoBasics51409_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\BacktoBasics51409_RAG_READY_chunks"
+        },
+        "Baking_Soda_60_Uses_of_RAG_READY": {
+          "original_chunks": 3,
+          "cleaned_chunks": 3,
+          "avg_quality_score": 0.8578738568579186,
+          "output_file": "data\\cleaned_rag_ready\\Baking_Soda_60_Uses_of_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Baking_Soda_60_Uses_of_RAG_READY_chunks"
+        },
+        "Ballistic-Imaging_RAG_READY": {
+          "original_chunks": 1063,
+          "cleaned_chunks": 1063,
+          "avg_quality_score": 0.9200294110701958,
+          "output_file": "data\\cleaned_rag_ready\\Ballistic-Imaging_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Ballistic-Imaging_RAG_READY_chunks"
+        },
+        "BASEMENT NUKES_RAG_READY": {
+          "original_chunks": 278,
+          "cleaned_chunks": 278,
+          "avg_quality_score": 0.9145916827307099,
+          "output_file": "data\\cleaned_rag_ready\\BASEMENT NUKES_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\BASEMENT NUKES_RAG_READY_chunks"
+        },
+        "Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY": {
+          "original_chunks": 75,
+          "cleaned_chunks": 75,
+          "avg_quality_score": 0.9023802522819081,
+          "output_file": "data\\cleaned_rag_ready\\Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_chunks"
+        },
+        "Basic_Rules_of_Hygiene_RAG_READY": {
+          "original_chunks": 7,
+          "cleaned_chunks": 7,
+          "avg_quality_score": 0.9137845149605226,
+          "output_file": "data\\cleaned_rag_ready\\Basic_Rules_of_Hygiene_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Basic_Rules_of_Hygiene_RAG_READY_chunks"
+        },
+        "Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY": {
+          "original_chunks": 656,
+          "cleaned_chunks": 656,
+          "avg_quality_score": 0.9042923886667803,
+          "output_file": "data\\cleaned_rag_ready\\Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_chunks"
+        },
+        "Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY": {
+          "original_chunks": 80,
+          "cleaned_chunks": 80,
+          "avg_quality_score": 0.9101411148511251,
+          "output_file": "data\\cleaned_rag_ready\\Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_chunks"
+        },
+        "Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY": {
+          "original_chunks": 3,
+          "cleaned_chunks": 3,
+          "avg_quality_score": 0.9520774713273156,
+          "output_file": "data\\cleaned_rag_ready\\Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_chunks"
+        },
+        "Blackberries and Raspberries_RAG_READY": {
+          "original_chunks": 21,
+          "cleaned_chunks": 21,
+          "avg_quality_score": 0.9062165270241739,
+          "output_file": "data\\cleaned_rag_ready\\Blackberries and Raspberries_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Blackberries and Raspberries_RAG_READY_chunks"
+        },
+        "Blast_Injuries_Essentials_CDC_RAG_READY": {
+          "original_chunks": 2,
+          "cleaned_chunks": 2,
+          "avg_quality_score": 1.0,
+          "output_file": "data\\cleaned_rag_ready\\Blast_Injuries_Essentials_CDC_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Blast_Injuries_Essentials_CDC_RAG_READY_chunks"
+        },
+        "Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY": {
+          "original_chunks": 10,
+          "cleaned_chunks": 10,
+          "avg_quality_score": 0.9838364888123925,
+          "output_file": "data\\cleaned_rag_ready\\Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_chunks"
+        },
+        "Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY": {
+          "original_chunks": 12,
+          "cleaned_chunks": 12,
+          "avg_quality_score": 0.9788273626611578,
+          "output_file": "data\\cleaned_rag_ready\\Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_chunks"
+        },
+        "Blood testing \u2013 The DIY HRT Directory_RAG_READY": {
+          "original_chunks": 10,
+          "cleaned_chunks": 10,
+          "avg_quality_score": 0.9060727946776665,
+          "output_file": "data\\cleaned_rag_ready\\Blood testing \u2013 The DIY HRT Directory_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Blood testing \u2013 The DIY HRT Directory_RAG_READY_chunks"
+        },
+        "Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY": {
+          "original_chunks": 512,
+          "cleaned_chunks": 512,
+          "avg_quality_score": 0.8955875560254764,
+          "output_file": "data\\cleaned_rag_ready\\Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_chunks"
+        },
+        "Bradley Steiner - Death Dealer's Manual_RAG_READY": {
+          "original_chunks": 138,
+          "cleaned_chunks": 138,
+          "avg_quality_score": 0.9031586358471131,
+          "output_file": "data\\cleaned_rag_ready\\Bradley Steiner - Death Dealer's Manual_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Bradley Steiner - Death Dealer's Manual_RAG_READY_chunks"
+        },
+        "Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY": {
+          "original_chunks": 237,
+          "cleaned_chunks": 237,
+          "avg_quality_score": 0.9291009951813364,
+          "output_file": "data\\cleaned_rag_ready\\Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_chunks"
+        },
+        "Building_Tips_and_Tricks_RAG_READY": {
+          "original_chunks": 78,
+          "cleaned_chunks": 78,
+          "avg_quality_score": 0.8746984835885436,
+          "output_file": "data\\cleaned_rag_ready\\Building_Tips_and_Tricks_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Building_Tips_and_Tricks_RAG_READY_chunks"
+        },
+        "Bumping_RAG_READY": {
+          "original_chunks": 29,
+          "cleaned_chunks": 29,
+          "avg_quality_score": 0.9342837411349801,
+          "output_file": "data\\cleaned_rag_ready\\Bumping_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Bumping_RAG_READY_chunks"
+        },
+        "Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY": {
+          "original_chunks": 5204,
+          "cleaned_chunks": 5204,
+          "avg_quality_score": 0.9231786916338791,
+          "output_file": "data\\cleaned_rag_ready\\Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY_chunks"
+        },
+        "Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_3_6th_Edition_By_Donald_Abraham_RAG_READY": {
+          "original_chunks": 4337,
+          "cleaned_chunks": 4337,
+          "avg_quality_score": 0.9224679705734081,
+          "output_file": "data\\cleaned_rag_ready\\Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_3_6th_Edition_By_Donald_Abraham_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_3_6th_Edition_By_Donald_Abraham_RAG_READY_chunks"
+        },
+        "Burgers_Medicinal_Chemistry__Drug_Discovery_vol_4_6th_Edition_By_Donald_Aberham_RAG_READY": {
+          "original_chunks": 3867,
+          "cleaned_chunks": 3867,
+          "avg_quality_score": 0.9223627753126508,
+          "output_file": "data\\cleaned_rag_ready\\Burgers_Medicinal_Chemistry__Drug_Discovery_vol_4_6th_Edition_By_Donald_Aberham_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Burgers_Medicinal_Chemistry__Drug_Discovery_vol_4_6th_Edition_By_Donald_Aberham_RAG_READY_chunks"
+        },
+        "Cutaway1_RAG_READY": {
+          "original_chunks": 41,
+          "cleaned_chunks": 41,
+          "avg_quality_score": 0.901076111743132,
+          "output_file": "data\\cleaned_rag_ready\\Cutaway1_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Cutaway1_RAG_READY_chunks"
+        },
+        "Zero_Carbon_Britain_2030_RAG_READY": {
+          "original_chunks": 2060,
+          "cleaned_chunks": 2060,
+          "avg_quality_score": 0.9668390560916673,
+          "output_file": "data\\cleaned_rag_ready\\Zero_Carbon_Britain_2030_RAG_READY_RAG_READY.json",
+          "chunks_dir": "data\\cleaned_rag_ready\\Zero_Carbon_Britain_2030_RAG_READY_chunks"
+        }
+      }
+    }
+  }
 }

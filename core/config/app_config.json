@@ -1,0 +1,35 @@
+{
+  "environment": "development",
+  "debug": true,
+  "log_level": "INFO",
+  "data": {
+    "vectorstore_dir": "core/data/vectorstore",
+    "cache_dir": "core/data/cache",
+    "models_dir": "core/data/models",
+    "knowledge_graph_dir": "core/data/knowledge_graph"
+  },
+  "components": {
+    "document_processing": {
+      "input_dir": "Process-Books/data/raw",
+      "output_dir": "Process-Books/data/rag_ready"
+    },
+    "rag_system": {
+      "config_file": "RAG-Pipeline/config/rag_config.json"
+    },
+    "inference_engine": {
+      "config_file": "Inference-Engine/config/inference_config.json"
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": "logs/app.log",
+    "max_size": "10MB",
+    "backup_count": 5
+  },
+  "performance": {
+    "max_workers": 4,
+    "batch_size": 8,
+    "timeout": 300
+  }
+}

@@ -469,6 +469,17 @@ class CacheManager:
             self.embeddings_cache = {}
             self.search_cache = {}
     
+    def close(self):
+        """
+        Close the cache manager and save cache to disk.
+        """
+        try:
+            if self.enabled:
+                self._save_cache()
+                logger.info("Cache manager closed and cache saved")
+        except Exception as e:
+            logger.warning(f"Error during cache manager cleanup: {e}")
+    
     def __del__(self):
         """
         Save cache when object is destroyed.

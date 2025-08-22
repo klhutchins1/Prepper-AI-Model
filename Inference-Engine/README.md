@@ -2,9 +2,11 @@
 
 ## 🚀 Overview
 
-Note: This README covers the enhanced RAG/inference subsystem. For the full project workflow (from document processing through model export), see the repository root `README.md`.
+**Status**: Ready to run enhanced pipeline with advanced features
 
 This Enhanced RAG (Retrieval Augmented Generation) Pipeline provides advanced document processing, intelligent query optimization, and sophisticated retrieval capabilities. It's designed to significantly improve the quality and relevance of document retrieval through multiple optimization techniques.
+
+**Prerequisites**: Process-Books and RAG-Pipeline must be completed first.
 
 ## ✨ Key Features
 
@@ -37,43 +39,20 @@ Inference-Engine/
 First, run the prerequisites checker to ensure everything is set up correctly:
 
 ```bash
+# From Prepper-AI-Model directory
+venv\Scripts\activate
+cd Inference-Engine
 python check_prerequisites.py
 ```
 
 This will check:
-- Process-Books directory and data
-- RAG-Pipeline directory
+- Process-Books directory and data ✅ (should be complete)
+- RAG-Pipeline directory ✅ (should be complete)
 - Virtual environment
 - Required Python packages
 - NLTK data
 
-### Manual Prerequisites Setup
-
-If the checker shows missing items, set them up manually:
-
-1. **Virtual Environment**: Ensure the virtual environment is activated
-   ```bash
-   # From the Prepper-AI-Model directory
-   venv\Scripts\activate
-   ```
-
-2. **Dependencies**: All required packages should be installed
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **NLTK Data**: Ensure NLTK data is downloaded
-   ```bash
-   python -c "import nltk; nltk.download('punkt'); nltk.download('wordnet'); nltk.download('averaged_perceptron_tagger')"
-   ```
-
-4. **Process-Books Data**: Ensure Process-Books pipeline has been run to create `_RAG_READY.txt` files
-   ```bash
-   # From Process-Books directory
-   python src/main.py
-   ```
-
-### Running the Enhanced RAG Pipeline
+### Running the Enhanced Pipeline
 
 #### Option 1: Windows Batch Script (Recommended)
 ```bash
@@ -209,12 +188,12 @@ The pipeline automatically generates comprehensive documentation:
 ### Common Issues
 
 1. **Missing processed files**
-   - Ensure Process-Books pipeline has run
+   - Ensure Process-Books pipeline has run ✅ (should be complete)
    - Check `Process-Books/data/processed/` directory
 
 2. **Index rebuild fails**
    - Check vector store permissions
-   - Verify RAG-Pipeline directory exists
+   - Verify RAG-Pipeline directory exists ✅ (should be complete)
 
 3. **Query optimization errors**
    - Verify NLTK data is downloaded
@@ -251,12 +230,12 @@ chunking_config = {
 
 ## 🔄 Workflow Integration
 
-### With Process-Books Pipeline
-1. Run Process-Books pipeline to create `_RAG_READY.txt` files
-2. Run Enhanced RAG Pipeline to process and index
-3. Use enhanced retrieval for queries
+### With Process-Books Pipeline ✅
+1. Process-Books pipeline completed ✅
+2. RAG-Pipeline indices built ✅
+3. Enhanced pipeline ready to run 🔄
 
-### With RAG-Pipeline
+### With RAG-Pipeline ✅
 - Enhanced pipeline extends the base RAG-Pipeline
 - Maintains compatibility with existing functionality
 - Adds advanced features on top

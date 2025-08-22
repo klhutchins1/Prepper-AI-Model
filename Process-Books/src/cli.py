@@ -58,6 +58,37 @@ def print_results(summary: Dict):
     quorum_stats = summary.get('quorum_processing_stats', {})
     print(f"Quorum processed: {quorum_stats.get('quorum_processed', 0)}")
     print(f"Single processed: {quorum_stats.get('single_processed', 0)}")
+    
+    # Add RAG cleaning results
+    rag_cleaning = summary.get('rag_cleaning', {})
+    if rag_cleaning.get('enabled', False):
+        print()
+        print("RAG Data Cleaning:")
+        rag_results = rag_cleaning.get('results', {})
+        
+        if rag_results.get('status') == 'skipped':
+            print(f"  • Status: Skipped ({rag_results.get('reason', 'unknown')})")
+        elif rag_results.get('status') == 'failed':
+            print(f"  • Status: Failed ({rag_results.get('error', 'unknown error')})")
+        else:
+            print(f"  • Documents processed: {rag_results.get('total_documents_processed', 0)}")
+            print(f"  • Total chunks: {rag_results.get('total_chunks_processed', 0)}")
+            print(f"  • Cleaned chunks: {rag_results.get('total_cleaned_chunks', 0)}")
+            print(f"  • Cleaning efficiency: {rag_results.get('cleaning_efficiency', 0):.2%}")
+            
+            # Show top quality documents
+            documents = rag_results.get('documents', {})
+            if documents:
+                print(f"  • Top quality documents:")
+                sorted_docs = sorted(documents.items(), 
+                                   key=lambda x: x[1].get('avg_quality_score', 0), 
+                                   reverse=True)[:3]
+                for i, (doc_name, stats) in enumerate(sorted_docs, 1):
+                    print(f"    {i}. {doc_name}: {stats.get('avg_quality_score', 0):.3f} "
+                          f"({stats.get('cleaned_chunks', 0)} chunks)")
+    else:
+        print()
+        print("RAG Data Cleaning: Disabled")
 
 
 def print_interruption_message():

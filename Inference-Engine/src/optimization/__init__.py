@@ -1,12 +1,17 @@
 """
-Optimization module for Inference Engine.
+Optimization module for the Inference Engine.
 
-This module provides advanced optimization techniques including quantization,
-pruning, distillation, and performance profiling.
+This module provides comprehensive model optimization capabilities including
+quantization, pruning, performance profiling, and optimization pipelines.
 """
 
-from optimization.quantization_manager import QuantizationManager
-from optimization.pruning_manager import PruningManager
-from optimization.performance_profiler import PerformanceProfiler
+from .performance_profiler import PerformanceProfiler, PerformanceMetrics
+from .quantization_manager import QuantizationManager
+from .pruning_manager import PruningManager
 
-__all__ = ['QuantizationManager', 'PruningManager', 'PerformanceProfiler']
+__all__ = [
+    'PerformanceProfiler',
+    'PerformanceMetrics', 
+    'QuantizationManager',
+    'PruningManager'
+]

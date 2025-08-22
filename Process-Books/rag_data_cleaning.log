@@ -1,0 +1,603 @@
+2025-08-15 23:24:45,213 - __main__ - INFO - ============================================================
+2025-08-15 23:24:45,213 - __main__ - INFO - Enhanced directory: ..\Process-Books\data\enhanced
+2025-08-15 23:24:45,213 - __main__ - INFO - Output directory: ..\Process-Books\data\cleaned_rag_ready
+2025-08-15 23:24:45,213 - __main__ - INFO - Configuration: {'min_chunk_length': 50, 'max_chunk_length': 2000, 'min_word_count': 10, 'min_quality_score': 0.3}
+2025-08-15 23:24:45,213 - rag_data_cleaner - INFO - RAG Data Cleaner initialized
+2025-08-15 23:24:45,215 - rag_data_cleaner - INFO - Processing all enhanced documents from: ..\Process-Books\data\enhanced
+2025-08-15 23:24:45,215 - rag_data_cleaner - INFO - Found 67 enhanced documents
+2025-08-15 23:24:45,217 - rag_data_cleaner - INFO - Processing enhanced document: (Ebook) - Survival - Wound Closure Manual_RAG_READY_advanced.json
+2025-08-15 23:24:45,270 - rag_data_cleaner - INFO - Found 317 chunks in (Ebook) - Survival - Wound Closure Manual_RAG_READY_advanced.json
+2025-08-15 23:24:45,308 - rag_data_cleaner - INFO - Cleaned 276 chunks from (Ebook) - Survival - Wound Closure Manual_RAG_READY_advanced.json
+2025-08-15 23:24:45,491 - rag_data_cleaner - INFO - Processing enhanced document: (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_advanced.json
+2025-08-15 23:24:45,494 - rag_data_cleaner - INFO - Found 138 chunks in (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_advanced.json
+2025-08-15 23:24:45,507 - rag_data_cleaner - INFO - Cleaned 119 chunks from (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_advanced.json
+2025-08-15 23:24:45,581 - rag_data_cleaner - INFO - Processing enhanced document: 09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_advanced.json
+2025-08-15 23:24:45,606 - rag_data_cleaner - INFO - Found 129 chunks in 09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_advanced.json
+2025-08-15 23:24:45,621 - rag_data_cleaner - INFO - Cleaned 121 chunks from 09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_advanced.json
+2025-08-15 23:24:45,764 - rag_data_cleaner - INFO - Processing enhanced document: 11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_advanced.json
+2025-08-15 23:24:45,767 - rag_data_cleaner - INFO - Found 58 chunks in 11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_advanced.json
+2025-08-15 23:24:45,774 - rag_data_cleaner - INFO - Cleaned 39 chunks from 11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_advanced.json
+2025-08-15 23:24:45,802 - rag_data_cleaner - INFO - Processing enhanced document: 150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_advanced.json
+2025-08-15 23:24:45,839 - rag_data_cleaner - INFO - Found 712 chunks in 150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_advanced.json
+2025-08-15 23:24:45,964 - rag_data_cleaner - INFO - Cleaned 700 chunks from 150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_advanced.json
+2025-08-15 23:24:46,482 - rag_data_cleaner - INFO - Processing enhanced document: 16 plant Hydroponic Garden Plans_RAG_READY_advanced.json
+2025-08-15 23:24:46,482 - rag_data_cleaner - INFO - Found 0 chunks in 16 plant Hydroponic Garden Plans_RAG_READY_advanced.json
+2025-08-15 23:24:46,484 - rag_data_cleaner - INFO - Cleaned 0 chunks from 16 plant Hydroponic Garden Plans_RAG_READY_advanced.json
+2025-08-15 23:24:46,484 - rag_data_cleaner - INFO - Processing enhanced document: 1881_Household_Cyclopedia_RAG_READY_advanced.json
+2025-08-15 23:24:46,548 - rag_data_cleaner - INFO - Found 2138 chunks in 1881_Household_Cyclopedia_RAG_READY_advanced.json
+2025-08-15 23:24:46,856 - rag_data_cleaner - INFO - Cleaned 2064 chunks from 1881_Household_Cyclopedia_RAG_READY_advanced.json
+2025-08-15 23:24:50,664 - rag_data_cleaner - INFO - Processing enhanced document: 4-h Beekeeping_RAG_READY_advanced.json
+2025-08-15 23:24:50,692 - rag_data_cleaner - INFO - Found 68 chunks in 4-h Beekeeping_RAG_READY_advanced.json
+2025-08-15 23:24:50,702 - rag_data_cleaner - INFO - Cleaned 63 chunks from 4-h Beekeeping_RAG_READY_advanced.json
+2025-08-15 23:24:50,745 - rag_data_cleaner - INFO - Processing enhanced document: 7 mistakes of Food Storage...By Vicki Tate_RAG_READY_advanced.json
+2025-08-15 23:24:50,746 - rag_data_cleaner - INFO - Found 11 chunks in 7 mistakes of Food Storage...By Vicki Tate_RAG_READY_advanced.json
+2025-08-15 23:24:50,748 - rag_data_cleaner - INFO - Cleaned 10 chunks from 7 mistakes of Food Storage...By Vicki Tate_RAG_READY_advanced.json
+2025-08-15 23:24:50,757 - rag_data_cleaner - INFO - Processing enhanced document: 7519781-PracticalLSDManufacture_RAG_READY_advanced.json
+2025-08-15 23:24:50,763 - rag_data_cleaner - INFO - Found 228 chunks in 7519781-PracticalLSDManufacture_RAG_READY_advanced.json
+2025-08-15 23:24:50,802 - rag_data_cleaner - INFO - Cleaned 191 chunks from 7519781-PracticalLSDManufacture_RAG_READY_advanced.json
+2025-08-15 23:24:50,919 - rag_data_cleaner - INFO - Processing enhanced document: A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_advanced.json
+2025-08-15 23:24:50,950 - rag_data_cleaner - INFO - Found 63 chunks in A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_advanced.json
+2025-08-15 23:24:50,964 - rag_data_cleaner - INFO - Cleaned 52 chunks from A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_advanced.json
+2025-08-15 23:24:51,002 - rag_data_cleaner - INFO - Processing enhanced document: A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_advanced.json
+2025-08-15 23:24:51,004 - rag_data_cleaner - INFO - Found 57 chunks in A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_advanced.json
+2025-08-15 23:24:51,015 - rag_data_cleaner - INFO - Cleaned 57 chunks from A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_advanced.json
+2025-08-15 23:24:51,054 - rag_data_cleaner - INFO - Processing enhanced document: A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_advanced.json
+2025-08-15 23:24:51,057 - rag_data_cleaner - INFO - Found 60 chunks in A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_advanced.json
+2025-08-15 23:24:51,065 - rag_data_cleaner - INFO - Cleaned 57 chunks from A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_advanced.json
+2025-08-15 23:24:51,104 - rag_data_cleaner - INFO - Processing enhanced document: A Summary of Lockpicking_RAG_READY_advanced.json
+2025-08-15 23:24:51,105 - rag_data_cleaner - INFO - Found 26 chunks in A Summary of Lockpicking_RAG_READY_advanced.json
+2025-08-15 23:24:51,109 - rag_data_cleaner - INFO - Cleaned 21 chunks from A Summary of Lockpicking_RAG_READY_advanced.json
+2025-08-15 23:24:51,122 - rag_data_cleaner - INFO - Processing enhanced document: A-Frame_Level_for_mapping_contours_RAG_READY_advanced.json
+2025-08-15 23:24:51,124 - rag_data_cleaner - INFO - Found 3 chunks in A-Frame_Level_for_mapping_contours_RAG_READY_advanced.json
+2025-08-15 23:24:51,124 - rag_data_cleaner - INFO - Cleaned 2 chunks from A-Frame_Level_for_mapping_contours_RAG_READY_advanced.json
+2025-08-15 23:24:51,129 - rag_data_cleaner - INFO - Processing enhanced document: A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_advanced.json
+2025-08-15 23:24:51,181 - rag_data_cleaner - INFO - Found 893 chunks in A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_advanced.json
+2025-08-15 23:24:51,344 - rag_data_cleaner - INFO - Cleaned 787 chunks from A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_advanced.json
+2025-08-15 23:24:51,900 - rag_data_cleaner - INFO - Processing enhanced document: ABCs of Human Survival_RAG_READY_advanced.json
+2025-08-15 23:24:51,954 - rag_data_cleaner - INFO - Found 768 chunks in ABCs of Human Survival_RAG_READY_advanced.json
+2025-08-15 23:24:52,042 - rag_data_cleaner - INFO - Cleaned 737 chunks from ABCs of Human Survival_RAG_READY_advanced.json
+2025-08-15 23:24:52,507 - rag_data_cleaner - INFO - Processing enhanced document: Abloypart2_RAG_READY_advanced.json
+2025-08-15 23:24:52,507 - rag_data_cleaner - INFO - Found 20 chunks in Abloypart2_RAG_READY_advanced.json
+2025-08-15 23:24:52,511 - rag_data_cleaner - INFO - Cleaned 20 chunks from Abloypart2_RAG_READY_advanced.json
+2025-08-15 23:24:52,526 - rag_data_cleaner - INFO - Processing enhanced document: Abloypart3_RAG_READY_advanced.json
+2025-08-15 23:24:52,527 - rag_data_cleaner - INFO - Found 23 chunks in Abloypart3_RAG_READY_advanced.json
+2025-08-15 23:24:52,530 - rag_data_cleaner - INFO - Cleaned 23 chunks from Abloypart3_RAG_READY_advanced.json
+2025-08-15 23:24:52,546 - rag_data_cleaner - INFO - Processing enhanced document: Abloypart4_RAG_READY_advanced.json
+2025-08-15 23:24:52,548 - rag_data_cleaner - INFO - Found 36 chunks in Abloypart4_RAG_READY_advanced.json
+2025-08-15 23:24:52,554 - rag_data_cleaner - INFO - Cleaned 36 chunks from Abloypart4_RAG_READY_advanced.json
+2025-08-15 23:24:52,577 - rag_data_cleaner - INFO - Processing enhanced document: Abloy_RAG_READY_advanced.json
+2025-08-15 23:24:52,577 - rag_data_cleaner - INFO - Found 24 chunks in Abloy_RAG_READY_advanced.json
+2025-08-15 23:24:52,582 - rag_data_cleaner - INFO - Cleaned 24 chunks from Abloy_RAG_READY_advanced.json
+2025-08-15 23:24:52,597 - rag_data_cleaner - INFO - Processing enhanced document: Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_advanced.json
+2025-08-15 23:24:52,598 - rag_data_cleaner - INFO - Found 14 chunks in Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_advanced.json
+2025-08-15 23:24:52,601 - rag_data_cleaner - INFO - Cleaned 8 chunks from Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_advanced.json
+2025-08-15 23:24:52,607 - rag_data_cleaner - INFO - Processing enhanced document: ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_advanced.json
+2025-08-15 23:24:52,607 - rag_data_cleaner - INFO - Found 18 chunks in ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_advanced.json
+2025-08-15 23:24:52,609 - rag_data_cleaner - INFO - Cleaned 17 chunks from ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_advanced.json
+2025-08-15 23:24:52,621 - rag_data_cleaner - INFO - Processing enhanced document: Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_advanced.json
+2025-08-15 23:24:52,621 - rag_data_cleaner - INFO - Found 69 chunks in Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_advanced.json
+2025-08-15 23:24:52,630 - rag_data_cleaner - INFO - Cleaned 56 chunks from Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_advanced.json
+2025-08-15 23:24:52,674 - rag_data_cleaner - INFO - Processing enhanced document: Aids_to_Survival_RAG_READY_advanced.json
+2025-08-15 23:24:52,675 - rag_data_cleaner - INFO - Found 128 chunks in Aids_to_Survival_RAG_READY_advanced.json
+2025-08-15 23:24:52,695 - rag_data_cleaner - INFO - Cleaned 117 chunks from Aids_to_Survival_RAG_READY_advanced.json
+2025-08-15 23:24:52,961 - rag_data_cleaner - INFO - Processing enhanced document: All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_advanced.json
+2025-08-15 23:24:52,967 - rag_data_cleaner - INFO - Found 320 chunks in All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_advanced.json
+2025-08-15 23:24:53,027 - rag_data_cleaner - INFO - Cleaned 295 chunks from All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_advanced.json
+2025-08-15 23:24:53,248 - rag_data_cleaner - INFO - Processing enhanced document: AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_advanced.json
+2025-08-15 23:24:53,309 - rag_data_cleaner - INFO - Found 738 chunks in AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_advanced.json
+2025-08-15 23:24:53,405 - rag_data_cleaner - INFO - Cleaned 671 chunks from AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_advanced.json
+2025-08-15 23:24:54,490 - rag_data_cleaner - INFO - Processing enhanced document: Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_advanced.json
+2025-08-15 23:24:54,552 - rag_data_cleaner - INFO - Found 543 chunks in Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_advanced.json
+2025-08-15 23:24:54,628 - rag_data_cleaner - INFO - Cleaned 528 chunks from Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_advanced.json
+2025-08-15 23:24:54,989 - rag_data_cleaner - INFO - Processing enhanced document: Anti-Forensics - Keys to the Farm_RAG_READY_advanced.json
+2025-08-15 23:24:54,990 - rag_data_cleaner - INFO - Found 47 chunks in Anti-Forensics - Keys to the Farm_RAG_READY_advanced.json
+2025-08-15 23:24:54,998 - rag_data_cleaner - INFO - Cleaned 43 chunks from Anti-Forensics - Keys to the Farm_RAG_READY_advanced.json
+2025-08-15 23:24:55,026 - rag_data_cleaner - INFO - Processing enhanced document: APPLICATION CHART_RAG_READY_advanced.json
+2025-08-15 23:24:55,027 - rag_data_cleaner - INFO - Found 3 chunks in APPLICATION CHART_RAG_READY_advanced.json
+2025-08-15 23:24:55,027 - rag_data_cleaner - INFO - Cleaned 2 chunks from APPLICATION CHART_RAG_READY_advanced.json
+2025-08-15 23:24:55,030 - rag_data_cleaner - INFO - Processing enhanced document: are_you_pandemic_ready_RAG_READY_advanced.json
+2025-08-15 23:24:55,030 - rag_data_cleaner - INFO - Found 20 chunks in are_you_pandemic_ready_RAG_READY_advanced.json
+2025-08-15 23:24:55,033 - rag_data_cleaner - INFO - Cleaned 20 chunks from are_you_pandemic_ready_RAG_READY_advanced.json
+2025-08-15 23:24:55,049 - rag_data_cleaner - INFO - Processing enhanced document: ARMED CITIZEN Mack Tanner_RAG_READY_advanced.json
+2025-08-15 23:24:55,089 - rag_data_cleaner - INFO - Found 825 chunks in ARMED CITIZEN Mack Tanner_RAG_READY_advanced.json
+2025-08-15 23:24:55,247 - rag_data_cleaner - INFO - Cleaned 812 chunks from ARMED CITIZEN Mack Tanner_RAG_READY_advanced.json
+2025-08-15 23:24:55,857 - rag_data_cleaner - INFO - Processing enhanced document: Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_advanced.json
+2025-08-15 23:24:55,858 - rag_data_cleaner - INFO - Found 33 chunks in Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_advanced.json
+2025-08-15 23:24:55,862 - rag_data_cleaner - INFO - Cleaned 15 chunks from Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_advanced.json
+2025-08-15 23:24:55,874 - rag_data_cleaner - INFO - Processing enhanced document: Ask Me No Questions_RAG_READY_advanced.json
+2025-08-15 23:24:55,924 - rag_data_cleaner - INFO - Found 524 chunks in Ask Me No Questions_RAG_READY_advanced.json
+2025-08-15 23:24:56,016 - rag_data_cleaner - INFO - Cleaned 504 chunks from Ask Me No Questions_RAG_READY_advanced.json
+2025-08-15 23:24:56,328 - rag_data_cleaner - INFO - Processing enhanced document: Assa-twin-part1_RAG_READY_advanced.json
+2025-08-15 23:24:56,329 - rag_data_cleaner - INFO - Found 34 chunks in Assa-twin-part1_RAG_READY_advanced.json
+2025-08-15 23:24:56,339 - rag_data_cleaner - INFO - Cleaned 32 chunks from Assa-twin-part1_RAG_READY_advanced.json
+2025-08-15 23:24:56,359 - rag_data_cleaner - INFO - Processing enhanced document: Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_advanced.json
+2025-08-15 23:24:56,362 - rag_data_cleaner - INFO - Found 207 chunks in Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_advanced.json
+2025-08-15 23:24:56,399 - rag_data_cleaner - INFO - Cleaned 194 chunks from Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_advanced.json
+2025-08-15 23:24:56,515 - rag_data_cleaner - INFO - Processing enhanced document: ATTRA_Aquaponics_Info_RAG_READY_advanced.json
+2025-08-15 23:24:56,515 - rag_data_cleaner - INFO - Found 61 chunks in ATTRA_Aquaponics_Info_RAG_READY_advanced.json
+2025-08-15 23:24:56,524 - rag_data_cleaner - INFO - Cleaned 50 chunks from ATTRA_Aquaponics_Info_RAG_READY_advanced.json
+2025-08-15 23:24:56,553 - rag_data_cleaner - INFO - Processing enhanced document: ATTRA_oilseed_Processing_on_small_scale_RAG_READY_advanced.json
+2025-08-15 23:24:56,554 - rag_data_cleaner - INFO - Found 72 chunks in ATTRA_oilseed_Processing_on_small_scale_RAG_READY_advanced.json
+2025-08-15 23:24:56,563 - rag_data_cleaner - INFO - Cleaned 69 chunks from ATTRA_oilseed_Processing_on_small_scale_RAG_READY_advanced.json
+2025-08-15 23:24:56,603 - rag_data_cleaner - INFO - Processing enhanced document: A_Brief_History_of_US_Handcuffs_RAG_READY_advanced.json
+2025-08-15 23:24:56,604 - rag_data_cleaner - INFO - Found 15 chunks in A_Brief_History_of_US_Handcuffs_RAG_READY_advanced.json
+2025-08-15 23:24:56,606 - rag_data_cleaner - INFO - Cleaned 15 chunks from A_Brief_History_of_US_Handcuffs_RAG_READY_advanced.json
+2025-08-15 23:24:56,617 - rag_data_cleaner - INFO - Processing enhanced document: A_Community_Guide_to_Environmental_Health_RAG_READY_advanced.json
+2025-08-15 23:24:56,662 - rag_data_cleaner - INFO - Found 791 chunks in A_Community_Guide_to_Environmental_Health_RAG_READY_advanced.json
+2025-08-15 23:24:56,753 - rag_data_cleaner - INFO - Cleaned 465 chunks from A_Community_Guide_to_Environmental_Health_RAG_READY_advanced.json
+2025-08-15 23:24:57,488 - rag_data_cleaner - INFO - Processing enhanced document: A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_advanced.json
+2025-08-15 23:24:57,574 - rag_data_cleaner - INFO - Found 538 chunks in A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_advanced.json
+2025-08-15 23:24:57,636 - rag_data_cleaner - INFO - Cleaned 242 chunks from A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_advanced.json
+2025-08-15 23:24:57,791 - rag_data_cleaner - INFO - Processing enhanced document: A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_advanced.json
+2025-08-15 23:24:57,791 - rag_data_cleaner - INFO - Found 34 chunks in A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_advanced.json
+2025-08-15 23:24:57,797 - rag_data_cleaner - INFO - Cleaned 34 chunks from A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_advanced.json
+2025-08-15 23:24:57,821 - rag_data_cleaner - INFO - Processing enhanced document: Back Alley Techniques_RAG_READY_advanced.json
+2025-08-15 23:24:57,826 - rag_data_cleaner - INFO - Found 292 chunks in Back Alley Techniques_RAG_READY_advanced.json
+2025-08-15 23:24:57,879 - rag_data_cleaner - INFO - Cleaned 225 chunks from Back Alley Techniques_RAG_READY_advanced.json
+2025-08-15 23:24:58,007 - rag_data_cleaner - INFO - Processing enhanced document: BacktoBasics51409_RAG_READY_advanced.json
+2025-08-15 23:24:58,009 - rag_data_cleaner - INFO - Found 27 chunks in BacktoBasics51409_RAG_READY_advanced.json
+2025-08-15 23:24:58,013 - rag_data_cleaner - INFO - Cleaned 27 chunks from BacktoBasics51409_RAG_READY_advanced.json
+2025-08-15 23:24:58,032 - rag_data_cleaner - INFO - Processing enhanced document: Baking_Soda_60_Uses_of_RAG_READY_advanced.json
+2025-08-15 23:24:58,033 - rag_data_cleaner - INFO - Found 3 chunks in Baking_Soda_60_Uses_of_RAG_READY_advanced.json
+2025-08-15 23:24:58,033 - rag_data_cleaner - INFO - Cleaned 3 chunks from Baking_Soda_60_Uses_of_RAG_READY_advanced.json
+2025-08-15 23:24:58,038 - rag_data_cleaner - INFO - Processing enhanced document: Ballistic-Imaging_RAG_READY_advanced.json
+2025-08-15 23:24:58,098 - rag_data_cleaner - INFO - Found 1173 chunks in Ballistic-Imaging_RAG_READY_advanced.json
+2025-08-15 23:24:58,228 - rag_data_cleaner - INFO - Cleaned 1063 chunks from Ballistic-Imaging_RAG_READY_advanced.json
+2025-08-15 23:24:59,264 - rag_data_cleaner - INFO - Processing enhanced document: BASEMENT NUKES_RAG_READY_advanced.json
+2025-08-15 23:24:59,268 - rag_data_cleaner - INFO - Found 308 chunks in BASEMENT NUKES_RAG_READY_advanced.json
+2025-08-15 23:24:59,301 - rag_data_cleaner - INFO - Cleaned 278 chunks from BASEMENT NUKES_RAG_READY_advanced.json
+2025-08-15 23:24:59,504 - rag_data_cleaner - INFO - Processing enhanced document: Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_advanced.json
+2025-08-15 23:24:59,507 - rag_data_cleaner - INFO - Found 133 chunks in Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_advanced.json
+2025-08-15 23:24:59,522 - rag_data_cleaner - INFO - Cleaned 75 chunks from Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_advanced.json
+2025-08-15 23:24:59,772 - rag_data_cleaner - INFO - Processing enhanced document: Basic_Rules_of_Hygiene_RAG_READY_advanced.json
+2025-08-15 23:24:59,772 - rag_data_cleaner - INFO - Found 7 chunks in Basic_Rules_of_Hygiene_RAG_READY_advanced.json
+2025-08-15 23:24:59,773 - rag_data_cleaner - INFO - Cleaned 7 chunks from Basic_Rules_of_Hygiene_RAG_READY_advanced.json
+2025-08-15 23:24:59,779 - rag_data_cleaner - INFO - Processing enhanced document: Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_advanced.json
+2025-08-15 23:24:59,955 - rag_data_cleaner - INFO - Found 683 chunks in Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_advanced.json
+2025-08-15 23:25:00,071 - rag_data_cleaner - INFO - Cleaned 656 chunks from Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_advanced.json
+2025-08-15 23:25:01,018 - rag_data_cleaner - INFO - Processing enhanced document: Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_advanced.json
+2025-08-15 23:25:01,019 - rag_data_cleaner - INFO - Found 83 chunks in Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_advanced.json
+2025-08-15 23:25:01,031 - rag_data_cleaner - INFO - Cleaned 80 chunks from Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_advanced.json
+2025-08-15 23:25:01,088 - rag_data_cleaner - INFO - Processing enhanced document: Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_advanced.json
+2025-08-15 23:25:01,088 - rag_data_cleaner - INFO - Found 3 chunks in Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_advanced.json
+2025-08-15 23:25:01,090 - rag_data_cleaner - INFO - Cleaned 3 chunks from Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_advanced.json
+2025-08-15 23:25:01,094 - rag_data_cleaner - INFO - Processing enhanced document: Blackberries and Raspberries_RAG_READY_advanced.json
+2025-08-15 23:25:01,094 - rag_data_cleaner - INFO - Found 21 chunks in Blackberries and Raspberries_RAG_READY_advanced.json
+2025-08-15 23:25:01,099 - rag_data_cleaner - INFO - Cleaned 21 chunks from Blackberries and Raspberries_RAG_READY_advanced.json
+2025-08-15 23:25:01,115 - rag_data_cleaner - INFO - Processing enhanced document: Blast_Injuries_Essentials_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:01,115 - rag_data_cleaner - INFO - Found 2 chunks in Blast_Injuries_Essentials_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:01,116 - rag_data_cleaner - INFO - Cleaned 2 chunks from Blast_Injuries_Essentials_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:01,119 - rag_data_cleaner - INFO - Processing enhanced document: Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:01,119 - rag_data_cleaner - INFO - Found 14 chunks in Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:01,122 - rag_data_cleaner - INFO - Cleaned 10 chunks from Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:01,129 - rag_data_cleaner - INFO - Processing enhanced document: Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:01,131 - rag_data_cleaner - INFO - Found 20 chunks in Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:01,134 - rag_data_cleaner - INFO - Cleaned 12 chunks from Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:01,144 - rag_data_cleaner - INFO - Processing enhanced document: Blood testing – The DIY HRT Directory_RAG_READY_advanced.json
+2025-08-15 23:25:01,144 - rag_data_cleaner - INFO - Found 10 chunks in Blood testing – The DIY HRT Directory_RAG_READY_advanced.json
+2025-08-15 23:25:01,145 - rag_data_cleaner - INFO - Cleaned 10 chunks from Blood testing – The DIY HRT Directory_RAG_READY_advanced.json
+2025-08-15 23:25:01,154 - rag_data_cleaner - INFO - Processing enhanced document: Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_advanced.json
+2025-08-15 23:25:01,199 - rag_data_cleaner - INFO - Found 525 chunks in Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_advanced.json
+2025-08-15 23:25:01,296 - rag_data_cleaner - INFO - Cleaned 512 chunks from Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_advanced.json
+2025-08-15 23:25:01,592 - rag_data_cleaner - INFO - Processing enhanced document: Bradley Steiner - Death Dealer's Manual_RAG_READY_advanced.json
+2025-08-15 23:25:01,593 - rag_data_cleaner - INFO - Found 167 chunks in Bradley Steiner - Death Dealer's Manual_RAG_READY_advanced.json
+2025-08-15 23:25:01,612 - rag_data_cleaner - INFO - Cleaned 138 chunks from Bradley Steiner - Death Dealer's Manual_RAG_READY_advanced.json
+2025-08-15 23:25:01,761 - rag_data_cleaner - INFO - Processing enhanced document: Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_advanced.json
+2025-08-15 23:25:01,766 - rag_data_cleaner - INFO - Found 270 chunks in Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_advanced.json
+2025-08-15 23:25:01,810 - rag_data_cleaner - INFO - Cleaned 237 chunks from Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_advanced.json
+2025-08-15 23:25:02,035 - rag_data_cleaner - INFO - Processing enhanced document: Building_Tips_and_Tricks_RAG_READY_advanced.json
+2025-08-15 23:25:02,037 - rag_data_cleaner - INFO - Found 81 chunks in Building_Tips_and_Tricks_RAG_READY_advanced.json
+2025-08-15 23:25:02,053 - rag_data_cleaner - INFO - Cleaned 78 chunks from Building_Tips_and_Tricks_RAG_READY_advanced.json
+2025-08-15 23:25:02,105 - rag_data_cleaner - INFO - Processing enhanced document: Bumping_RAG_READY_advanced.json
+2025-08-15 23:25:02,107 - rag_data_cleaner - INFO - Found 30 chunks in Bumping_RAG_READY_advanced.json
+2025-08-15 23:25:02,112 - rag_data_cleaner - INFO - Cleaned 29 chunks from Bumping_RAG_READY_advanced.json
+2025-08-15 23:25:02,131 - rag_data_cleaner - INFO - Processing enhanced document: Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:02,292 - rag_data_cleaner - INFO - Found 5477 chunks in Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:10,350 - __main__ - INFO - ============================================================
+2025-08-15 23:25:10,350 - __main__ - INFO - Enhanced directory: ..\Process-Books\data\enhanced
+2025-08-15 23:25:10,350 - __main__ - INFO - Output directory: ..\Process-Books\data\cleaned_rag_ready
+2025-08-15 23:25:10,351 - __main__ - INFO - Configuration: {'min_chunk_length': 50, 'max_chunk_length': 2000, 'min_word_count': 10, 'min_quality_score': 0.3}
+2025-08-15 23:25:10,351 - rag_data_cleaner - INFO - RAG Data Cleaner initialized
+2025-08-15 23:25:10,351 - rag_data_cleaner - INFO - Processing all enhanced documents from: ..\Process-Books\data\enhanced
+2025-08-15 23:25:10,351 - rag_data_cleaner - INFO - Found 67 enhanced documents
+2025-08-15 23:25:10,351 - rag_data_cleaner - INFO - Processing enhanced document: (Ebook) - Survival - Wound Closure Manual_RAG_READY_advanced.json
+2025-08-15 23:25:10,357 - rag_data_cleaner - INFO - Found 317 chunks in (Ebook) - Survival - Wound Closure Manual_RAG_READY_advanced.json
+2025-08-15 23:25:10,394 - rag_data_cleaner - INFO - Cleaned 276 chunks from (Ebook) - Survival - Wound Closure Manual_RAG_READY_advanced.json
+2025-08-15 23:25:10,522 - rag_data_cleaner - INFO - Processing enhanced document: (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_advanced.json
+2025-08-15 23:25:10,525 - rag_data_cleaner - INFO - Found 138 chunks in (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_advanced.json
+2025-08-15 23:25:10,539 - rag_data_cleaner - INFO - Cleaned 119 chunks from (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_advanced.json
+2025-08-15 23:25:10,596 - rag_data_cleaner - INFO - Processing enhanced document: 09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_advanced.json
+2025-08-15 23:25:10,598 - rag_data_cleaner - INFO - Found 129 chunks in 09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_advanced.json
+2025-08-15 23:25:10,612 - rag_data_cleaner - INFO - Cleaned 121 chunks from 09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_advanced.json
+2025-08-15 23:25:10,666 - rag_data_cleaner - INFO - Processing enhanced document: 11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_advanced.json
+2025-08-15 23:25:10,667 - rag_data_cleaner - INFO - Found 58 chunks in 11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_advanced.json
+2025-08-15 23:25:10,675 - rag_data_cleaner - INFO - Cleaned 39 chunks from 11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_advanced.json
+2025-08-15 23:25:10,694 - rag_data_cleaner - INFO - Processing enhanced document: 150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_advanced.json
+2025-08-15 23:25:10,706 - rag_data_cleaner - INFO - Found 712 chunks in 150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_advanced.json
+2025-08-15 23:25:10,822 - rag_data_cleaner - INFO - Cleaned 700 chunks from 150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_advanced.json
+2025-08-15 23:25:11,152 - rag_data_cleaner - INFO - Processing enhanced document: 16 plant Hydroponic Garden Plans_RAG_READY_advanced.json
+2025-08-15 23:25:11,152 - rag_data_cleaner - INFO - Found 0 chunks in 16 plant Hydroponic Garden Plans_RAG_READY_advanced.json
+2025-08-15 23:25:11,152 - rag_data_cleaner - INFO - Cleaned 0 chunks from 16 plant Hydroponic Garden Plans_RAG_READY_advanced.json
+2025-08-15 23:25:11,154 - rag_data_cleaner - INFO - Processing enhanced document: 1881_Household_Cyclopedia_RAG_READY_advanced.json
+2025-08-15 23:25:11,179 - rag_data_cleaner - INFO - Found 2138 chunks in 1881_Household_Cyclopedia_RAG_READY_advanced.json
+2025-08-15 23:25:11,489 - rag_data_cleaner - INFO - Cleaned 2064 chunks from 1881_Household_Cyclopedia_RAG_READY_advanced.json
+2025-08-15 23:25:12,415 - rag_data_cleaner - INFO - Processing enhanced document: 4-h Beekeeping_RAG_READY_advanced.json
+2025-08-15 23:25:12,417 - rag_data_cleaner - INFO - Found 68 chunks in 4-h Beekeeping_RAG_READY_advanced.json
+2025-08-15 23:25:12,429 - rag_data_cleaner - INFO - Cleaned 63 chunks from 4-h Beekeeping_RAG_READY_advanced.json
+2025-08-15 23:25:12,461 - rag_data_cleaner - INFO - Processing enhanced document: 7 mistakes of Food Storage...By Vicki Tate_RAG_READY_advanced.json
+2025-08-15 23:25:12,463 - rag_data_cleaner - INFO - Found 11 chunks in 7 mistakes of Food Storage...By Vicki Tate_RAG_READY_advanced.json
+2025-08-15 23:25:12,464 - rag_data_cleaner - INFO - Cleaned 10 chunks from 7 mistakes of Food Storage...By Vicki Tate_RAG_READY_advanced.json
+2025-08-15 23:25:12,470 - rag_data_cleaner - INFO - Processing enhanced document: 7519781-PracticalLSDManufacture_RAG_READY_advanced.json
+2025-08-15 23:25:12,475 - rag_data_cleaner - INFO - Found 228 chunks in 7519781-PracticalLSDManufacture_RAG_READY_advanced.json
+2025-08-15 23:25:12,514 - rag_data_cleaner - INFO - Cleaned 191 chunks from 7519781-PracticalLSDManufacture_RAG_READY_advanced.json
+2025-08-15 23:25:12,630 - rag_data_cleaner - INFO - Processing enhanced document: A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_advanced.json
+2025-08-15 23:25:12,632 - rag_data_cleaner - INFO - Found 63 chunks in A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_advanced.json
+2025-08-15 23:25:12,641 - rag_data_cleaner - INFO - Cleaned 52 chunks from A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_advanced.json
+2025-08-15 23:25:12,669 - rag_data_cleaner - INFO - Processing enhanced document: A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_advanced.json
+2025-08-15 23:25:12,671 - rag_data_cleaner - INFO - Found 57 chunks in A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_advanced.json
+2025-08-15 23:25:12,680 - rag_data_cleaner - INFO - Cleaned 57 chunks from A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_advanced.json
+2025-08-15 23:25:12,711 - rag_data_cleaner - INFO - Processing enhanced document: A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_advanced.json
+2025-08-15 23:25:12,712 - rag_data_cleaner - INFO - Found 60 chunks in A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_advanced.json
+2025-08-15 23:25:12,722 - rag_data_cleaner - INFO - Cleaned 57 chunks from A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_advanced.json
+2025-08-15 23:25:12,753 - rag_data_cleaner - INFO - Processing enhanced document: A Summary of Lockpicking_RAG_READY_advanced.json
+2025-08-15 23:25:12,753 - rag_data_cleaner - INFO - Found 26 chunks in A Summary of Lockpicking_RAG_READY_advanced.json
+2025-08-15 23:25:12,758 - rag_data_cleaner - INFO - Cleaned 21 chunks from A Summary of Lockpicking_RAG_READY_advanced.json
+2025-08-15 23:25:12,770 - rag_data_cleaner - INFO - Processing enhanced document: A-Frame_Level_for_mapping_contours_RAG_READY_advanced.json
+2025-08-15 23:25:12,770 - rag_data_cleaner - INFO - Found 3 chunks in A-Frame_Level_for_mapping_contours_RAG_READY_advanced.json
+2025-08-15 23:25:12,771 - rag_data_cleaner - INFO - Cleaned 2 chunks from A-Frame_Level_for_mapping_contours_RAG_READY_advanced.json
+2025-08-15 23:25:12,773 - rag_data_cleaner - INFO - Processing enhanced document: A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_advanced.json
+2025-08-15 23:25:12,789 - rag_data_cleaner - INFO - Found 893 chunks in A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_advanced.json
+2025-08-15 23:25:12,956 - rag_data_cleaner - INFO - Cleaned 787 chunks from A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_advanced.json
+2025-08-15 23:25:13,320 - rag_data_cleaner - INFO - Processing enhanced document: ABCs of Human Survival_RAG_READY_advanced.json
+2025-08-15 23:25:13,331 - rag_data_cleaner - INFO - Found 768 chunks in ABCs of Human Survival_RAG_READY_advanced.json
+2025-08-15 23:25:13,410 - rag_data_cleaner - INFO - Cleaned 737 chunks from ABCs of Human Survival_RAG_READY_advanced.json
+2025-08-15 23:25:13,735 - rag_data_cleaner - INFO - Processing enhanced document: Abloypart2_RAG_READY_advanced.json
+2025-08-15 23:25:13,735 - rag_data_cleaner - INFO - Found 20 chunks in Abloypart2_RAG_READY_advanced.json
+2025-08-15 23:25:13,739 - rag_data_cleaner - INFO - Cleaned 20 chunks from Abloypart2_RAG_READY_advanced.json
+2025-08-15 23:25:13,751 - rag_data_cleaner - INFO - Processing enhanced document: Abloypart3_RAG_READY_advanced.json
+2025-08-15 23:25:13,751 - rag_data_cleaner - INFO - Found 23 chunks in Abloypart3_RAG_READY_advanced.json
+2025-08-15 23:25:13,755 - rag_data_cleaner - INFO - Cleaned 23 chunks from Abloypart3_RAG_READY_advanced.json
+2025-08-15 23:25:13,767 - rag_data_cleaner - INFO - Processing enhanced document: Abloypart4_RAG_READY_advanced.json
+2025-08-15 23:25:13,768 - rag_data_cleaner - INFO - Found 36 chunks in Abloypart4_RAG_READY_advanced.json
+2025-08-15 23:25:13,775 - rag_data_cleaner - INFO - Cleaned 36 chunks from Abloypart4_RAG_READY_advanced.json
+2025-08-15 23:25:13,792 - rag_data_cleaner - INFO - Processing enhanced document: Abloy_RAG_READY_advanced.json
+2025-08-15 23:25:13,794 - rag_data_cleaner - INFO - Found 24 chunks in Abloy_RAG_READY_advanced.json
+2025-08-15 23:25:13,798 - rag_data_cleaner - INFO - Cleaned 24 chunks from Abloy_RAG_READY_advanced.json
+2025-08-15 23:25:13,811 - rag_data_cleaner - INFO - Processing enhanced document: Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_advanced.json
+2025-08-15 23:25:13,812 - rag_data_cleaner - INFO - Found 14 chunks in Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_advanced.json
+2025-08-15 23:25:13,814 - rag_data_cleaner - INFO - Cleaned 8 chunks from Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_advanced.json
+2025-08-15 23:25:13,820 - rag_data_cleaner - INFO - Processing enhanced document: ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_advanced.json
+2025-08-15 23:25:13,821 - rag_data_cleaner - INFO - Found 18 chunks in ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_advanced.json
+2025-08-15 23:25:13,823 - rag_data_cleaner - INFO - Cleaned 17 chunks from ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_advanced.json
+2025-08-15 23:25:13,832 - rag_data_cleaner - INFO - Processing enhanced document: Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_advanced.json
+2025-08-15 23:25:13,833 - rag_data_cleaner - INFO - Found 69 chunks in Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_advanced.json
+2025-08-15 23:25:13,844 - rag_data_cleaner - INFO - Cleaned 56 chunks from Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_advanced.json
+2025-08-15 23:25:13,871 - rag_data_cleaner - INFO - Processing enhanced document: Aids_to_Survival_RAG_READY_advanced.json
+2025-08-15 23:25:13,872 - rag_data_cleaner - INFO - Found 128 chunks in Aids_to_Survival_RAG_READY_advanced.json
+2025-08-15 23:25:13,889 - rag_data_cleaner - INFO - Cleaned 117 chunks from Aids_to_Survival_RAG_READY_advanced.json
+2025-08-15 23:25:13,947 - rag_data_cleaner - INFO - Processing enhanced document: All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_advanced.json
+2025-08-15 23:25:13,952 - rag_data_cleaner - INFO - Found 320 chunks in All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_advanced.json
+2025-08-15 23:25:14,009 - rag_data_cleaner - INFO - Cleaned 295 chunks from All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_advanced.json
+2025-08-15 23:25:14,157 - rag_data_cleaner - INFO - Processing enhanced document: AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_advanced.json
+2025-08-15 23:25:14,169 - rag_data_cleaner - INFO - Found 738 chunks in AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_advanced.json
+2025-08-15 23:25:14,259 - rag_data_cleaner - INFO - Cleaned 671 chunks from AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_advanced.json
+2025-08-15 23:25:14,561 - rag_data_cleaner - INFO - Processing enhanced document: Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_advanced.json
+2025-08-15 23:25:14,568 - rag_data_cleaner - INFO - Found 543 chunks in Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_advanced.json
+2025-08-15 23:25:14,646 - rag_data_cleaner - INFO - Cleaned 528 chunks from Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_advanced.json
+2025-08-15 23:25:14,902 - rag_data_cleaner - INFO - Processing enhanced document: Anti-Forensics - Keys to the Farm_RAG_READY_advanced.json
+2025-08-15 23:25:14,904 - rag_data_cleaner - INFO - Found 47 chunks in Anti-Forensics - Keys to the Farm_RAG_READY_advanced.json
+2025-08-15 23:25:14,911 - rag_data_cleaner - INFO - Cleaned 43 chunks from Anti-Forensics - Keys to the Farm_RAG_READY_advanced.json
+2025-08-15 23:25:14,933 - rag_data_cleaner - INFO - Processing enhanced document: APPLICATION CHART_RAG_READY_advanced.json
+2025-08-15 23:25:14,933 - rag_data_cleaner - INFO - Found 3 chunks in APPLICATION CHART_RAG_READY_advanced.json
+2025-08-15 23:25:14,933 - rag_data_cleaner - INFO - Cleaned 2 chunks from APPLICATION CHART_RAG_READY_advanced.json
+2025-08-15 23:25:14,936 - rag_data_cleaner - INFO - Processing enhanced document: are_you_pandemic_ready_RAG_READY_advanced.json
+2025-08-15 23:25:14,937 - rag_data_cleaner - INFO - Found 20 chunks in are_you_pandemic_ready_RAG_READY_advanced.json
+2025-08-15 23:25:14,940 - rag_data_cleaner - INFO - Cleaned 20 chunks from are_you_pandemic_ready_RAG_READY_advanced.json
+2025-08-15 23:25:14,951 - rag_data_cleaner - INFO - Processing enhanced document: ARMED CITIZEN Mack Tanner_RAG_READY_advanced.json
+2025-08-15 23:25:14,964 - rag_data_cleaner - INFO - Found 825 chunks in ARMED CITIZEN Mack Tanner_RAG_READY_advanced.json
+2025-08-15 23:25:15,102 - rag_data_cleaner - INFO - Cleaned 812 chunks from ARMED CITIZEN Mack Tanner_RAG_READY_advanced.json
+2025-08-15 23:25:15,471 - rag_data_cleaner - INFO - Processing enhanced document: Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_advanced.json
+2025-08-15 23:25:15,471 - rag_data_cleaner - INFO - Found 33 chunks in Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_advanced.json
+2025-08-15 23:25:15,475 - rag_data_cleaner - INFO - Cleaned 15 chunks from Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_advanced.json
+2025-08-15 23:25:15,484 - rag_data_cleaner - INFO - Processing enhanced document: Ask Me No Questions_RAG_READY_advanced.json
+2025-08-15 23:25:15,493 - rag_data_cleaner - INFO - Found 524 chunks in Ask Me No Questions_RAG_READY_advanced.json
+2025-08-15 23:25:15,576 - rag_data_cleaner - INFO - Cleaned 504 chunks from Ask Me No Questions_RAG_READY_advanced.json
+2025-08-15 23:25:15,797 - rag_data_cleaner - INFO - Processing enhanced document: Assa-twin-part1_RAG_READY_advanced.json
+2025-08-15 23:25:15,797 - rag_data_cleaner - INFO - Found 34 chunks in Assa-twin-part1_RAG_READY_advanced.json
+2025-08-15 23:25:15,803 - rag_data_cleaner - INFO - Cleaned 32 chunks from Assa-twin-part1_RAG_READY_advanced.json
+2025-08-15 23:25:15,819 - rag_data_cleaner - INFO - Processing enhanced document: Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_advanced.json
+2025-08-15 23:25:15,822 - rag_data_cleaner - INFO - Found 207 chunks in Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_advanced.json
+2025-08-15 23:25:15,852 - rag_data_cleaner - INFO - Cleaned 194 chunks from Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_advanced.json
+2025-08-15 23:25:15,945 - rag_data_cleaner - INFO - Processing enhanced document: ATTRA_Aquaponics_Info_RAG_READY_advanced.json
+2025-08-15 23:25:15,946 - rag_data_cleaner - INFO - Found 61 chunks in ATTRA_Aquaponics_Info_RAG_READY_advanced.json
+2025-08-15 23:25:15,953 - rag_data_cleaner - INFO - Cleaned 50 chunks from ATTRA_Aquaponics_Info_RAG_READY_advanced.json
+2025-08-15 23:25:15,975 - rag_data_cleaner - INFO - Processing enhanced document: ATTRA_oilseed_Processing_on_small_scale_RAG_READY_advanced.json
+2025-08-15 23:25:15,977 - rag_data_cleaner - INFO - Found 72 chunks in ATTRA_oilseed_Processing_on_small_scale_RAG_READY_advanced.json
+2025-08-15 23:25:15,985 - rag_data_cleaner - INFO - Cleaned 69 chunks from ATTRA_oilseed_Processing_on_small_scale_RAG_READY_advanced.json
+2025-08-15 23:25:16,016 - rag_data_cleaner - INFO - Processing enhanced document: A_Brief_History_of_US_Handcuffs_RAG_READY_advanced.json
+2025-08-15 23:25:16,016 - rag_data_cleaner - INFO - Found 15 chunks in A_Brief_History_of_US_Handcuffs_RAG_READY_advanced.json
+2025-08-15 23:25:16,019 - rag_data_cleaner - INFO - Cleaned 15 chunks from A_Brief_History_of_US_Handcuffs_RAG_READY_advanced.json
+2025-08-15 23:25:16,028 - rag_data_cleaner - INFO - Processing enhanced document: A_Community_Guide_to_Environmental_Health_RAG_READY_advanced.json
+2025-08-15 23:25:16,037 - rag_data_cleaner - INFO - Found 791 chunks in A_Community_Guide_to_Environmental_Health_RAG_READY_advanced.json
+2025-08-15 23:25:16,123 - rag_data_cleaner - INFO - Cleaned 465 chunks from A_Community_Guide_to_Environmental_Health_RAG_READY_advanced.json
+2025-08-15 23:25:16,322 - rag_data_cleaner - INFO - Processing enhanced document: A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_advanced.json
+2025-08-15 23:25:16,329 - rag_data_cleaner - INFO - Found 538 chunks in A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_advanced.json
+2025-08-15 23:25:16,397 - rag_data_cleaner - INFO - Cleaned 242 chunks from A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_advanced.json
+2025-08-15 23:25:16,501 - rag_data_cleaner - INFO - Processing enhanced document: A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_advanced.json
+2025-08-15 23:25:16,502 - rag_data_cleaner - INFO - Found 34 chunks in A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_advanced.json
+2025-08-15 23:25:16,508 - rag_data_cleaner - INFO - Cleaned 34 chunks from A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_advanced.json
+2025-08-15 23:25:16,525 - rag_data_cleaner - INFO - Processing enhanced document: Back Alley Techniques_RAG_READY_advanced.json
+2025-08-15 23:25:16,531 - rag_data_cleaner - INFO - Found 292 chunks in Back Alley Techniques_RAG_READY_advanced.json
+2025-08-15 23:25:16,575 - rag_data_cleaner - INFO - Cleaned 225 chunks from Back Alley Techniques_RAG_READY_advanced.json
+2025-08-15 23:25:16,671 - rag_data_cleaner - INFO - Processing enhanced document: BacktoBasics51409_RAG_READY_advanced.json
+2025-08-15 23:25:16,671 - rag_data_cleaner - INFO - Found 27 chunks in BacktoBasics51409_RAG_READY_advanced.json
+2025-08-15 23:25:16,676 - rag_data_cleaner - INFO - Cleaned 27 chunks from BacktoBasics51409_RAG_READY_advanced.json
+2025-08-15 23:25:16,690 - rag_data_cleaner - INFO - Processing enhanced document: Baking_Soda_60_Uses_of_RAG_READY_advanced.json
+2025-08-15 23:25:16,690 - rag_data_cleaner - INFO - Found 3 chunks in Baking_Soda_60_Uses_of_RAG_READY_advanced.json
+2025-08-15 23:25:16,692 - rag_data_cleaner - INFO - Cleaned 3 chunks from Baking_Soda_60_Uses_of_RAG_READY_advanced.json
+2025-08-15 23:25:16,695 - rag_data_cleaner - INFO - Processing enhanced document: Ballistic-Imaging_RAG_READY_advanced.json
+2025-08-15 23:25:16,709 - rag_data_cleaner - INFO - Found 1173 chunks in Ballistic-Imaging_RAG_READY_advanced.json
+2025-08-15 23:25:16,843 - rag_data_cleaner - INFO - Cleaned 1063 chunks from Ballistic-Imaging_RAG_READY_advanced.json
+2025-08-15 23:25:17,717 - rag_data_cleaner - INFO - Processing enhanced document: BASEMENT NUKES_RAG_READY_advanced.json
+2025-08-15 23:25:17,722 - rag_data_cleaner - INFO - Found 308 chunks in BASEMENT NUKES_RAG_READY_advanced.json
+2025-08-15 23:25:17,752 - rag_data_cleaner - INFO - Cleaned 278 chunks from BASEMENT NUKES_RAG_READY_advanced.json
+2025-08-15 23:25:17,870 - rag_data_cleaner - INFO - Processing enhanced document: Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_advanced.json
+2025-08-15 23:25:17,871 - rag_data_cleaner - INFO - Found 133 chunks in Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_advanced.json
+2025-08-15 23:25:17,887 - rag_data_cleaner - INFO - Cleaned 75 chunks from Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_advanced.json
+2025-08-15 23:25:17,922 - rag_data_cleaner - INFO - Processing enhanced document: Basic_Rules_of_Hygiene_RAG_READY_advanced.json
+2025-08-15 23:25:17,922 - rag_data_cleaner - INFO - Found 7 chunks in Basic_Rules_of_Hygiene_RAG_READY_advanced.json
+2025-08-15 23:25:17,924 - rag_data_cleaner - INFO - Cleaned 7 chunks from Basic_Rules_of_Hygiene_RAG_READY_advanced.json
+2025-08-15 23:25:17,928 - rag_data_cleaner - INFO - Processing enhanced document: Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_advanced.json
+2025-08-15 23:25:17,939 - rag_data_cleaner - INFO - Found 683 chunks in Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_advanced.json
+2025-08-15 23:25:18,048 - rag_data_cleaner - INFO - Cleaned 656 chunks from Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_advanced.json
+2025-08-15 23:25:18,361 - rag_data_cleaner - INFO - Processing enhanced document: Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_advanced.json
+2025-08-15 23:25:18,362 - rag_data_cleaner - INFO - Found 83 chunks in Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_advanced.json
+2025-08-15 23:25:18,372 - rag_data_cleaner - INFO - Cleaned 80 chunks from Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_advanced.json
+2025-08-15 23:25:18,422 - rag_data_cleaner - INFO - Processing enhanced document: Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_advanced.json
+2025-08-15 23:25:18,424 - rag_data_cleaner - INFO - Found 3 chunks in Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_advanced.json
+2025-08-15 23:25:18,424 - rag_data_cleaner - INFO - Cleaned 3 chunks from Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_advanced.json
+2025-08-15 23:25:18,429 - rag_data_cleaner - INFO - Processing enhanced document: Blackberries and Raspberries_RAG_READY_advanced.json
+2025-08-15 23:25:18,429 - rag_data_cleaner - INFO - Found 21 chunks in Blackberries and Raspberries_RAG_READY_advanced.json
+2025-08-15 23:25:18,433 - rag_data_cleaner - INFO - Cleaned 21 chunks from Blackberries and Raspberries_RAG_READY_advanced.json
+2025-08-15 23:25:18,449 - rag_data_cleaner - INFO - Processing enhanced document: Blast_Injuries_Essentials_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:18,449 - rag_data_cleaner - INFO - Found 2 chunks in Blast_Injuries_Essentials_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:18,451 - rag_data_cleaner - INFO - Cleaned 2 chunks from Blast_Injuries_Essentials_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:18,455 - rag_data_cleaner - INFO - Processing enhanced document: Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:18,455 - rag_data_cleaner - INFO - Found 14 chunks in Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:18,459 - rag_data_cleaner - INFO - Cleaned 10 chunks from Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:18,469 - rag_data_cleaner - INFO - Processing enhanced document: Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:18,469 - rag_data_cleaner - INFO - Found 20 chunks in Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:18,473 - rag_data_cleaner - INFO - Cleaned 12 chunks from Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:18,513 - rag_data_cleaner - INFO - Processing enhanced document: Blood testing – The DIY HRT Directory_RAG_READY_advanced.json
+2025-08-15 23:25:18,515 - rag_data_cleaner - INFO - Found 10 chunks in Blood testing – The DIY HRT Directory_RAG_READY_advanced.json
+2025-08-15 23:25:18,516 - rag_data_cleaner - INFO - Cleaned 10 chunks from Blood testing – The DIY HRT Directory_RAG_READY_advanced.json
+2025-08-15 23:25:18,522 - rag_data_cleaner - INFO - Processing enhanced document: Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_advanced.json
+2025-08-15 23:25:18,534 - rag_data_cleaner - INFO - Found 525 chunks in Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_advanced.json
+2025-08-15 23:25:18,629 - rag_data_cleaner - INFO - Cleaned 512 chunks from Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_advanced.json
+2025-08-15 23:25:18,865 - rag_data_cleaner - INFO - Processing enhanced document: Bradley Steiner - Death Dealer's Manual_RAG_READY_advanced.json
+2025-08-15 23:25:18,868 - rag_data_cleaner - INFO - Found 167 chunks in Bradley Steiner - Death Dealer's Manual_RAG_READY_advanced.json
+2025-08-15 23:25:18,887 - rag_data_cleaner - INFO - Cleaned 138 chunks from Bradley Steiner - Death Dealer's Manual_RAG_READY_advanced.json
+2025-08-15 23:25:18,947 - rag_data_cleaner - INFO - Processing enhanced document: Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_advanced.json
+2025-08-15 23:25:18,951 - rag_data_cleaner - INFO - Found 270 chunks in Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_advanced.json
+2025-08-15 23:25:18,995 - rag_data_cleaner - INFO - Cleaned 237 chunks from Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_advanced.json
+2025-08-15 23:25:19,102 - rag_data_cleaner - INFO - Processing enhanced document: Building_Tips_and_Tricks_RAG_READY_advanced.json
+2025-08-15 23:25:19,103 - rag_data_cleaner - INFO - Found 81 chunks in Building_Tips_and_Tricks_RAG_READY_advanced.json
+2025-08-15 23:25:19,118 - rag_data_cleaner - INFO - Cleaned 78 chunks from Building_Tips_and_Tricks_RAG_READY_advanced.json
+2025-08-15 23:25:19,156 - rag_data_cleaner - INFO - Processing enhanced document: Bumping_RAG_READY_advanced.json
+2025-08-15 23:25:19,156 - rag_data_cleaner - INFO - Found 30 chunks in Bumping_RAG_READY_advanced.json
+2025-08-15 23:25:19,162 - rag_data_cleaner - INFO - Cleaned 29 chunks from Bumping_RAG_READY_advanced.json
+2025-08-15 23:25:19,177 - rag_data_cleaner - INFO - Processing enhanced document: Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:19,261 - rag_data_cleaner - INFO - Found 5477 chunks in Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:20,125 - rag_data_cleaner - INFO - Cleaned 5204 chunks from Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:37,972 - __main__ - INFO - ============================================================
+2025-08-15 23:25:37,972 - __main__ - INFO - Enhanced directory: ..\Process-Books\data\enhanced
+2025-08-15 23:25:37,972 - __main__ - INFO - Output directory: ..\Process-Books\data\cleaned_rag_ready
+2025-08-15 23:25:37,972 - __main__ - INFO - Configuration: {'min_chunk_length': 50, 'max_chunk_length': 2000, 'min_word_count': 10, 'min_quality_score': 0.2}
+2025-08-15 23:25:37,972 - rag_data_cleaner - INFO - RAG Data Cleaner initialized
+2025-08-15 23:25:37,972 - rag_data_cleaner - INFO - Processing all enhanced documents from: ..\Process-Books\data\enhanced
+2025-08-15 23:25:37,973 - rag_data_cleaner - INFO - Found 67 enhanced documents
+2025-08-15 23:25:37,973 - rag_data_cleaner - INFO - Processing enhanced document: (Ebook) - Survival - Wound Closure Manual_RAG_READY_advanced.json
+2025-08-15 23:25:37,981 - rag_data_cleaner - INFO - Found 317 chunks in (Ebook) - Survival - Wound Closure Manual_RAG_READY_advanced.json
+2025-08-15 23:25:38,016 - rag_data_cleaner - INFO - Cleaned 276 chunks from (Ebook) - Survival - Wound Closure Manual_RAG_READY_advanced.json
+2025-08-15 23:25:38,135 - rag_data_cleaner - INFO - Processing enhanced document: (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_advanced.json
+2025-08-15 23:25:38,136 - rag_data_cleaner - INFO - Found 138 chunks in (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_advanced.json
+2025-08-15 23:25:38,152 - rag_data_cleaner - INFO - Cleaned 119 chunks from (Psychomycological studies_ No. 1) Steven Hayden Pollock - Magic Mushroom Cultivation-Herbal Medicine Research Foundation (1977)_RAG_READY_advanced.json
+2025-08-15 23:25:38,210 - rag_data_cleaner - INFO - Processing enhanced document: 09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_advanced.json
+2025-08-15 23:25:38,212 - rag_data_cleaner - INFO - Found 129 chunks in 09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_advanced.json
+2025-08-15 23:25:38,227 - rag_data_cleaner - INFO - Cleaned 121 chunks from 09_09_15-DISSERTATION-FINAL-VERSION_RAG_READY_advanced.json
+2025-08-15 23:25:38,279 - rag_data_cleaner - INFO - Processing enhanced document: 11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_advanced.json
+2025-08-15 23:25:38,279 - rag_data_cleaner - INFO - Found 58 chunks in 11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_advanced.json
+2025-08-15 23:25:38,287 - rag_data_cleaner - INFO - Cleaned 39 chunks from 11_Steps_to_Survival_Canada_Emergency_Measurses_Organization_RAG_READY_advanced.json
+2025-08-15 23:25:38,306 - rag_data_cleaner - INFO - Processing enhanced document: 150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_advanced.json
+2025-08-15 23:25:38,318 - rag_data_cleaner - INFO - Found 712 chunks in 150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_advanced.json
+2025-08-15 23:25:38,442 - rag_data_cleaner - INFO - Cleaned 700 chunks from 150 survival secrets; advice on survival kits, extreme weather, rapid evacuation, food storage, active shooters, first aid (2019)-James Jones_RAG_READY_advanced.json
+2025-08-15 23:25:38,810 - rag_data_cleaner - INFO - Processing enhanced document: 16 plant Hydroponic Garden Plans_RAG_READY_advanced.json
+2025-08-15 23:25:38,810 - rag_data_cleaner - INFO - Found 0 chunks in 16 plant Hydroponic Garden Plans_RAG_READY_advanced.json
+2025-08-15 23:25:38,810 - rag_data_cleaner - INFO - Cleaned 0 chunks from 16 plant Hydroponic Garden Plans_RAG_READY_advanced.json
+2025-08-15 23:25:38,811 - rag_data_cleaner - INFO - Processing enhanced document: 1881_Household_Cyclopedia_RAG_READY_advanced.json
+2025-08-15 23:25:38,835 - rag_data_cleaner - INFO - Found 2138 chunks in 1881_Household_Cyclopedia_RAG_READY_advanced.json
+2025-08-15 23:25:39,143 - rag_data_cleaner - INFO - Cleaned 2064 chunks from 1881_Household_Cyclopedia_RAG_READY_advanced.json
+2025-08-15 23:25:40,025 - rag_data_cleaner - INFO - Processing enhanced document: 4-h Beekeeping_RAG_READY_advanced.json
+2025-08-15 23:25:40,027 - rag_data_cleaner - INFO - Found 68 chunks in 4-h Beekeeping_RAG_READY_advanced.json
+2025-08-15 23:25:40,038 - rag_data_cleaner - INFO - Cleaned 63 chunks from 4-h Beekeeping_RAG_READY_advanced.json
+2025-08-15 23:25:40,069 - rag_data_cleaner - INFO - Processing enhanced document: 7 mistakes of Food Storage...By Vicki Tate_RAG_READY_advanced.json
+2025-08-15 23:25:40,069 - rag_data_cleaner - INFO - Found 11 chunks in 7 mistakes of Food Storage...By Vicki Tate_RAG_READY_advanced.json
+2025-08-15 23:25:40,071 - rag_data_cleaner - INFO - Cleaned 10 chunks from 7 mistakes of Food Storage...By Vicki Tate_RAG_READY_advanced.json
+2025-08-15 23:25:40,077 - rag_data_cleaner - INFO - Processing enhanced document: 7519781-PracticalLSDManufacture_RAG_READY_advanced.json
+2025-08-15 23:25:40,081 - rag_data_cleaner - INFO - Found 228 chunks in 7519781-PracticalLSDManufacture_RAG_READY_advanced.json
+2025-08-15 23:25:40,115 - rag_data_cleaner - INFO - Cleaned 191 chunks from 7519781-PracticalLSDManufacture_RAG_READY_advanced.json
+2025-08-15 23:25:40,201 - rag_data_cleaner - INFO - Processing enhanced document: A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_advanced.json
+2025-08-15 23:25:40,202 - rag_data_cleaner - INFO - Found 63 chunks in A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_advanced.json
+2025-08-15 23:25:40,211 - rag_data_cleaner - INFO - Cleaned 52 chunks from A Brief History of the Halls and Consolidated Companies - Examination of Their Time Lock Product Line from 1875 to 1927_RAG_READY_advanced.json
+2025-08-15 23:25:40,237 - rag_data_cleaner - INFO - Processing enhanced document: A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_advanced.json
+2025-08-15 23:25:40,239 - rag_data_cleaner - INFO - Found 57 chunks in A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_advanced.json
+2025-08-15 23:25:40,247 - rag_data_cleaner - INFO - Cleaned 57 chunks from A Brief History of the Sargent & Greenleaf Company - Examination of Their Time Lock Product Line from 1874 to Today_RAG_READY_advanced.json
+2025-08-15 23:25:40,275 - rag_data_cleaner - INFO - Processing enhanced document: A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_advanced.json
+2025-08-15 23:25:40,276 - rag_data_cleaner - INFO - Found 60 chunks in A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_advanced.json
+2025-08-15 23:25:40,285 - rag_data_cleaner - INFO - Cleaned 57 chunks from A Brief History of the Yale & Towne Company - Examination of Their Time Lock Product Line from 1875 to the 1970s_RAG_READY_advanced.json
+2025-08-15 23:25:40,314 - rag_data_cleaner - INFO - Processing enhanced document: A Summary of Lockpicking_RAG_READY_advanced.json
+2025-08-15 23:25:40,315 - rag_data_cleaner - INFO - Found 26 chunks in A Summary of Lockpicking_RAG_READY_advanced.json
+2025-08-15 23:25:40,319 - rag_data_cleaner - INFO - Cleaned 21 chunks from A Summary of Lockpicking_RAG_READY_advanced.json
+2025-08-15 23:25:40,330 - rag_data_cleaner - INFO - Processing enhanced document: A-Frame_Level_for_mapping_contours_RAG_READY_advanced.json
+2025-08-15 23:25:40,330 - rag_data_cleaner - INFO - Found 3 chunks in A-Frame_Level_for_mapping_contours_RAG_READY_advanced.json
+2025-08-15 23:25:40,330 - rag_data_cleaner - INFO - Cleaned 2 chunks from A-Frame_Level_for_mapping_contours_RAG_READY_advanced.json
+2025-08-15 23:25:40,333 - rag_data_cleaner - INFO - Processing enhanced document: A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_advanced.json
+2025-08-15 23:25:40,352 - rag_data_cleaner - INFO - Found 893 chunks in A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_advanced.json
+2025-08-15 23:25:40,499 - rag_data_cleaner - INFO - Cleaned 787 chunks from A.C-Hobbs-The-Construction-of-Locks-and-Safes-1868_RAG_READY_advanced.json
+2025-08-15 23:25:41,062 - rag_data_cleaner - INFO - Processing enhanced document: ABCs of Human Survival_RAG_READY_advanced.json
+2025-08-15 23:25:41,072 - rag_data_cleaner - INFO - Found 768 chunks in ABCs of Human Survival_RAG_READY_advanced.json
+2025-08-15 23:25:41,152 - rag_data_cleaner - INFO - Cleaned 737 chunks from ABCs of Human Survival_RAG_READY_advanced.json
+2025-08-15 23:25:41,455 - rag_data_cleaner - INFO - Processing enhanced document: Abloypart2_RAG_READY_advanced.json
+2025-08-15 23:25:41,455 - rag_data_cleaner - INFO - Found 20 chunks in Abloypart2_RAG_READY_advanced.json
+2025-08-15 23:25:41,459 - rag_data_cleaner - INFO - Cleaned 20 chunks from Abloypart2_RAG_READY_advanced.json
+2025-08-15 23:25:41,469 - rag_data_cleaner - INFO - Processing enhanced document: Abloypart3_RAG_READY_advanced.json
+2025-08-15 23:25:41,471 - rag_data_cleaner - INFO - Found 23 chunks in Abloypart3_RAG_READY_advanced.json
+2025-08-15 23:25:41,474 - rag_data_cleaner - INFO - Cleaned 23 chunks from Abloypart3_RAG_READY_advanced.json
+2025-08-15 23:25:41,485 - rag_data_cleaner - INFO - Processing enhanced document: Abloypart4_RAG_READY_advanced.json
+2025-08-15 23:25:41,487 - rag_data_cleaner - INFO - Found 36 chunks in Abloypart4_RAG_READY_advanced.json
+2025-08-15 23:25:41,492 - rag_data_cleaner - INFO - Cleaned 36 chunks from Abloypart4_RAG_READY_advanced.json
+2025-08-15 23:25:41,509 - rag_data_cleaner - INFO - Processing enhanced document: Abloy_RAG_READY_advanced.json
+2025-08-15 23:25:41,510 - rag_data_cleaner - INFO - Found 24 chunks in Abloy_RAG_READY_advanced.json
+2025-08-15 23:25:41,513 - rag_data_cleaner - INFO - Cleaned 24 chunks from Abloy_RAG_READY_advanced.json
+2025-08-15 23:25:41,526 - rag_data_cleaner - INFO - Processing enhanced document: Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_advanced.json
+2025-08-15 23:25:41,526 - rag_data_cleaner - INFO - Found 14 chunks in Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_advanced.json
+2025-08-15 23:25:41,529 - rag_data_cleaner - INFO - Cleaned 8 chunks from Access_Prohibited_The_Physical_Security_Tool_Guide_RAG_READY_advanced.json
+2025-08-15 23:25:41,534 - rag_data_cleaner - INFO - Processing enhanced document: ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_advanced.json
+2025-08-15 23:25:41,535 - rag_data_cleaner - INFO - Found 18 chunks in ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_advanced.json
+2025-08-15 23:25:41,537 - rag_data_cleaner - INFO - Cleaned 17 chunks from ACORNS_A_Major_North_Amercian_Food_Source_RAG_READY_advanced.json
+2025-08-15 23:25:41,545 - rag_data_cleaner - INFO - Processing enhanced document: Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_advanced.json
+2025-08-15 23:25:41,547 - rag_data_cleaner - INFO - Found 69 chunks in Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_advanced.json
+2025-08-15 23:25:41,555 - rag_data_cleaner - INFO - Cleaned 56 chunks from Advanced_Lock_Picking_Secrets_-_Steven_Hampton_-_Paladin_Press_-_1989_RAG_READY_advanced.json
+2025-08-15 23:25:41,582 - rag_data_cleaner - INFO - Processing enhanced document: Aids_to_Survival_RAG_READY_advanced.json
+2025-08-15 23:25:41,583 - rag_data_cleaner - INFO - Found 128 chunks in Aids_to_Survival_RAG_READY_advanced.json
+2025-08-15 23:25:41,599 - rag_data_cleaner - INFO - Cleaned 117 chunks from Aids_to_Survival_RAG_READY_advanced.json
+2025-08-15 23:25:41,657 - rag_data_cleaner - INFO - Processing enhanced document: All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_advanced.json
+2025-08-15 23:25:41,661 - rag_data_cleaner - INFO - Found 320 chunks in All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_advanced.json
+2025-08-15 23:25:41,716 - rag_data_cleaner - INFO - Cleaned 295 chunks from All-About-Locks-and-Locksmithing_-_Max-Alth_-_1972_RAG_READY_advanced.json
+2025-08-15 23:25:41,876 - rag_data_cleaner - INFO - Processing enhanced document: AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_advanced.json
+2025-08-15 23:25:41,888 - rag_data_cleaner - INFO - Found 738 chunks in AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_advanced.json
+2025-08-15 23:25:41,971 - rag_data_cleaner - INFO - Cleaned 671 chunks from AnarchistsGuideToTravel_MatthewDerrick_Ed1_2016_RAG_READY_advanced.json
+2025-08-15 23:25:42,259 - rag_data_cleaner - INFO - Processing enhanced document: Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_advanced.json
+2025-08-15 23:25:42,264 - rag_data_cleaner - INFO - Found 543 chunks in Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_advanced.json
+2025-08-15 23:25:42,337 - rag_data_cleaner - INFO - Cleaned 528 chunks from Angels_of_Emergency_-_true_life_rescue_stories_from_americas_paramedics_and_emts_RAG_READY_advanced.json
+2025-08-15 23:25:42,571 - rag_data_cleaner - INFO - Processing enhanced document: Anti-Forensics - Keys to the Farm_RAG_READY_advanced.json
+2025-08-15 23:25:42,571 - rag_data_cleaner - INFO - Found 47 chunks in Anti-Forensics - Keys to the Farm_RAG_READY_advanced.json
+2025-08-15 23:25:42,579 - rag_data_cleaner - INFO - Cleaned 43 chunks from Anti-Forensics - Keys to the Farm_RAG_READY_advanced.json
+2025-08-15 23:25:42,599 - rag_data_cleaner - INFO - Processing enhanced document: APPLICATION CHART_RAG_READY_advanced.json
+2025-08-15 23:25:42,601 - rag_data_cleaner - INFO - Found 3 chunks in APPLICATION CHART_RAG_READY_advanced.json
+2025-08-15 23:25:42,601 - rag_data_cleaner - INFO - Cleaned 2 chunks from APPLICATION CHART_RAG_READY_advanced.json
+2025-08-15 23:25:42,602 - rag_data_cleaner - INFO - Processing enhanced document: are_you_pandemic_ready_RAG_READY_advanced.json
+2025-08-15 23:25:42,604 - rag_data_cleaner - INFO - Found 20 chunks in are_you_pandemic_ready_RAG_READY_advanced.json
+2025-08-15 23:25:42,607 - rag_data_cleaner - INFO - Cleaned 20 chunks from are_you_pandemic_ready_RAG_READY_advanced.json
+2025-08-15 23:25:42,618 - rag_data_cleaner - INFO - Processing enhanced document: ARMED CITIZEN Mack Tanner_RAG_READY_advanced.json
+2025-08-15 23:25:42,629 - rag_data_cleaner - INFO - Found 825 chunks in ARMED CITIZEN Mack Tanner_RAG_READY_advanced.json
+2025-08-15 23:25:42,752 - rag_data_cleaner - INFO - Cleaned 812 chunks from ARMED CITIZEN Mack Tanner_RAG_READY_advanced.json
+2025-08-15 23:25:44,013 - rag_data_cleaner - INFO - Processing enhanced document: Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_advanced.json
+2025-08-15 23:25:44,014 - rag_data_cleaner - INFO - Found 33 chunks in Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_advanced.json
+2025-08-15 23:25:44,019 - rag_data_cleaner - INFO - Cleaned 15 chunks from Art-of-Lock-Picking-Lock-Picking-Starter-Guide_RAG_READY_advanced.json
+2025-08-15 23:25:44,028 - rag_data_cleaner - INFO - Processing enhanced document: Ask Me No Questions_RAG_READY_advanced.json
+2025-08-15 23:25:44,037 - rag_data_cleaner - INFO - Found 524 chunks in Ask Me No Questions_RAG_READY_advanced.json
+2025-08-15 23:25:44,120 - rag_data_cleaner - INFO - Cleaned 504 chunks from Ask Me No Questions_RAG_READY_advanced.json
+2025-08-15 23:25:44,343 - rag_data_cleaner - INFO - Processing enhanced document: Assa-twin-part1_RAG_READY_advanced.json
+2025-08-15 23:25:44,345 - rag_data_cleaner - INFO - Found 34 chunks in Assa-twin-part1_RAG_READY_advanced.json
+2025-08-15 23:25:44,350 - rag_data_cleaner - INFO - Cleaned 32 chunks from Assa-twin-part1_RAG_READY_advanced.json
+2025-08-15 23:25:44,367 - rag_data_cleaner - INFO - Processing enhanced document: Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_advanced.json
+2025-08-15 23:25:44,370 - rag_data_cleaner - INFO - Found 207 chunks in Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_advanced.json
+2025-08-15 23:25:44,401 - rag_data_cleaner - INFO - Cleaned 194 chunks from Assessment and Investigation of Ancient Technology Evolution of Door Locking Mechanisms - Naif Haddad_RAG_READY_advanced.json
+2025-08-15 23:25:44,490 - rag_data_cleaner - INFO - Processing enhanced document: ATTRA_Aquaponics_Info_RAG_READY_advanced.json
+2025-08-15 23:25:44,491 - rag_data_cleaner - INFO - Found 61 chunks in ATTRA_Aquaponics_Info_RAG_READY_advanced.json
+2025-08-15 23:25:44,499 - rag_data_cleaner - INFO - Cleaned 50 chunks from ATTRA_Aquaponics_Info_RAG_READY_advanced.json
+2025-08-15 23:25:44,521 - rag_data_cleaner - INFO - Processing enhanced document: ATTRA_oilseed_Processing_on_small_scale_RAG_READY_advanced.json
+2025-08-15 23:25:44,522 - rag_data_cleaner - INFO - Found 72 chunks in ATTRA_oilseed_Processing_on_small_scale_RAG_READY_advanced.json
+2025-08-15 23:25:44,532 - rag_data_cleaner - INFO - Cleaned 69 chunks from ATTRA_oilseed_Processing_on_small_scale_RAG_READY_advanced.json
+2025-08-15 23:25:44,562 - rag_data_cleaner - INFO - Processing enhanced document: A_Brief_History_of_US_Handcuffs_RAG_READY_advanced.json
+2025-08-15 23:25:44,564 - rag_data_cleaner - INFO - Found 15 chunks in A_Brief_History_of_US_Handcuffs_RAG_READY_advanced.json
+2025-08-15 23:25:44,565 - rag_data_cleaner - INFO - Cleaned 15 chunks from A_Brief_History_of_US_Handcuffs_RAG_READY_advanced.json
+2025-08-15 23:25:44,574 - rag_data_cleaner - INFO - Processing enhanced document: A_Community_Guide_to_Environmental_Health_RAG_READY_advanced.json
+2025-08-15 23:25:44,584 - rag_data_cleaner - INFO - Found 791 chunks in A_Community_Guide_to_Environmental_Health_RAG_READY_advanced.json
+2025-08-15 23:25:44,671 - rag_data_cleaner - INFO - Cleaned 465 chunks from A_Community_Guide_to_Environmental_Health_RAG_READY_advanced.json
+2025-08-15 23:25:44,867 - rag_data_cleaner - INFO - Processing enhanced document: A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_advanced.json
+2025-08-15 23:25:44,875 - rag_data_cleaner - INFO - Found 538 chunks in A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_advanced.json
+2025-08-15 23:25:44,939 - rag_data_cleaner - INFO - Cleaned 242 chunks from A_Health_Handbook_for_Women_with_Disabilities_RAG_READY_advanced.json
+2025-08-15 23:25:45,041 - rag_data_cleaner - INFO - Processing enhanced document: A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_advanced.json
+2025-08-15 23:25:45,041 - rag_data_cleaner - INFO - Found 34 chunks in A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_advanced.json
+2025-08-15 23:25:45,047 - rag_data_cleaner - INFO - Cleaned 34 chunks from A_Newbies_Guide_to_Safes-Both_Opening_and_Using-Cybergibbons_RAG_READY_advanced.json
+2025-08-15 23:25:45,065 - rag_data_cleaner - INFO - Processing enhanced document: Back Alley Techniques_RAG_READY_advanced.json
+2025-08-15 23:25:45,069 - rag_data_cleaner - INFO - Found 292 chunks in Back Alley Techniques_RAG_READY_advanced.json
+2025-08-15 23:25:45,114 - rag_data_cleaner - INFO - Cleaned 225 chunks from Back Alley Techniques_RAG_READY_advanced.json
+2025-08-15 23:25:45,217 - rag_data_cleaner - INFO - Processing enhanced document: BacktoBasics51409_RAG_READY_advanced.json
+2025-08-15 23:25:45,218 - rag_data_cleaner - INFO - Found 27 chunks in BacktoBasics51409_RAG_READY_advanced.json
+2025-08-15 23:25:45,222 - rag_data_cleaner - INFO - Cleaned 27 chunks from BacktoBasics51409_RAG_READY_advanced.json
+2025-08-15 23:25:45,236 - rag_data_cleaner - INFO - Processing enhanced document: Baking_Soda_60_Uses_of_RAG_READY_advanced.json
+2025-08-15 23:25:45,237 - rag_data_cleaner - INFO - Found 3 chunks in Baking_Soda_60_Uses_of_RAG_READY_advanced.json
+2025-08-15 23:25:45,237 - rag_data_cleaner - INFO - Cleaned 3 chunks from Baking_Soda_60_Uses_of_RAG_READY_advanced.json
+2025-08-15 23:25:45,240 - rag_data_cleaner - INFO - Processing enhanced document: Ballistic-Imaging_RAG_READY_advanced.json
+2025-08-15 23:25:45,254 - rag_data_cleaner - INFO - Found 1173 chunks in Ballistic-Imaging_RAG_READY_advanced.json
+2025-08-15 23:25:45,376 - rag_data_cleaner - INFO - Cleaned 1063 chunks from Ballistic-Imaging_RAG_READY_advanced.json
+2025-08-15 23:25:45,827 - rag_data_cleaner - INFO - Processing enhanced document: BASEMENT NUKES_RAG_READY_advanced.json
+2025-08-15 23:25:45,831 - rag_data_cleaner - INFO - Found 308 chunks in BASEMENT NUKES_RAG_READY_advanced.json
+2025-08-15 23:25:45,862 - rag_data_cleaner - INFO - Cleaned 278 chunks from BASEMENT NUKES_RAG_READY_advanced.json
+2025-08-15 23:25:45,977 - rag_data_cleaner - INFO - Processing enhanced document: Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_advanced.json
+2025-08-15 23:25:45,980 - rag_data_cleaner - INFO - Found 133 chunks in Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_advanced.json
+2025-08-15 23:25:45,995 - rag_data_cleaner - INFO - Cleaned 75 chunks from Basic_Armouring_A_Practical_Introduction_to_Armour_Making_Paul_Blackwell_RAG_READY_advanced.json
+2025-08-15 23:25:46,029 - rag_data_cleaner - INFO - Processing enhanced document: Basic_Rules_of_Hygiene_RAG_READY_advanced.json
+2025-08-15 23:25:46,029 - rag_data_cleaner - INFO - Found 7 chunks in Basic_Rules_of_Hygiene_RAG_READY_advanced.json
+2025-08-15 23:25:46,029 - rag_data_cleaner - INFO - Cleaned 7 chunks from Basic_Rules_of_Hygiene_RAG_READY_advanced.json
+2025-08-15 23:25:46,034 - rag_data_cleaner - INFO - Processing enhanced document: Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_advanced.json
+2025-08-15 23:25:46,045 - rag_data_cleaner - INFO - Found 683 chunks in Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_advanced.json
+2025-08-15 23:25:46,159 - rag_data_cleaner - INFO - Cleaned 656 chunks from Bear_went_over_the_mountain_Soviet_combat_tactics_in_Afghanistan_1996_RAG_READY_advanced.json
+2025-08-15 23:25:46,504 - rag_data_cleaner - INFO - Processing enhanced document: Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_advanced.json
+2025-08-15 23:25:46,506 - rag_data_cleaner - INFO - Found 83 chunks in Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_advanced.json
+2025-08-15 23:25:46,516 - rag_data_cleaner - INFO - Cleaned 80 chunks from Be_Your_Own_Bodyguard_Peaceful_Paths_RAG_READY_advanced.json
+2025-08-15 23:25:46,552 - rag_data_cleaner - INFO - Processing enhanced document: Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_advanced.json
+2025-08-15 23:25:46,553 - rag_data_cleaner - INFO - Found 3 chunks in Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_advanced.json
+2025-08-15 23:25:46,553 - rag_data_cleaner - INFO - Cleaned 3 chunks from Bill_Graydon_-_Defeating_Moving_Elements_in_High_Security_Keys_RAG_READY_advanced.json
+2025-08-15 23:25:46,556 - rag_data_cleaner - INFO - Processing enhanced document: Blackberries and Raspberries_RAG_READY_advanced.json
+2025-08-15 23:25:46,558 - rag_data_cleaner - INFO - Found 21 chunks in Blackberries and Raspberries_RAG_READY_advanced.json
+2025-08-15 23:25:46,560 - rag_data_cleaner - INFO - Cleaned 21 chunks from Blackberries and Raspberries_RAG_READY_advanced.json
+2025-08-15 23:25:46,572 - rag_data_cleaner - INFO - Processing enhanced document: Blast_Injuries_Essentials_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:46,572 - rag_data_cleaner - INFO - Found 2 chunks in Blast_Injuries_Essentials_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:46,574 - rag_data_cleaner - INFO - Cleaned 2 chunks from Blast_Injuries_Essentials_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:46,576 - rag_data_cleaner - INFO - Processing enhanced document: Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:46,577 - rag_data_cleaner - INFO - Found 14 chunks in Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:46,579 - rag_data_cleaner - INFO - Cleaned 10 chunks from Blast_Lung_Injury_Overview_for_Pre-Hospital_Care_Providers_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:46,585 - rag_data_cleaner - INFO - Processing enhanced document: Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:46,586 - rag_data_cleaner - INFO - Found 20 chunks in Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:46,588 - rag_data_cleaner - INFO - Cleaned 12 chunks from Blast_Lung_Injury_What_Clinicians_Need_to_Know_CDC_RAG_READY_advanced.json
+2025-08-15 23:25:46,595 - rag_data_cleaner - INFO - Processing enhanced document: Blood testing – The DIY HRT Directory_RAG_READY_advanced.json
+2025-08-15 23:25:46,596 - rag_data_cleaner - INFO - Found 10 chunks in Blood testing – The DIY HRT Directory_RAG_READY_advanced.json
+2025-08-15 23:25:46,598 - rag_data_cleaner - INFO - Cleaned 10 chunks from Blood testing – The DIY HRT Directory_RAG_READY_advanced.json
+2025-08-15 23:25:46,604 - rag_data_cleaner - INFO - Processing enhanced document: Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_advanced.json
+2025-08-15 23:25:46,612 - rag_data_cleaner - INFO - Found 525 chunks in Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_advanced.json
+2025-08-15 23:25:46,699 - rag_data_cleaner - INFO - Cleaned 512 chunks from Bootstrapper from broke to badass on a northern Michigan farm_RAG_READY_advanced.json
+2025-08-15 23:25:46,929 - rag_data_cleaner - INFO - Processing enhanced document: Bradley Steiner - Death Dealer's Manual_RAG_READY_advanced.json
+2025-08-15 23:25:46,932 - rag_data_cleaner - INFO - Found 167 chunks in Bradley Steiner - Death Dealer's Manual_RAG_READY_advanced.json
+2025-08-15 23:25:46,952 - rag_data_cleaner - INFO - Cleaned 138 chunks from Bradley Steiner - Death Dealer's Manual_RAG_READY_advanced.json
+2025-08-15 23:25:47,013 - rag_data_cleaner - INFO - Processing enhanced document: Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_advanced.json
+2025-08-15 23:25:47,018 - rag_data_cleaner - INFO - Found 270 chunks in Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_advanced.json
+2025-08-15 23:25:47,062 - rag_data_cleaner - INFO - Cleaned 237 chunks from Build the Perfect Bug Out Bag; Your 72-Hour Disaster Survival Kit- Creek Stewart_RAG_READY_advanced.json
+2025-08-15 23:25:47,169 - rag_data_cleaner - INFO - Processing enhanced document: Building_Tips_and_Tricks_RAG_READY_advanced.json
+2025-08-15 23:25:47,172 - rag_data_cleaner - INFO - Found 81 chunks in Building_Tips_and_Tricks_RAG_READY_advanced.json
+2025-08-15 23:25:47,188 - rag_data_cleaner - INFO - Cleaned 78 chunks from Building_Tips_and_Tricks_RAG_READY_advanced.json
+2025-08-15 23:25:47,232 - rag_data_cleaner - INFO - Processing enhanced document: Bumping_RAG_READY_advanced.json
+2025-08-15 23:25:47,232 - rag_data_cleaner - INFO - Found 30 chunks in Bumping_RAG_READY_advanced.json
+2025-08-15 23:25:47,237 - rag_data_cleaner - INFO - Cleaned 29 chunks from Bumping_RAG_READY_advanced.json
+2025-08-15 23:25:47,251 - rag_data_cleaner - INFO - Processing enhanced document: Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:47,337 - rag_data_cleaner - INFO - Found 5477 chunks in Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:48,206 - rag_data_cleaner - INFO - Cleaned 5204 chunks from Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_1_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:51,942 - rag_data_cleaner - INFO - Processing enhanced document: Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_3_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:52,189 - rag_data_cleaner - INFO - Found 4442 chunks in Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_3_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:52,907 - rag_data_cleaner - INFO - Cleaned 4337 chunks from Burgers_Medicinal_Chemistry__Drug_Discovery_Vol_3_6th_Edition_By_Donald_Abraham_RAG_READY_advanced.json
+2025-08-15 23:25:55,610 - rag_data_cleaner - INFO - Processing enhanced document: Burgers_Medicinal_Chemistry__Drug_Discovery_vol_4_6th_Edition_By_Donald_Aberham_RAG_READY_advanced.json
+2025-08-15 23:25:55,732 - rag_data_cleaner - INFO - Found 3946 chunks in Burgers_Medicinal_Chemistry__Drug_Discovery_vol_4_6th_Edition_By_Donald_Aberham_RAG_READY_advanced.json
+2025-08-15 23:25:56,352 - rag_data_cleaner - INFO - Cleaned 3867 chunks from Burgers_Medicinal_Chemistry__Drug_Discovery_vol_4_6th_Edition_By_Donald_Aberham_RAG_READY_advanced.json
+2025-08-15 23:26:00,202 - rag_data_cleaner - INFO - Processing enhanced document: Cutaway1_RAG_READY_advanced.json
+2025-08-15 23:26:00,202 - rag_data_cleaner - INFO - Found 41 chunks in Cutaway1_RAG_READY_advanced.json
+2025-08-15 23:26:00,209 - rag_data_cleaner - INFO - Cleaned 41 chunks from Cutaway1_RAG_READY_advanced.json
+2025-08-15 23:26:00,247 - rag_data_cleaner - INFO - Processing enhanced document: Zero_Carbon_Britain_2030_RAG_READY_advanced.json
+2025-08-15 23:26:00,422 - rag_data_cleaner - INFO - Found 2316 chunks in Zero_Carbon_Britain_2030_RAG_READY_advanced.json
+2025-08-15 23:26:00,779 - rag_data_cleaner - INFO - Cleaned 2060 chunks from Zero_Carbon_Britain_2030_RAG_READY_advanced.json
+2025-08-15 23:26:01,947 - rag_data_cleaner - INFO -    Documents processed: 66
+2025-08-15 23:26:01,948 - rag_data_cleaner - INFO -    Total chunks: 28563
+2025-08-15 23:26:01,948 - rag_data_cleaner - INFO -    Cleaned chunks: 28563
+2025-08-15 23:26:01,948 - rag_data_cleaner - INFO -    Efficiency: 100.00%

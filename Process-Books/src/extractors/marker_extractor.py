@@ -73,14 +73,14 @@ class MarkerExtractor(BaseExtractor):
         self.config.setdefault('performance_optimizations', {
             'use_gpu': True,
             'force_gpu': True,
-            'gpu_memory_fraction': 0.8,
+            'gpu_memory_fraction': 0.9,
             'page_range': None,
             'paginate_output': False,
             'strip_existing_ocr': False,
-            'disable_image_extraction': True,
+            'disable_image_extraction': False,
             'converter_cls': 'marker.converters.pdf.PdfConverter',
             'processors': None,
-            'config_json': None,
+            'config_json': 'config/marker_gpu_config.json',  # Use our custom GPU config
             'llm_service': 'marker.services.gemini.GoogleGeminiService',
             'gpu_optimizations': {
                 'use_cuda': True,
@@ -214,31 +214,36 @@ class MarkerExtractor(BaseExtractor):
             # Add performance optimization flags
             perf_opts = self.config.get('performance_optimizations', {})
             
+            # Prepare environment variables for GPU acceleration
+            env = os.environ.copy()
+            
             # GPU acceleration with enhanced configuration
             if perf_opts.get('use_gpu', True) and self.gpu_available:
-                # Set environment variables for GPU acceleration
-                os.environ['CUDA_VISIBLE_DEVICES'] = '0'  # Use first GPU
-                os.environ['TORCH_DEVICE'] = 'cuda'
-                os.environ['CUDA_LAUNCH_BLOCKING'] = '0'  # Non-blocking CUDA operations
+                # Force GPU usage with environment variables
+                env['CUDA_VISIBLE_DEVICES'] = '0'  # Use first GPU
+                env['TORCH_DEVICE'] = 'cuda'
+                env['CUDA_LAUNCH_BLOCKING'] = '0'  # Non-blocking CUDA operations
+                env['CUDA_CACHE_DISABLE'] = '0'  # Enable CUDA cache
+                env['CUDA_CACHE_PATH'] = '/tmp/cuda_cache'  # Set cache path
+                env['CUDA_DEVICE_ORDER'] = 'PCI_BUS_ID'
                 
-                # GPU memory configuration
-                if perf_opts.get('gpu_memory_fraction'):
-                    os.environ['TF_FORCE_GPU_ALLOW_GROWTH'] = 'true'
-                    os.environ['TF_GPU_MEMORY_FRACTION'] = str(perf_opts['gpu_memory_fraction'])
-                
-                # Suppress TensorFlow warnings
-                os.environ['TF_CPP_MIN_LOG_LEVEL'] = '2'
-                os.environ['TF_ENABLE_ONEDNN_OPTS'] = '0'
+                # Force PyTorch to use GPU with optimized memory allocation
+                env['PYTORCH_CUDA_ALLOC_CONF'] = 'max_split_size_mb:512,expandable_segments:True'
+                env['CUDA_MEMORY_FRACTION'] = str(perf_opts.get('gpu_memory_fraction', 0.9))
                 
                 # GPU optimizations
                 gpu_opts = perf_opts.get('gpu_optimizations', {})
                 if gpu_opts.get('mixed_precision', True):
-                    os.environ['TF_ENABLE_MIXED_PRECISION'] = '1'
-                if gpu_opts.get('gpu_memory_growth', True):
-                    os.environ['TF_FORCE_GPU_ALLOW_GROWTH'] = 'true'
+                    env['TORCH_AMP_ENABLED'] = '1'
                 
-                # GPU optimization is handled automatically by Marker
-                # No need for explicit GPU flags as Marker uses GPU when available
+                # Force Marker to use GPU via environment variables
+                env['MARKER_USE_GPU'] = '1'
+                env['MARKER_FORCE_GPU'] = '1'
+                env['MARKER_GPU_DEVICE'] = '0'
+                
+                # Set PyTorch to use CUDA
+                env['PYTORCH_CUDA_ALLOC_CONF'] = 'max_split_size_mb:512'
+                env['CUDA_DEVICE_ORDER'] = 'PCI_BUS_ID'
                 
                 logger.info("[GPU_MODE] Marker configured for GPU acceleration with optimizations")
             else:
@@ -270,8 +275,9 @@ class MarkerExtractor(BaseExtractor):
             if perf_opts.get('strip_existing_ocr', False):
                 cmd.append('--strip_existing_ocr')
             
-            # Note: Marker doesn't have --disable_image_extraction flag
-            # Image extraction is controlled by the renderer settings
+            # Disable image extraction for performance (if configured)
+            if perf_opts.get('disable_image_extraction', False):
+                cmd.append('--disable_image_extraction')
             
             # Converter class
             if perf_opts.get('converter_cls'):
@@ -284,6 +290,25 @@ class MarkerExtractor(BaseExtractor):
             # Config JSON
             if perf_opts.get('config_json'):
                 cmd.extend(['--config_json', perf_opts['config_json']])
+            
+            # Add explicit batch size parameters for GPU optimization
+            if perf_opts.get('use_gpu', True) and self.gpu_available:
+                # Force batch sizes for GPU utilization
+                cmd.extend(['--LayoutBuilder_layout_batch_size', '8'])
+                cmd.extend(['--LineBuilder_detection_batch_size', '8'])
+                cmd.extend(['--LineBuilder_ocr_error_batch_size', '8'])
+                cmd.extend(['--OcrBuilder_recognition_batch_size', '8'])
+                cmd.extend(['--TableProcessor_detection_batch_size', '8'])
+                cmd.extend(['--TableProcessor_table_rec_batch_size', '8'])
+                cmd.extend(['--TableProcessor_recognition_batch_size', '8'])
+                cmd.extend(['--EquationProcessor_equation_batch_size', '8'])
+                
+                # Reduce workers to avoid CPU bottlenecks
+                cmd.extend(['--DocumentProvider_pdftext_workers', '1'])
+                cmd.extend(['--PdfProvider_pdftext_workers', '1'])
+                cmd.extend(['--TableProcessor_pdftext_workers', '1'])
+                
+                logger.info("[GPU_BATCH_SIZES] Added explicit batch sizes for GPU optimization")
             
             # Debug mode
             if self.config.get('debug', False):
@@ -299,14 +324,15 @@ class MarkerExtractor(BaseExtractor):
             logger.info(f"Running Marker command: {' '.join(cmd)}")
             logger.info(f"Timeout set to {self.config['timeout_seconds']} seconds")
             
-            # Start process with enhanced monitoring
+            # Start process with enhanced monitoring and environment variables
             process = subprocess.Popen(
                 cmd,
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
                 text=True,
                 encoding='utf-8',
-                errors='replace'
+                errors='replace',
+                env=env  # Pass the environment variables to the subprocess
             )
             
             self.current_process = process

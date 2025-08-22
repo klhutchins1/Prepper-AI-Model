@@ -1,0 +1,30 @@
+{
+  "model_path": "E:/Projects/AI/llm-models/lmstudio-community/gpt-oss-20b-GGUF/gpt-oss-20b-MXFP4.gguf",
+  "context_length": 8192,
+  "max_tokens": 1024,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "n_gpu_layers": 0,
+  "n_ctx": 8192,
+  "n_batch": 512,
+  "rag_settings": {
+    "top_k_retrieval": 3,
+    "max_context_length": 6000,
+    "include_scores": true,
+    "include_document_ids": true
+  },
+  "prompt_template": {
+    "system_prompt": "You are a helpful AI assistant with access to emergency preparedness and survival information. Answer questions based on the provided context. If the context doesn't contain enough information, say so.",
+    "rag_format": "Based on the following context, please answer the question. If the context doesn't contain enough information to answer the question, say so.\n\nContext:\n{context}\n\nQuestion: {question}\n\nAnswer:"
+  },
+  "generation_settings": {
+    "stop_sequences": ["</s>", "\n\n\n", "Human:", "Assistant:", "Question:"],
+    "echo": false,
+    "stream": false
+  },
+  "performance": {
+    "use_gpu": false,
+    "threads": 4,
+    "memory_optimization": true
+  }
+}

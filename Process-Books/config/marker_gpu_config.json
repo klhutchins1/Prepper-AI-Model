@@ -1,0 +1,162 @@
+{
+  "DocumentBuilder": {
+    "lowres_image_dpi": 96,
+    "highres_image_dpi": 192,
+    "disable_ocr": false
+  },
+  "LayoutBuilder": {
+    "layout_batch_size": 8,
+    "force_layout_block": null,
+    "disable_tqdm": false,
+    "max_expand_frac": 0.05
+  },
+  "LineBuilder": {
+    "detection_batch_size": 8,
+    "ocr_error_batch_size": 8,
+    "layout_coverage_min_lines": 1,
+    "layout_coverage_threshold": 0.25,
+    "min_document_ocr_threshold": 0.85,
+    "provider_line_provider_line_min_overlap_pct": 0.1,
+    "disable_tqdm": false,
+    "disable_ocr": false,
+    "keep_chars": false
+  },
+  "OcrBuilder": {
+    "recognition_batch_size": 8,
+    "disable_tqdm": false,
+    "ocr_task_name": "ocr_with_boxes",
+    "keep_chars": false,
+    "disable_ocr_math": false,
+    "drop_repeated_text": false
+  },
+  "TableProcessor": {
+    "detect_boxes": false,
+    "detection_batch_size": 8,
+    "table_rec_batch_size": 8,
+    "recognition_batch_size": 8,
+    "row_split_threshold": 0.5,
+    "pdftext_workers": 1,
+    "disable_tqdm": false,
+    "drop_repeated_text": false
+  },
+  "DocumentProvider": {
+    "pdftext_workers": 1,
+    "flatten_pdf": true,
+    "force_ocr": false,
+    "ocr_space_threshold": 0.7,
+    "ocr_newline_threshold": 0.6,
+    "ocr_alphanum_threshold": 0.3,
+    "image_threshold": 0.65,
+    "strip_existing_ocr": false,
+    "disable_links": false,
+    "keep_chars": false
+  },
+  "PdfProvider": {
+    "pdftext_workers": 1,
+    "flatten_pdf": true,
+    "force_ocr": false,
+    "ocr_space_threshold": 0.7,
+    "ocr_newline_threshold": 0.6,
+    "ocr_alphanum_threshold": 0.3,
+    "image_threshold": 0.65,
+    "strip_existing_ocr": false,
+    "disable_links": false,
+    "keep_chars": false
+  },
+  "LLMComplexRegionProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.01,
+    "use_llm": false,
+    "disable_tqdm": false
+  },
+  "LLMEquationProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.05,
+    "use_llm": false,
+    "disable_tqdm": false,
+    "min_equation_height": 0.06,
+    "redo_inline_math": false
+  },
+  "LLMFormProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.01,
+    "use_llm": false,
+    "disable_tqdm": false
+  },
+  "LLMHandwritingProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.01,
+    "use_llm": false,
+    "disable_tqdm": false
+  },
+  "LLMImageDescriptionProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.01,
+    "use_llm": false,
+    "disable_tqdm": false,
+    "extract_images": false
+  },
+  "LLMMathBlockProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.01,
+    "use_llm": false,
+    "disable_tqdm": false,
+    "redo_inline_math": false,
+    "inlinemath_min_ratio": 0.4
+  },
+  "LLMSimpleBlockMetaProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.01,
+    "use_llm": false,
+    "disable_tqdm": false
+  },
+  "LLMPageCorrectionProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.01,
+    "use_llm": false,
+    "disable_tqdm": false
+  },
+  "LLMSectionHeaderProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.01,
+    "use_llm": false,
+    "disable_tqdm": false
+  },
+  "LLMTableProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.01,
+    "use_llm": false,
+    "disable_tqdm": false,
+    "max_rows_per_batch": 60,
+    "max_table_rows": 175,
+    "table_image_expansion_ratio": 0.0,
+    "rotation_max_wh_ratio": 0.6
+  },
+  "LLMTableMergeProcessor": {
+    "max_concurrency": 3,
+    "image_expansion_ratio": 0.01,
+    "use_llm": false,
+    "disable_tqdm": false,
+    "table_height_threshold": 0.6,
+    "table_start_threshold": 0.2,
+    "vertical_table_height_threshold": 0.25,
+    "vertical_table_distance_threshold": 20,
+    "horizontal_table_width_threshold": 0.25,
+    "horizontal_table_distance_threshold": 10,
+    "column_gap_threshold": 50,
+    "no_merge_tables_across_pages": false
+  },
+  "EquationProcessor": {
+    "model_max_length": 1024,
+    "equation_batch_size": 8,
+    "disable_tqdm": false,
+    "drop_repeated_text": false
+  },
+  "MarkdownRenderer": {
+    "extract_images": false,
+    "keep_pageheader_in_output": false,
+    "keep_pagefooter_in_output": false,
+    "paginate_output": false,
+    "page_separator": "--------------------------------"
+  }
+}

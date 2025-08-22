@@ -1,0 +1,162 @@
+{
+  "orchestration": {
+    "enabled": true,
+    "mode": "pipeline",
+    "max_concurrent_pipelines": 3,
+    "timeout_seconds": 300,
+    "retry_attempts": 3,
+    "retry_delay_seconds": 5
+  },
+  "components": {
+    "process_books": {
+      "enabled": true,
+      "config_name": "process_books_config",
+      "priority": 1,
+      "timeout_seconds": 600,
+      "dependencies": []
+    },
+    "rag_pipeline": {
+      "enabled": true,
+      "config_name": "rag_config",
+      "priority": 2,
+      "timeout_seconds": 300,
+      "dependencies": ["process_books"]
+    },
+    "inference_engine": {
+      "enabled": true,
+      "config_name": "inference_config",
+      "priority": 3,
+      "timeout_seconds": 120,
+      "dependencies": ["rag_pipeline"]
+    }
+  },
+  "workflows": {
+    "full_pipeline": {
+      "name": "Full Document Processing Pipeline",
+      "description": "Complete pipeline from document processing to RAG to inference",
+      "steps": [
+        {
+          "name": "process_documents",
+          "component": "process_books",
+          "method": "process_documents",
+          "required": true,
+          "timeout_seconds": 600
+        },
+        {
+          "name": "build_rag_index",
+          "component": "rag_pipeline",
+          "method": "build_index",
+          "required": true,
+          "timeout_seconds": 300
+        },
+        {
+          "name": "generate_response",
+          "component": "inference_engine",
+          "method": "generate_text",
+          "required": true,
+          "timeout_seconds": 120
+        }
+      ]
+    },
+    "document_processing_only": {
+      "name": "Document Processing Only",
+      "description": "Process documents without RAG or inference",
+      "steps": [
+        {
+          "name": "process_documents",
+          "component": "process_books",
+          "method": "process_documents",
+          "required": true,
+          "timeout_seconds": 600
+        }
+      ]
+    },
+    "rag_only": {
+      "name": "RAG Pipeline Only",
+      "description": "Build RAG index from existing processed documents",
+      "steps": [
+        {
+          "name": "build_rag_index",
+          "component": "rag_pipeline",
+          "method": "build_index",
+          "required": true,
+          "timeout_seconds": 300
+        }
+      ]
+    },
+    "query_only": {
+      "name": "Query Processing Only",
+      "description": "Query existing RAG index and generate response",
+      "steps": [
+        {
+          "name": "query_rag",
+          "component": "rag_pipeline",
+          "method": "query",
+          "required": true,
+          "timeout_seconds": 60
+        },
+        {
+          "name": "generate_response",
+          "component": "inference_engine",
+          "method": "generate_text",
+          "required": true,
+          "timeout_seconds": 120
+        }
+      ]
+    }
+  },
+  "monitoring": {
+    "enabled": true,
+    "log_level": "INFO",
+    "metrics_collection": true,
+    "performance_tracking": true,
+    "error_reporting": true,
+    "health_checks": {
+      "enabled": true,
+      "interval_seconds": 30,
+      "timeout_seconds": 10
+    }
+  },
+  "error_handling": {
+    "stop_on_error": false,
+    "continue_on_warning": true,
+    "error_notification": false,
+    "error_logging": true,
+    "retry_strategy": "exponential_backoff"
+  },
+  "data_flow": {
+    "input_directory": "data/input",
+    "processed_directory": "data/processed",
+    "rag_ready_directory": "data/rag_ready",
+    "output_directory": "data/output",
+    "temp_directory": "data/temp",
+    "cleanup_temp_files": true,
+    "preserve_intermediate_results": false
+  },
+  "performance": {
+    "parallel_processing": true,
+    "max_workers": 4,
+    "batch_size": 8,
+    "memory_optimization": true,
+    "gpu_optimization": true,
+    "caching": {
+      "enabled": true,
+      "max_cache_size_mb": 1024,
+      "cache_ttl_seconds": 3600
+    }
+  },
+  "cli": {
+    "enabled": true,
+    "interactive_mode": true,
+    "verbose_output": false,
+    "progress_bars": true,
+    "color_output": true,
+    "commands": {
+      "process": "Process documents through the full pipeline",
+      "query": "Query the RAG system",
+      "build": "Build RAG index from processed documents",
+      "status": "Show system status and health",
+      "clean": "Clean temporary files and caches"
+    }
+  }
+}
